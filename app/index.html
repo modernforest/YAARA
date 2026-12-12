@@ -817,10 +817,10 @@ async function addFieldPhoto(f){try{const im=await readImg(f);const c=document.c
 
 /* ---------- results: the plan sheet ---------- */
 const cta=t=>/מים|ברז/.test(t)?'תכנון קווי מים, ברזים ורחבות מילוי: Modern Forest':/דילול|גיזום|אורן/.test(t)?'סקר עצים, דילול וגיזום בפיקוח מקצועי: Modern Forest':/דרך|חיץ/.test(t)?'תכנון דרך היקפית וחיץ דרכים: Modern Forest':/קו בתים|פינוי|עשבייה/.test(t)?'הכנת קו הבתים וניהול צמחייה שוטף: Modern Forest':'ליווי מקצועי לביצוע: Modern Forest';
-function gauge(r){const a=Math.PI*(1-(r-1)/9),x=75+58*Math.cos(a),y=78-58*Math.sin(a);
-  return `<svg viewBox="0 0 150 92" width="150" role="img" aria-label="ציון סיכון ${r} מתוך 10"><defs><linearGradient id="gg"><stop offset="0" stop-color="#2fae6a"/><stop offset=".5" stop-color="#e9a817"/><stop offset="1" stop-color="#d1261b"/></linearGradient></defs>
+function gauge(r){const a=Math.PI*(1-(r-1)/9),x=75+44*Math.cos(a),y=78-44*Math.sin(a);
+  return `<svg viewBox="0 0 150 112" width="150" role="img" aria-label="ציון סיכון ${r} מתוך 10"><defs><linearGradient id="gg"><stop offset="0" stop-color="#2fae6a"/><stop offset=".5" stop-color="#e9a817"/><stop offset="1" stop-color="#d1261b"/></linearGradient></defs>
   <path d="M17 78a58 58 0 0 1 116 0" fill="none" stroke="url(#gg)" stroke-width="14" stroke-linecap="round"/><line x1="75" y1="78" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="75" cy="78" r="6" fill="currentColor"/>
-  <text x="75" y="62" text-anchor="middle" font-size="26" font-weight="900" fill="currentColor">${r}</text></svg>`}
+  <text x="75" y="108" text-anchor="middle" font-size="26" font-weight="900" fill="currentColor">${r}</text></svg>`}
 function countUp(R){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;R.querySelectorAll('.kpi b:not(.cost)').forEach(b=>{const t=b.textContent.trim(),n=parseFloat(t);if(!isFinite(n)||String(n)!==t)return;const t0=performance.now();const f=now=>{const k=Math.min(1,(now-t0)/900),e=1-Math.pow(1-k,3);b.textContent=Math.round(n*e);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}
 function matrix(a){const A=(a.actions||[]).map((x,i)=>({...x,n:i+1})),imp=x=>x.priority!=='משלים',urg=x=>x.urgency==='דחוף';
   const Q=[['דחוף וחשוב','עושים עכשיו','#ff6a2b',x=>urg(x)&&imp(x)],['חשוב, לא דחוף','מתכננים ומתקצבים','#ffc23d',x=>!urg(x)&&imp(x)],['דחוף, פחות חשוב','מטפלים מהר ובזול','#4b8dff',x=>urg(x)&&!imp(x)],['לא דחוף, פחות חשוב','בהמשך','#3ee08a',x=>!urg(x)&&!imp(x)]];
