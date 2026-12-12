@@ -3,25 +3,28 @@
 <head><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0C2418"><link rel="apple-touch-icon" href="icon-192.png"><script src="config.js"></script><script>(function(){
  if(window.claude) return;
  var A=window.APP||{}; var he=(A.lang||'he')==='he';
- var T=he?{t:'הפעלת '+(A.name||'יערה'),s:'האפליקציה פתוחה למנויים ולקוחות בלבד.',ph:'הקלד קוד',ok:'כניסה',buy:'אין לי קוד – לרכישת גישה',chk:'בודק…',bad:'הקוד לא תקין',net:'אין חיבור לשרת, נסה שוב',msg:'שלום, אני מעוניין ברכישת גישה ל'+(A.name||'יערה')}
-               :{t:'Activate '+(A.name||'Sylvia'),s:'Access is for subscribers and clients only.',ph:'Enter code',ok:'Enter',buy:'No code? Get access',chk:'Checking…',bad:'Invalid code',net:'Cannot reach the server, try again',msg:'Hi, I would like to get access to '+(A.name||'Sylvia')};
+ var T=he?{t:'הפעלת '+(A.name||'יערה'),s:'האפליקציה פתוחה למנויים ולקוחות בלבד.',ph:'הקלד קוד',ok:'כניסה',buy:'אין לי קוד – לרכישת גישה',chk:'בודק…',bad:'הקוד לא תקין',net:'אין חיבור לשרת, נסה שוב',msg:'שלום, אני מעוניין ברכישת גישה ל'+(A.name||'יערה'),used:'הניתוחים בקוד שלך נוצלו. אפשר להמשיך להשתמש באפליקציה; לניתוח נוסף צריך קוד חדש.',cont:'המשך בלי ניתוח',newc:'הזנת קוד'}
+               :{t:'Activate '+(A.name||'Sylvia'),s:'Access is for subscribers and clients only.',ph:'Enter code',ok:'Enter',buy:'No code? Get access',chk:'Checking…',bad:'Invalid code',net:'Cannot reach the server, try again',msg:'Hi, I would like to get access to '+(A.name||'Sylvia'),used:'Your code has no analyses left. You can keep using the app; a new code is needed for another analysis.',cont:'Continue without analysis',newc:'Enter code'};
  function code(){try{return localStorage.getItem('mfCode')||''}catch(e){return ''}}
- function setCode(c){try{c?localStorage.setItem('mfCode',c):localStorage.removeItem('mfCode')}catch(e){}}
+ function setCode(c){try{c?localStorage.setItem('mfCode',c):localStorage.removeItem('mfCode');if(c)localStorage.setItem('mfKnown','1')}catch(e){}}
+ function known(){try{return localStorage.getItem('mfKnown')==='1'}catch(e){return false}}
+ function note(){var o=document.getElementById('mfNote');if(o)o.remove();var n=document.createElement('div');n.id='mfNote';n.dir=he?'rtl':'ltr';n.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:99998;background:#14382A;color:#F4EFE3;border:2px solid #3F6B54;border-radius:14px;padding:12px 14px;font:15px Heebo,system-ui,sans-serif;display:flex;gap:10px;align-items:center;box-shadow:0 6px 20px rgba(0,0,0,.35)';n.innerHTML='<span style="flex:1"></span><button style="background:#FF7A2F;color:#1A0F06;border:0;border-radius:10px;padding:8px 12px;font-weight:800"></button><button style="background:transparent;color:#C9D6CC;border:0;font-size:20px">×</button>';var b=n.querySelectorAll('button');n.querySelector('span').textContent=T.used;b[0].textContent=T.newc;b[0].onclick=function(){n.remove();gate()};b[1].onclick=function(){n.remove()};document.body.appendChild(n)}
+ function lockout(err){setCode('');if(known())note();else gate(err)}
  function base(){return String(window.YAARA_API||'').replace(/\/+$/,'')}
  async function check(c){var r=await fetch(base()+'/check',{method:'POST',headers:{'x-yaara-code':c}});var j={};try{j=await r.json()}catch(e){}return {ok:r.ok&&j.ok,err:j.error,status:r.status}}
  function gate(msg){
   if(document.getElementById('mfGate'))return;
   var d=document.createElement('div');d.id='mfGate';d.dir=he?'rtl':'ltr';
   d.innerHTML='<style>#mfGate{position:fixed;inset:0;z-index:99999;background:#0C2418;color:#F4EFE3;display:flex;align-items:center;justify-content:center;padding:24px;font-family:Heebo,system-ui,sans-serif}#mfGate .b{width:100%;max-width:420px;display:flex;flex-direction:column;gap:14px;text-align:center}#mfGate img{width:120px;height:120px;border-radius:28px;margin:0 auto;background:#fff}#mfGate h1{margin:6px 0 0;font-size:28px}#mfGate p{margin:0;color:#C9D6CC;font-size:16px}#mfGate input{padding:16px;border-radius:14px;border:2px solid #3F6B54;background:#14382A;color:#fff;font-size:20px;text-align:center;letter-spacing:1px;direction:ltr}#mfGate button,#mfGate a{display:block;padding:16px;border-radius:14px;border:0;font-size:18px;font-weight:800;text-decoration:none}#mfGate button{background:#FF7A2F;color:#1A0F06}#mfGate a{background:transparent;color:#F2B33D;border:2px solid #3F6B54}#mfGate .e{color:#FF8A6A;min-height:22px}</style>'
-   +'<div class="b"><img src="icon-192.png" alt=""><h1>'+T.t+'</h1><p>'+T.s+'</p><input id="mfC" autocomplete="off" autocapitalize="characters" placeholder="'+T.ph+'"><div class="e" id="mfE">'+(msg||'')+'</div><button id="mfGo">'+T.ok+'</button><a id="mfBuy" target="_blank" rel="noopener">'+T.buy+'</a></div>';
+   +'<div class="b"><img src="icon-192.png" alt=""><h1>'+T.t+'</h1><p>'+T.s+'</p><input id="mfC" autocomplete="off" autocapitalize="characters" placeholder="'+T.ph+'"><div class="e" id="mfE">'+(msg||'')+'</div><button id="mfGo">'+T.ok+'</button><a id="mfBuy" target="_blank" rel="noopener">'+T.buy+'</a>'+(known()?'<a id="mfSkip" href="#">'+T.cont+'</a>':'')+'</div>';
   document.body.appendChild(d);
   document.getElementById('mfBuy').href='https://wa.me/'+(A.wa||'972543020402')+'?text='+encodeURIComponent(T.msg);
   var go=async function(){var c=document.getElementById('mfC').value.trim().toUpperCase();if(!c)return;var E=document.getElementById('mfE');E.textContent=T.chk;
    try{var r=await check(c);if(r.ok){setCode(c);d.remove()}else E.textContent=r.err||T.bad}catch(e){E.textContent=T.net}};
-  document.getElementById('mfGo').onclick=go;document.getElementById('mfC').onkeydown=function(e){if(e.key==='Enter')go()};
+  var sk=document.getElementById('mfSkip');if(sk)sk.onclick=function(e){e.preventDefault();d.remove()};document.getElementById('mfGo').onclick=go;document.getElementById('mfC').onkeydown=function(e){if(e.key==='Enter')go()};
  }
- function start(){var c=code();if(!c){gate();return}
-  check(c).then(function(r){if(!r.ok&&r.status===403){setCode('');gate(r.err)}}).catch(function(){});}
+ function start(){var c=code();if(!c){if(!known())gate();return}
+  check(c).then(function(r){if(!r.ok&&r.status===403)lockout(r.err)}).catch(function(){});}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
  window.mfGate=gate;
  function b64(blob){return new Promise(function(ok){var f=new FileReader();f.onload=function(){ok(String(f.result).split(',')[1])};f.readAsDataURL(blob)})}
@@ -30,7 +33,7 @@
   var imgs=await Promise.all((opts.images||[]).filter(Boolean).map(b64));
   var r=await fetch(base()+'/',{method:'POST',headers:{'content-type':'application/json','x-yaara-code':code()},body:JSON.stringify({prompt:prompt,images:imgs,tier:opts.modelTier||'default'})});
   var j={};try{j=await r.json()}catch(e){}
-  if(!r.ok){if(r.status===403){setCode('');gate(j.error)}var e=new Error(j.error||('HTTP '+r.status));if(r.status===429)e.code='rate_limited';throw e}
+  if(!r.ok){if(r.status===403){lockout(j.error);if(known())j.error=T.used}var e=new Error(j.error||('HTTP '+r.status));if(r.status===429)e.code='rate_limited';throw e}
   return {text:j.text||''};
  }
  sample.limits=async function(){return {images:8}};
