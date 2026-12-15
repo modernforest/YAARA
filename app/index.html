@@ -995,7 +995,7 @@ $('lGo').onclick=async()=>{if(!curLT)return;const v=id=>($(id)?.value||'').trim(
  O.innerHTML=`<div class="card"><div style="margin-bottom:8px">${logo(34)}</div><h2>המכתב מוכן ✓</h2><div class="letter" id="lTxt" contenteditable="true">${esc(letter)}</div>
   <p class="note">אפשר לערוך את הטקסט ישירות לפני השליחה.</p>
   <div class="row" style="margin-top:8px"><button class="btn pri" id="lCopy">העתק</button><a class="btn" id="lWa" target="_blank" rel="noopener" style="background:#25d366;color:#fff;border-color:#25d366">שלח בוואטסאפ</a><a class="btn" id="lMailB">שלח במייל</a></div>
-  <div class="lbox"><div><b>צריכים שמישהו ילווה את זה עד הסוף?</b><span>Modern Forest מלווה יישובים מול הרשויות, קק״ל, כב״ה ותאגידי המים.</span></div><a class="btn fire" target="_blank" rel="noopener" href="mailto:Modanys@hotmail.com?body=${encodeURIComponent('שלום, הכנתי מכתב דרך יערה ('+t.to+') ואשמח לליווי:')}">דברו איתנו</a></div></div>`;
+  <div class="lbox"><div><b>צריכים שמישהו ילווה את זה עד הסוף?</b><span>Modern Forest מלווה יישובים מול הרשויות, קק״ל, כב״ה ותאגידי המים.</span></div><a class="btn fire" target="_blank" rel="noopener" href="mailto:Modanys@hotmail.com?body=${encodeURIComponent('שלום, הכנתי מכתב דרך יערה ('+t.to+') ואשמח לליווי:')}" style="display:inline-flex;align-items:center;gap:8px;white-space:nowrap;color:#1d2219;text-decoration:none">${logo(22)}<span>דברו איתנו · Modern Forest</span></a></div></div>`;
  const cur=()=>$('lTxt').innerText;
  $('lCopy').onclick=async e=>{try{await navigator.clipboard.writeText(cur());e.target.textContent='הועתק ✓'}catch(_){e.target.textContent='סמן והעתק ידנית'}};
  $('lWa').onclick=e=>{e.currentTarget.href='https://wa.me/?text='+encodeURIComponent(cur())};
@@ -1145,7 +1145,7 @@ function mfxSim(){if(!S.img||!mfxLoad('sim'))return;const a=S.ai||{};const ds=a.
  MFSim.open({img:S.img,W:S.W,H:S.H,cls:(S.cls&&S.cls.length===S.W*S.H)?S.cls:null,mpp:S.mpp||0,widthM:S.mpp?0:800,
   edge:(S.closed&&S.edge&&S.edge.length>=3)?S.edge:null,dir:String(ds.dir||'').toUpperCase(),lang:MFLANG,credit:(typeof mfxCredit==='function'?mfxCredit():'')||'',zones:[26,76]})}
 function mfxFilmForced(cb){let fin=false;const done=()=>{if(fin)return;fin=true;clearInterval(w);clearTimeout(tm);try{cb&&cb()}catch(_){}};if(!mfxLoad('film')){done();return}
-  const st=document.createElement('style');st.id='mfxForced';st.textContent='#mffilm .mffx,#mff_bar,#mff_again{display:none!important}';document.head.appendChild(st);
+  const st=document.createElement('style');st.id='mfxForced';st.textContent='#mff_bar,#mff_again{display:none!important}';document.head.appendChild(st);
   MFFilm.open({lang:MFLANG,onClose:()=>{st.remove();done()}});let endAt=0;
   const w=setInterval(()=>{const e=document.getElementById('mff_end');if(!document.getElementById('mffilm')){st.remove();done();return}if(e&&e.classList.contains('on')){if(!endAt)endAt=Date.now();else if(Date.now()-endAt>6000){const x=document.querySelector('#mffilm .mffx');x&&x.click()}}},400);
   const tm=setTimeout(()=>{const x=document.querySelector('#mffilm .mffx');x?x.click():done()},110000)}
