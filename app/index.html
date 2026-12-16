@@ -534,7 +534,6 @@ document.getElementById('spGo').addEventListener('click',c);document.getElementB
   </div>
   <div class="dh" style="margin-top:4px">או ישירות:</div>
   <div class="cw">
-    <a class="cbtn" href="tel:035597797"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><b>משרד</b><span>03-5597797</span></a>
     <a class="cbtn" href="mailto:modernforest.global@gmail.com?subject=%D7%A4%D7%A0%D7%99%D7%99%D7%94%20%D7%9E%D7%99%D7%A2%D7%A8%D7%94%20%E2%80%93%20Modern%20Forest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><b>מייל</b><span>modernforest.global@gmail.com</span></a>
   </div>
   
@@ -918,10 +917,10 @@ function showResults(noScroll){try{syncHdAi()}catch(_){}const s=S.st,a=S.ai||{},
 <p>בדיוק שם אנחנו נכנסים. לצד ביצוע מקצועי של התוכנית, אנחנו מתכננים פתרונות חלופיים שעונים על מטרת ההנחיות, ומלווים אותם מול הגורמים המוסמכים.</p>
 <p class="ex"><b>לדוגמה:</b> כשאין תקציב לרשת מים סביב כל שביל הביטחון בבת אחת, אפשר לבצע אותה בשלבים, החל מהקטע החשוף ביותר ליער.</p>
 <p>מים, צמחייה, דילול בתוך היישוב או שמירה על עצים שחשובים לכם: לכל מצב יש פתרון, ונשמח לבחון אותו יחד איתכם.</p>
-<div class="row"><a class="btn" href="tel:035597797">03-5597797</a></div></section>
+<div class="row"><a class="btn" href="mailto:modernforest.global@gmail.com">modernforest.global@gmail.com</a></div></section>
   <div class="closing"><div class="cl-l"><div><i>✓</i> הערכה ראשונית לפי העקרונות המנחים</div><div><i>✓</i> סדרי עדיפויות לפי תקציב</div><div><i>✓</i> בנינו תוכנית מדויקת, לפי סדר עדיפויות ותקציב</div></div>
     <div class="cl-q">עכשיו, מי אם לא אנחנו<br>יוציא אותה לפועל?</div>
-    <div class="row"><a class="btn" href="tel:035597797">03-5597797</a></div></div>
+    <div class="row"><a class="btn" href="mailto:modernforest.global@gmail.com">modernforest.global@gmail.com</a></div></div>
   <div class="slogan"><div class="sl-logo"><span style="display:inline-grid;place-items:center;background:#fff;border-radius:16px;padding:8px 12px"><img src="${BK}" alt="" style="height:72px;display:block"></span></div><b>MODERN FOREST</b><i>Controlling Nature</i><span>שולטים בטבע</span></div>
   </div></article>
   ${a.questions?.length?`<div class="q"><b>יערה שואלת אותך</b>${a.questions.map(q=>`<div>• ${esc(q)}</div>`).join('')}</div>`:''}
@@ -955,9 +954,9 @@ async function saveReport(){if(!dl)return;const W=1240,a=S.ai||{},c=document.cre
   {const cs=SITE.contacts.filter(c=>c.name||c.tel);if(cs.length){h('אנשי קשר');cs.forEach(c=>y=wrapText(x,`• ${c.role}: ${c.name} ${c.tel}`,R,y,w2,32));y+=10}}
   if(a.landOwners?.length){h('מי אחראי על השטח');a.landOwners.forEach(o=>y=wrapText(x,`• ${o.owner} – ${o.area}`,R,y,w,32));y+=10}
   
-  h('מעבר לתוכנית – Modern Forest');y=wrapText(x,'המייסד שימש קצין היערות הארצי וקצין היערות ותשתיות המים של מחוז מרכז בכבאות והצלה. במקומות שבהם הנחיה קשה לביצוע, אנחנו מתכננים פתרונות חלופיים שעונים על מטרתה ומלווים אותם מול הגורמים המוסמכים. טלפון: 03-5597797',R,y,w,32)+10;
+  h('מעבר לתוכנית – Modern Forest');y=wrapText(x,'המייסד שימש קצין היערות הארצי וקצין היערות ותשתיות המים של מחוז מרכז בכבאות והצלה. במקומות שבהם הנחיה קשה לביצוע, אנחנו מתכננים פתרונות חלופיים שעונים על מטרתה ומלווים אותם מול הגורמים המוסמכים. מייל: modernforest.global@gmail.com',R,y,w,32)+10;
   /*mfxAlt*/{const cs=mfxCons();if(cs.length){h(MFX.alt_t);[...new Set(cs.map(q=>q.kind))].forEach(k=>{y=wrapText(x,'• '+MFX['k_'+k]+': '+(mfxOpen()?MFX['s_'+k]:MFX.alt_teaser),R,y,w,32)});y+=10}}/*mfxSup*/h(MFX.sup_t);y=wrapText(x,MFX.sup+(['il','ru','he'].includes(MFV)?'':' '+MFX.sup_ab),R,y,w,32);y=wrapText(x,MFX.sup_c,R,y,w,32)+10;x.font='400 20px Heebo,sans-serif';x.fillStyle='#5a6b62';y=wrapText(x,'הערכה ראשונית מתצלום אוויר. העלויות הן הערכה גסה ואינן הצעת מחיר. אינו מחליף סקר שטח ותוכנית הגנה מאושרת.',R,y+10,w,28);
-  h('הערכה ראשונית וסדרי עדיפויות לפי תקציב. לסקר שטח, תכנון וליווי מול הרשויות – Modern Forest.');y=wrapText(x,'Modern Forest · 03-5597797 · modernforest.global@gmail.com',R,y,w2,32);
+  h('הערכה ראשונית וסדרי עדיפויות לפי תקציב. לסקר שטח, תכנון וליווי מול הרשויות – Modern Forest.');y=wrapText(x,'Modern Forest · modernforest.global@gmail.com',R,y,w2,32);
   y+=40;x.textAlign='center';x.direction='ltr';const gr=x.createLinearGradient(200,0,W-200,0);gr.addColorStop(0,'#e4571b');gr.addColorStop(.55,'#e9a817');gr.addColorStop(1,'#2fae6a');x.fillStyle=gr;x.font='900 64px Heebo,sans-serif';x.fillText('MODERN FOREST',W/2,y+50);x.font='900 52px Heebo,sans-serif';x.font='300 54px Heebo,sans-serif';x.fillText('Controlling Nature',W/2,y+118);x.direction='rtl';x.fillStyle='#0c1a13';x.font='800 30px Heebo,sans-serif';x.fillText('שולטים בטבע',W/2,y+168);y+=200;x.textAlign='right';
   const o=document.createElement('canvas');o.width=W;o.height=Math.min(c.height,y+40);o.getContext('2d').drawImage(c,0,0);await save(o,`תוכנית-הגנה-${S.town||'יישוב'}.png`)}
 
@@ -1787,6 +1786,25 @@ function tip(){const lb=document.querySelector('label[for="fCam"]');if(!lb)retur
  const l=(document.documentElement.lang||'he').slice(0,2).toLowerCase();const p=document.createElement('p');p.id='mfxPhotoTip';p.className='note';p.style.cssText='margin:0 0 8px;color:#F2D936;font-size:14px';p.textContent=PT[l]||PT.en;row.insertAdjacentElement('afterend',p);}
 let q=0;new MutationObserver(()=>{if(q)return;q=1;setTimeout(()=>{q=0;tip()},120)}).observe(document.body,{childList:true,subtree:true});tip();
 }
+
+/* mailto template: residence, callback phone, the problem */
+try{(function(){if(window.__mfMailT)return;window.__mfMailT=1;
+const L=(document.documentElement.lang||'en').slice(0,2).toLowerCase();
+const M={he:{n:'בפנייה במייל ציינו: מקום מגורים, טלפון לחזרה ומה הבעיה.',b:'שם מלא:\nמקום מגורים / יישוב:\nטלפון לחזרה:\nמה הבעיה / מה מבוקש:\n'},
+en:{n:'In your email, please include: where you live, a callback phone number and what the problem is.',b:'Full name:\nWhere you live (town / community):\nCallback phone:\nWhat is the problem / what do you need:\n'},
+ar:{n:'في الرسالة اذكروا: مكان السكن، رقم هاتف لمعاودة الاتصال، وما هي المشكلة.',b:'الاسم الكامل:\nمكان السكن / البلدة:\nهاتف لمعاودة الاتصال:\nما المشكلة / ما المطلوب:\n'},
+es:{n:'En su correo indique: dónde vive, un teléfono de contacto y cuál es el problema.',b:'Nombre completo:\nLugar de residencia (municipio):\nTeléfono de contacto:\nCuál es el problema / qué necesita:\n'},
+pt:{n:'No seu e-mail indique: onde mora, um telefone para contacto e qual é o problema.',b:'Nome completo:\nLocal de residência (localidade):\nTelefone para contacto:\nQual é o problema / o que precisa:\n'},
+ru:{n:'В письме укажите: где вы живёте, телефон для обратной связи и в чём проблема.',b:'Полное имя:\nМесто жительства (посёлок):\nТелефон для обратной связи:\nВ чём проблема / что нужно:\n'},
+ka:{n:'წერილში მიუთითეთ: საცხოვრებელი ადგილი, ტელეფონი უკუკავშირისთვის და რა არის პრობლემა.',b:'სრული სახელი:\nსაცხოვრებელი ადგილი (დასახლება):\nტელეფონი უკუკავშირისთვის:\nრა არის პრობლემა / რა გჭირდებათ:\n'},
+ja:{n:'メールには、お住まいの地域、折り返しの電話番号、お困りの内容をお書きください。',b:'氏名:\nお住まいの地域:\n折り返しの電話番号:\nお困りの内容・ご依頼:\n'}};
+const T=M[L]||M.en;
+function deco(){document.querySelectorAll('a[href^="mailto:modernforest.global@gmail.com"]').forEach(a=>{if(a.dataset.mft)return;a.dataset.mft='1';
+  const h=a.getAttribute('href');if(!/[?&]body=/.test(h)){a.setAttribute('href',h+(h.includes('?')?'&':'?')+'body='+encodeURIComponent(T.b))}
+  if(a.closest('#mfToday')||/subject=Report/.test(h))return;const box=a.closest('.row,.cw,p,div');if(box&&!box.querySelector('.mfMailNote')&&!(box.nextElementSibling&&box.nextElementSibling.classList.contains('mfMailNote'))){const n=document.createElement('div');n.className='mfMailNote';n.textContent=T.n;n.style.cssText='font-size:13px;opacity:.85;margin:6px 0 0;line-height:1.45;text-align:center';box.insertAdjacentElement('afterend',n)}})}
+let tm=0;const ob=new MutationObserver(()=>{clearTimeout(tm);tm=setTimeout(deco,300)});
+function go(){deco();ob.observe(document.body,{childList:true,subtree:true})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})()}catch(e){}
 
 /* ===== "Your home today" – live fire-weather on your own home ===== */
 try{(function(){
@@ -2966,7 +2984,7 @@ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri
 gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
 const FONT='"Heebo","Rubik","Assistant","Noto Sans Hebrew","Noto Sans Arabic","Noto Sans Georgian","Segoe UI",Roboto,system-ui,sans-serif';
 let capKey='',capBox=null;
-function wrap(t,maxW){const w=t.split(' '),L=[];let cur='';for(const x of w){const tr=cur?cur+' '+x:x;if(cx2.measureText(tr).width>maxW&&cur){L.push(cur);cur=x;}else cur=tr;}if(cur)L.push(cur);return L;}
+function wrap(t,maxW){const cj=/[\u3040-\u30ff\u4e00-\u9fff]/.test(t),sp=cj?'':' ',w=cj?Array.from(t):t.split(' '),L=[];let cur='';for(const x of w){const tr=cur?cur+sp+x:x;if(cx2.measureText(tr).width>maxW&&cur){L.push(cur);cur=x;}else cur=tr;}if(cur)L.push(cur);return L;}
 function buildCap(k,t,center,cssW){const dpr=Math.min(window.devicePixelRatio||1,2);
  const maxW=Math.min(cssW-44,center?760:620);const ft=center?clamp(cssW*.078,28,58):clamp(cssW*.062,21,36),fk=center?clamp(ft*.42,15,24):clamp(ft*.44,12,16);
  cx2.font=`800 ${ft}px ${FONT}`;const lines=wrap(t,maxW);const lw=Math.max(...lines.map(l=>cx2.measureText(l).width));
@@ -3668,7 +3686,7 @@ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri
 gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
 const FONT='"Heebo","Rubik","Assistant","Noto Sans Hebrew","Noto Sans Arabic","Noto Sans Georgian","Segoe UI",Roboto,system-ui,sans-serif';
 let capKey='',capBox=null;
-function wrap(t,maxW){const w=t.split(' '),L=[];let cur='';for(const x of w){const tr=cur?cur+' '+x:x;if(cx2.measureText(tr).width>maxW&&cur){L.push(cur);cur=x;}else cur=tr;}if(cur)L.push(cur);return L;}
+function wrap(t,maxW){const cj=/[\u3040-\u30ff\u4e00-\u9fff]/.test(t),sp=cj?'':' ',w=cj?Array.from(t):t.split(' '),L=[];let cur='';for(const x of w){const tr=cur?cur+sp+x:x;if(cx2.measureText(tr).width>maxW&&cur){L.push(cur);cur=x;}else cur=tr;}if(cur)L.push(cur);return L;}
 function buildCap(k,t,center,cssW){const dpr=Math.min(window.devicePixelRatio||1,2);
  const maxW=Math.min(cssW-44,center?760:620);const ft=center?clamp(cssW*.078,28,58):clamp(cssW*.062,21,36),fk=center?clamp(ft*.42,15,24):clamp(ft*.44,12,16);
  cx2.font=`800 ${ft}px ${FONT}`;const lines=wrap(t,maxW);const lw=Math.max(...lines.map(l=>cx2.measureText(l).width));
