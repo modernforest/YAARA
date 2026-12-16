@@ -2011,7 +2011,7 @@ float h1(float x){return fract(sin(x*127.1+.31)*43758.5453);}
 #define HIDE {gl_Position=vec4(2.,2.,2.,1.);return;}
 `;
 const fireP=program(PART_HEAD+`out vec2 vUV;out vec3 vCol;out float vSeed;
-void main(){if(uProt>.5&&iF>.5)HIDE float kind=iS.w;float a=uT-iP.w;float dur=kind<.5?5.5:(kind<1.5?3.4:80.);
+void main(){if(uProt>.5&&iF>.5)HIDE if(uProt<.5&&iF<-.5)HIDE float kind=iS.w;float a=uT-iP.w;float dur=kind<.5?5.5:(kind<1.5?3.4:80.);
  if(a<0.||a>dur)HIDE
  float env=kind<1.5?smoothstep(0.,.7,a)*(1.-smoothstep(dur*.5,dur,a)):smoothstep(0.,2.5,a);
  float L=kind<.5?1.1+.8*iS.x:.8+.6*iS.x;float ph=(a+iS.y*L)/L;float k=floor(ph),u=fract(ph);
@@ -2138,7 +2138,7 @@ if(!dv){let sx=0,sy=0,sw=0;for(let y=0;y<gh;y++)for(let x=0;x<gw;x++){const i=y*
 const wind=[-dv[0],0,-dv[1]];
 /* ---------- fire spread (Dijkstra) ---------- */
 function spread(prot){const F=new Float32Array(gw*gh);
- for(let i=0;i<F.length;i++){let f=fuel[i];if(inside[i])f=prot?0:Math.min(f,0.25)*0.6;else if(prot){const d=dEdge[i];if(d<zones[0])f=0;else if(d<zones[1])f*=0.3;}F[i]=f;}
+ for(let i=0;i<F.length;i++){let f=fuel[i];if(inside[i])f=prot?0:Math.min(f,0.25)*0.6;else if(prot){const d=dEdge[i];if(d<Math.max(zones[0],cs*3))f=0;else if(d<zones[1])f*=0.3;}F[i]=f;}
  const T=new Float64Array(gw*gh).fill(Infinity);
  let pmax=-1e9;const proj=new Float32Array(gw*gh);for(let y=0;y<gh;y++)for(let x=0;x<gw;x++){const i=y*gw+x;proj[i]=((x+.5)/gk-home[0])*dv[0]+((y+.5)/gk-home[1])*dv[1];if(F[i]>0.2&&!inside[i])pmax=Math.max(pmax,proj[i]);}
  const heap=[];const push=(t,i)=>{heap.push([t,i]);let k=heap.length-1;while(k){const p=(k-1)>>1;if(heap[p][0]<=heap[k][0])break;[heap[p],heap[k]]=[heap[k],heap[p]];k=p;}};
@@ -2147,7 +2147,7 @@ function spread(prot){const F=new Float32Array(gw*gh);
  const nb=[[1,0,1],[-1,0,1],[0,1,1],[0,-1,1],[1,1,1.4142],[-1,1,1.4142],[1,-1,1.4142],[-1,-1,1.4142]];
  while(heap.length){const[t,i]=pop();if(t>T[i])continue;const x=i%gw,y=(i/gw)|0;
   for(const[dx,dy,l]of nb){const xx=x+dx,yy=y+dy;if(xx<0||yy<0||xx>=gw||yy>=gh)continue;const j=yy*gw+xx;
-   const f=F[j];const al=(dx*wind[0]+dy*wind[2])/l;const wf=1+0.9*Math.max(0,al)-0.45*Math.max(0,-al);
+   const f=F[j];if(prot&&f<0.05)continue;const al=(dx*wind[0]+dy*wind[2])/l;const wf=1+0.9*Math.max(0,al)-0.45*Math.max(0,-al);
    const v=(f>0.12?(0.25+f):0.012)*wf;const nt=t+l*cs/v/40;if(nt<T[j]){T[j]=nt;push(nt,j);}}}
  return{T,F};}
 const SA=spread(false),SB=spread(true);
