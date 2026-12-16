@@ -1762,6 +1762,15 @@ let q=0;const sched=()=>{if(busy||q)return;q=1;setTimeout(()=>{q=0;ensure()},80)
 new MutationObserver(sched).observe(document.body,{childList:true,subtree:true});
 ensure();
 }}
+{
+/* replay button for the intro film */
+const RT={he:'▶ צפו בסרטון הפתיחה',en:'▶ Watch the intro film',ar:'▶ شاهدوا فيلم الافتتاح',es:'▶ Ver el video de introducción',pt:'▶ Ver o vídeo de abertura',ru:'▶ Смотреть вступительный фильм',ka:'▶ შესავალი ფილმის ნახვა'};
+function addReplay(){const d=document.querySelector('details.ymore');if(!d||document.getElementById('mfxReplay')||typeof window.__mfIntro!=='function')return;
+ const l=(document.documentElement.lang||'he').slice(0,2).toLowerCase();const b=document.createElement('button');b.type='button';b.id='mfxReplay';b.textContent=RT[l]||RT.en;
+ b.style.cssText='display:block;width:100%;margin:10px 0 6px;padding:12px;border-radius:14px;border:1px solid rgba(242,217,54,.55);background:rgba(242,217,54,.08);color:#F2D936;font:inherit;font-weight:800;font-size:16px;cursor:pointer';
+ b.onclick=()=>{try{localStorage.removeItem('mfIntro7')}catch(_){}try{window.__mfIntro(true)}catch(_){}};d.parentNode.insertBefore(b,d);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addReplay);else addReplay();setTimeout(addReplay,1500);setTimeout(addReplay,4000);
+}
 /* Yaara real-person images v1 */
 {const IM=window.__YAIMG||{};
  const swap=()=>{document.querySelectorAll('.ya-av img').forEach(i=>{if(IM.portrait&&i.getAttribute('data-ya')!=='1'){i.src=IM.portrait;i.setAttribute('data-ya','1')}});
