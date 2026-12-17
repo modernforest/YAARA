@@ -762,7 +762,7 @@ function compute(){if(!S.ff||S.ff.length!==S.edge.length)S.ff=autoForest();const
   const D=+S.field.d||6,crown=Math.PI*D*D/4;
   S.det.forEach(d=>d.z={});S.st={totM:tot*S.mpp,nF:S.ff.filter(Boolean).length,perM:per*S.mpp,mi:zoneStats(inner,0,26,true),mo:zoneStats(outer,26,76),D,crown,maxIn:Math.min(1,5*crown/1000),maxOut:crown/((D+5)**2)};
   $('legend').hidden=false;animate()}
-function animate(){if(matchMedia('(prefers-reduced-motion: reduce)').matches){S.reveal=1;render();return}const t0=performance.now();const f=t=>{S.reveal=Math.min(1,(t-t0)/900);render();if(S.reveal<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+function animate(){if(matchMedia('(prefers-reduced-motion: reduce)').matches){S.reveal=1;render();return}const t0=performance.now();const f=t=>{S.reveal=Math.max(0,Math.min(1,(t-t0)/900));render();if(S.reveal<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
 
 /* ---------- drawing ---------- */
 function render(forAI){if(!S.img)return;const dk=S.W/(cv.clientWidth||S.W);ctx.clearRect(0,0,S.W,S.H);ctx.drawImage(S.img,0,0);const u=Math.max(2,S.W/450);
