@@ -51,7 +51,7 @@ def prem(v):
     d=dict(T[LANG[v]]);site=False;rtl=LANG[v]=='ar'
     d['pp']='100 €' if v in EUR else '$100';d['p']=d['p'].replace('{P}',d['pp'])
   else: return ''
-  low='10 €+' if v in EUR else '$10+'
+  low='4,99 €+' if v in EUR else '$4.99+'
   if site: st=SM.SITEST['ar' if v=='il' else 'ru']+[low]
   else:
     x=SM.ST[LANG[v]]; d['code']=x[4]; d['more'],d['let']=XM.EX[LANG[v]]; st=[x[0],x[1],x[2],x[3],low]
