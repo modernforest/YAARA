@@ -1789,7 +1789,7 @@ let q=0;new MutationObserver(()=>{if(q)return;q=1;setTimeout(()=>{q=0;tip()},120
 }
 
 /* mailto template: residence, callback phone, the problem */
-try{(function(){if(window.__mfMailT)return;window.__mfMailT=1;
+try{(function(){if(document.documentElement.__mfMailT)return;document.documentElement.__mfMailT=1;
 const L=(document.documentElement.lang||'en').slice(0,2).toLowerCase();
 const M={he:{n:'בפנייה במייל ציינו: מקום מגורים, טלפון לחזרה ומה הבעיה.',b:'שם מלא:\nמקום מגורים / יישוב:\nטלפון לחזרה:\nמה הבעיה / מה מבוקש:\n'},
 en:{n:'In your email, please include: where you live, a callback phone number and what the problem is.',b:'Full name:\nWhere you live (town / community):\nCallback phone:\nWhat is the problem / what do you need:\n'},
@@ -1902,7 +1902,7 @@ try{const SR2=showResults;showResults=function(){SR2.apply(this,arguments);try{a
 
 
 /* ===== letters only after the full report is paid ===== */
-try{(function(){if(window.__mfLetGate)return;window.__mfLetGate=1;
+try{(function(){if(document.documentElement.__mfLetGate)return;document.documentElement.__mfLetGate=1;
 try{if(/^ko/.test(document.documentElement.lang||'')){const st=document.createElement('style');st.textContent='html,body,body *{word-break:keep-all;overflow-wrap:break-word}';document.head.appendChild(st)}}catch(_){}
 const LG={he:'he',en:'en',il:'ar',ma:'ar',sa:'ar',es:'es',pt:'pt',ka:'ka',ru:'ru',ja:'ja',el:'el',it:'it',de:'de',tr:'tr',fr:'fr',ko:'ko',hr:'hr'}[typeof MFV!=='undefined'?MFV:'en']||'en';
 const D={
@@ -1951,7 +1951,7 @@ window.addEventListener('storage',deco);
  swap();new MutationObserver(()=>{try{swap()}catch(_){}}).observe(document.body,{childList:true,subtree:true})}
 
 /* ===== on-site expert survey (Israel only) ===== */
-try{(function(){if(window.__mfSite)return;window.__mfSite=1;
+try{(function(){if(document.documentElement.__mfSite)return;document.documentElement.__mfSite=1;
 function add(){const pw=document.querySelector('.pw');if(!pw||document.getElementById('mfSite'))return;
  const c=document.createElement('div');c.id='mfSite';c.dir='rtl';
  c.style.cssText='margin:14px 0;padding:14px;border-radius:14px;background:rgba(255,194,61,.08);border:1px solid rgba(255,194,61,.45);text-align:center';

@@ -7,7 +7,7 @@
  swap();new MutationObserver(()=>{try{swap()}catch(_){}}).observe(document.body,{childList:true,subtree:true})}
 
 /* ===== on-site expert survey (Israel only) ===== */
-try{(function(){if(window.__mfSite)return;window.__mfSite=1;
+try{(function(){if(document.documentElement.__mfSite)return;document.documentElement.__mfSite=1;
 function add(){const pw=document.querySelector('.pw');if(!pw||document.getElementById('mfSite'))return;
  const c=document.createElement('div');c.id='mfSite';c.dir='rtl';
  c.style.cssText='margin:14px 0;padding:14px;border-radius:14px;background:rgba(255,194,61,.08);border:1px solid rgba(255,194,61,.45);text-align:center';

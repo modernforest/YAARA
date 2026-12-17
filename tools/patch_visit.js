@@ -49,7 +49,7 @@ let q=0;new MutationObserver(()=>{if(q)return;q=1;setTimeout(()=>{q=0;tip()},120
 }
 
 /* mailto template: residence, callback phone, the problem */
-try{(function(){if(window.__mfMailT)return;window.__mfMailT=1;
+try{(function(){if(document.documentElement.__mfMailT)return;document.documentElement.__mfMailT=1;
 const L=(document.documentElement.lang||'en').slice(0,2).toLowerCase();
 const M={he:{n:'בפנייה במייל ציינו: מקום מגורים, טלפון לחזרה ומה הבעיה.',b:'שם מלא:\nמקום מגורים / יישוב:\nטלפון לחזרה:\nמה הבעיה / מה מבוקש:\n'},
 en:{n:'In your email, please include: where you live, a callback phone number and what the problem is.',b:'Full name:\nWhere you live (town / community):\nCallback phone:\nWhat is the problem / what do you need:\n'},

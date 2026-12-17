@@ -1,0 +1,12 @@
+T={
+'en':dict(t='Personal expert review by the founder',p='{P} · private home',d='The founder – a former national forestry officer with 20 years in wildfire protection – personally reviews your home from the materials you send and writes a professional opinion with clear priorities.',b='What to send and how to order',h='What to send us',drone='Best of all: a drone video. It gives a wide view of the whole site and beyond – this is what we recommend most, in addition to ground photos and videos.',
+S=[['Basic details',['Exact location: address and a Google Maps pin','The PDF report Sylvia produced, and the aerial photo','Your goal: insurance, selling the home, a demand from an authority, a fine, or peace of mind']],
+['Videos',['A full, slow walk around the house in daylight, 3–5 minutes','From each side of the house: back to the wall, filming out toward the vegetation up to the forest edge','The access road to the house: width, gate and turning space']],
+['Photos',['All 4 façades, the roof and gutters, vents, wooden decks and pergolas, fences, wood piles, gas tanks','Every tree within 30 m of the house: the whole tree with a person beside it for scale, the trunk, and the crown relative to the roof','The ground: grass, shrubs, needles, and the slope','Water sources: hydrant, tank, pool, hose']],
+['Questions to answer in your email',['Roof, wall and window materials, and the year built','Plot size, and who owns the land next to you','Tree species if you know them, their approximate height and distance from the house','Any past fire in the area? Prevailing wind direction?','What has already been done, and has an authority or insurer asked you for anything?']]],
+big='Large site (nature reserve, estate, forest, village or community): priced separately. Send a comprehensive video of the place and exactly what you need – we will send you a quote and continue from there.',
+pay='Payment: half when you order, the second half when the report is ready, before it is sent to you.',
+how='Send everything to modernforest.global@gmail.com. Large videos as a link (e.g. Google Drive).',
+disc='A professional opinion based on the materials you send. It is not an on-site inspection or a certification, and it cannot guarantee that a fire or damage will be prevented.',
+mail='Order Modern Forest Premium',close='Close',subj='Modern Forest Premium – order',body='Full name:\nLocation (address / Google Maps pin):\nGoal:\nLinks to videos and photos:\n'),
+}
