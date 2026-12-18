@@ -64,7 +64,7 @@
 |---|---|---|---|---|
 | 1-02 | 0:00 | יערה על נדנדה בחצר מוזנחת | הייתי בת 8. גרנו בבית בודד, בעומק היער. | פסנתר: מוטיב של 3 תווים. ציפורים, חריקת חבל |
 | 1-03 | 0:04.5 | היא עוצרת. ספוטים ראשונים באוויר | ואז הגיעו הספוטים (גיצים). | הפסנתר נעצר. רוח, צליל נמוך |
-| 1-04 | 0:08.5 | מאקרו: הם נוחתים בעשב שליד ערימת העצים | הם נחתו בחצר שלא טופלה שנים. | פצפוץ קרוב, דופק |
+| 1-04 | 0:08.5 | מאקרו: הם נוחתים בערימת העצים שליד הקיר | הם נחתו בעשב היבש, ובערימת העצים שצמודה לקיר. | פצפוץ קרוב, דופק |
 | 1-05 | 0:12.5 | האש מטפסת על האורן אל הגג | לאורנים היו ענפים עד הקרקע. האש טיפסה בהם עד הגג. | שאגת אש, מיתרים עולים |
 | 1-06 | 0:16.5 | אמא חוטפת אותה ורצה | – | שיא, דופק מהיר |
 | 1-07 | 0:21 | מהחלון האחורי: הבית בוער ומתרחק | ניצלנו. הבית – לא. | חיתוך לשקט. מנוע מרחוק, תו פסנתר אחד |
@@ -85,30 +85,34 @@ Camera: slow steady dolly-in from a medium-wide shot to a medium shot.
 [STYLE] [AVOID]
 ```
 בדיקה: פנים כמו בייחוס. שתי ידיים על החבלים. החבלים מחוברים לענף. העשב היבש וערימת העצים נראים בבירור.
+צילום t2 (1080p): **מאושר**. היא בפרופיל ומסתכלת אל היער.
 
-### 1-03 · הספוטים מגיעים · 5 שניות (4) · סטטי עם נשימה קלה · `@yaara`
+### 1-03 · הספוטים מגיעים · 5 שניות (4) · דחיפה איטית · `@yaara`
 ```
-Same girl @yaara on the wooden swing in the same dry neglected yard. The swing slows and stops. The golden light turns hazy amber, the sky behind the pines glows orange from a distant fire. A few small glowing orange embers and grey ash flakes drift slowly through the air on the wind, past her face. She looks up at them, her smile fades into quiet worry.
-Camera: medium close-up, almost static, subtle handheld breathing.
+One continuous shot, no cuts. Medium close-up of the girl @yaara sitting still on the old wooden swing, in the same yard of knee-high dry yellow grass and dry pine needles, the pine trunks soft and out of focus behind her. The swing has stopped. The golden light has turned hazy amber and smoky. A few small glowing orange embers and grey ash flakes drift slowly sideways through the air on the wind, passing close to her face. She is not smiling: she slowly looks up at them, her expression turning from wonder to quiet fear. No fire, no flames and no house are visible in the frame.
+Camera: very slow push-in to a close-up of her face.
 [STYLE] [AVOID]
 ```
-בדיקה: הספוטים נסחפים ולא יורדים כגשם. האש רחוקה ולא נראית בפריים. ההבעה משתנה בעדינות.
+בדיקה: שוט רציף בלי חיתוך. הספוטים נסחפים ולא יורדים כגשם. אין אש בפריים. היא לא מחייכת למצלמה.
+צילום 1 (t2): פסול בגלל חיתוך פנימי ופיצוץ ליד הבית. מ־2.5 שניות ואילך יש קלוז־אפ טוב שנשמר כחלופה.
 
-### 1-04 · נחיתה בעשב · 5 שניות (4) · מאקרו, דחיפה איטית · בלי דמות
+### 1-04 · נחיתה בערימת העצים · 5 שניות (4) · מאקרו, דחיפה איטית · בלי דמות
 ```
-Extreme macro close-up at ground level at dusk: dry yellow grass and dry pine needles at the base of a firewood pile stacked against an old stone wall. Glowing orange embers drift down and land in the dry grass. Thin curls of white smoke rise, then a tiny flame catches on a dry grass blade and spreads to the next blades and toward the logs. Orange bokeh in the dark background.
+Dusk, close-up at ground level, looking like real documentary wildfire footage shot on a cinema camera. A messy, real woodpile of split firewood logs of different sizes, stacked untidily and leaning directly against the rough old limestone wall of the house, with dry yellow grass and a thick layer of dry brown pine needles piled at its base. Real glowing orange embers, irregular in size, tumble in sideways on a gusty wind and lodge in the gaps between the logs and in the pine needles. Smoke starts to rise from the needles; then small, irregular, flickering real flames appear in the needles and on the dry bark at the bottom of the pile, growing slowly and unevenly, licking upward with turbulent shapes and real smoke. Background dark with soft orange bokeh.
 Camera: very slow push-in at ground level.
 [STYLE] [AVOID]
 ```
-בדיקה: הגידול הדרגתי, בלי פיצוץ. האש נראית אמיתית.
+בדיקה: ערימת עצים אמיתית ולא מסודרת בעמודה, צמודה לקיר. להבות לא סדירות ואמיתיות, לא קווים זוהרים.
+צילום t2: פסול. העצים מסודרים בעמודה מלאכותית, והאש נראית מצוירת.
 
 ### 1-05 · הסולם · 5 שניות (4) · הטיה למעלה · בלי דמות
 ```
-Night. Low-angle shot of a tall pine tree standing next to a small stone house with a red clay tile roof. The pine has dense branches all the way down to the ground. Flames from the burning dry grass at its base climb branch by branch up the low branches like a ladder, reach the crown, and the burning branches hang over the red tile roof. Sparks rise into the dark orange sky. No people.
+Night, real wildfire documentary footage quality, shot on a cinema camera. A real Aleppo pine tree with dense, untrimmed, bushy branches growing all the way down to the ground, standing right next to the stone wall of a small house with a red clay tile roof. Burning dry grass at its base sends turbulent, irregular real flames and thick smoke into the lowest branches; the needles catch and the fire climbs branch by branch up the tree, with heavy smoke, flying sparks and real heat shimmer, until burning branches hang over the red tile roof. No people.
 Camera: slow tilt up from the base of the tree to the crown, following the fire.
-[STYLE] [AVOID]
+[STYLE] Avoid: glowing outlines, neon lines, silhouette illustration, stylized fire, CGI, cartoon, text, watermark, people.
 ```
-בדיקה: האש עולה מלמטה ולא מופיעה פתאום למעלה. רואים בבירור ענפים נמוכים.
+בדיקה: אש אמיתית עם עשן וחום, לא קווים זוהרים. רואים בבירור ענפים נמוכים שמשמשים "סולם".
+צילום t2: פסול. העץ צללית, והאש נראית כמו קווי ניאון.
 
 ### 1-06 · אמא · 5 שניות (4.5) · מצלמה ביד · `@yaara`
 ```
@@ -117,14 +121,16 @@ Camera: handheld, follows them a few steps.
 [STYLE] [AVOID]
 ```
 בדיקה: פני הילדה מעל הכתף כמו בייחוס. ידי האם על הגב ולא חודרות לגוף. האש רק ברקע ומטושטשת.
+צילום t2: **מאושר**. משתמשים ב־1.5–5 שניות.
 
 ### 1-07 · החלון האחורי · 6 שניות (5) · סטטי בתוך הרכב · `@yaara`
 ```
-Night, inside a car driving away down a dirt forest road. The girl @yaara (same face, curly ponytail, sunglasses on head, olive-green t-shirt) kneels on the back seat and looks out through the rear window. Far down the road, through the glass, the small stone house glows orange among dark pines and slowly recedes. Faint orange light on her face, a soft reflection on the glass. She does not move. A single tear runs down her cheek. The car bounces gently.
-Camera: static, locked inside the car, framed on her profile and the rear window.
+Night, dark. Inside the back of a car driving away down a dirt forest road. The girl @yaara (same face, curly ponytail, sunglasses on her head, olive-green t-shirt) kneels on the back seat facing backward and looks out through the REAR WINDOW. Through the rear glass, far away at the end of the dark road between black pine trees, the small stone house is burning: a bright orange fire glow and smoke rise above its red roof, and it slowly gets smaller as the car drives away. The orange glow lights the edge of her face softly. She does not move. A single tear runs down her cheek. The car bounces gently on the dirt road.
+Camera: static, mounted inside the car, framing her face in three-quarter profile with the rear window and the distant burning house beside her.
 [STYLE] [AVOID]
 ```
-בדיקה: ההשתקפות לא יוצרת פנים כפולות. הבית מתרחק ולא מתקרב. הדמעה עדינה, בלי בכי מוגזם.
+בדיקה: לילה. החלון האחורי, והבית בוער ומתרחק. אין פנים כפולות בהשתקפות. הדמעה עדינה.
+צילום t2: הפנים והדמעה מצוינים, אבל השוט פסול: זה לא לילה, רואים רק חלון צד, והבית לא בוער.
 
 ### כרטיס · 3 שניות · גרפיקה
 "לא האש שרפה לנו את הבית." / "חוסר ההיערכות." (באדום־כתום)
@@ -137,6 +143,7 @@ Camera: smooth side tracking, ending in a medium close-up.
 [STYLE] [AVOID]
 ```
 בדיקה: פנים כמו בייחוס. יד אחת עם המשקפיים, חמש אצבעות. ההליכה טבעית. אין סמלים או כיתוב על המדים.
+צילום t2: **מאושר**. משתמשים ב־0–4.0 שניות, כי בסוף המשקפיים מתעוותות.
 
 ### S1 · קרקע נקייה (משותף) · 5 שניות (3.5) · מאקרו סטטי · בלי דמות
 ```

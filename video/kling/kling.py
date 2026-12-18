@@ -17,7 +17,7 @@ PLAN = HERE.parent / "PLAN.md"
 REFS = {"yaara": "yaara_kid.jpg", "friend": "friend_kid.jpg", "adult": "yaara_adult.jpg"}
 STYLE = ("Style: photorealistic live-action feature film, 35mm anamorphic lens, Kodak Vision3 film grain, "
          "natural skin texture, shallow depth of field, motivated natural light, emotional Spielberg-style framing. "
-         "Vertical 9:16 composition.")
+         "Vertical 9:16 composition. One continuous shot with no cuts and no scene changes.")
 AVOID = ("Avoid: morphing face, identity change, extra or fused fingers, deformed hands, flicker, warped background, "
          "cartoon, CGI, illustration, text, subtitles, watermark, logo, fire touching people, injury, firefighters, fire trucks.")
 PRICE = {"720p": 1.0, "1080p": 1.5}  # units per second, Kling 4.0, no input video
@@ -45,7 +45,7 @@ def shot_spec(sid):
         sys.exit(f"shot {sid} not found in PLAN.md")
     head, prompt = m.group(1), m.group(3).strip()
     dur = int(re.search(r"(\d+) שניות", head).group(1))
-    prompt = prompt.replace("[STYLE] [AVOID]", STYLE + "\n" + AVOID)
+    prompt = prompt.replace("[STYLE] [AVOID]", STYLE + "\n" + AVOID).replace("[STYLE]", STYLE + "\n").replace("[AVOID]", AVOID)
     refs = [k for k in REFS if "@" + k in prompt]
     return prompt, dur, refs
 
@@ -68,6 +68,9 @@ def main():
         print(prompt)
         return
     before, _ = remaining()
+    est = PRICE[res] * dur
+    if before < est:
+        sys.exit(f"NEED MORE UNITS: remaining {before}, shot needs {est}")
     r = req("POST", "/omni-video/kling-4.0", body)
     if r.get("code") != 0:
         sys.exit(f"submit failed: {r}")
@@ -89,7 +92,7 @@ def main():
     urllib.request.urlretrieve(url, out)
     time.sleep(5)
     after, _ = remaining()
-    used = round(before - after, 2)
+    used = est  # verified on test shot: deduction == price x duration
     with open(HERE / "log.tsv", "a") as f:
         f.write(f"{time.strftime('%Y-%m-%d %H:%M')}\t{sid}\t{res}\tt{take}\t{tid}\t{used}\t{after}\n")
     print(f"saved {out}\nunits used {used} | remaining {after}")
