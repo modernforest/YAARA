@@ -219,26 +219,42 @@ Camera: slow push-in.
 
 ## תסריט
 
+קולנוע: כ־58 שניות. 13 שוטי Kling, 2 שוטים משותפים (S1, S2) וכרטיס אחד.
+
 | # | זמן | מה רואים | כתובית (קריינות) | מוזיקה וסאונד |
 |---|---|---|---|---|
-| 2-02 | 0:00 | שתי ילדות רצות ביער, יד ביד | זה קרה גם לי. וגם לחברה הכי טובה שלי. | צלסטה: שני תווים, כמו שני הבהובים. צחוק |
-| 2-03 | 0:04 | לילה, שני חלונות, שני פנסים | כל לילה – שני הבהובים בפנס. זה היה ה"לילה טוב" שלנו. | שני התווים, מסונכרנים להבהובים |
-| 2-04 | 0:08.5 | יערה מצביעה על הערימה, האבא מחייך | אמרתי לאבא שלה. הוא חייך: "אחרי הקיץ נסדר." | המוטיב במינור, נעצר |
-| 2-05 | 0:12.5 | לילה: ספוטים נסחפים אל ערימת העצים | הקיץ הגיע מוקדם. הספוטים (גיצים) נחתו בערימת העצים שליד הקיר. | רוח, דופק, פצפוץ |
-| 2-06 | 0:17 | החברה במכונית, כף יד על הזכוכית | פינו אותנו באמצע הלילה. כל משפחה במכונית אחרת. לא הספקנו להיפרד. | הכול נבלע, נשאר צליל גבוה. שני תווים איטיים |
-| 2-08 | 0:22 | בוקר: בית שלם מול אפר | אותה אש. אותה רוח. הבית עם החצר הנקייה – נשאר. | שקט, רוח |
-| 2-09 | 0:26.5 | יערה בחלון, מהבהבת אל מגרש ריק | הם עברו לעיר רחוקה. כל לילה הבהבתי. אף אחד לא ענה. | שני תווים... ושקט |
-| כרטיס | 0:30.5 | מסך שחור | לא האש שרפה לה את הבית. **חוסר ההיערכות.** | "היט" |
-| S2 | 0:33.5 | האש נחלשת בקו החיץ | קו חיץ, חצר נקייה והרמת נוף מאטים את האש – וניתן להשתלט עליה. | מיתרים עולים |
-| 2-10 | 0:37 | יערה הבוגרת מהבהבת, וילדה בחלון עונה | היום, ב־Modern Forest, אני עוברת מבית לבית. ובכל בית מוגן – מישהו עונה. | שני תווים, והתשובה: המוטיב נפתח במלואו |
-| מחירון | 0:42 | גרפיקה | (מחירון) | "רייז" |
-| סיום | 0:48 | כרטיס סיום (ראו "סיום") | – | חותמת סיום |
+| 2-01 | 0:00 | לילה. יערה הבוגרת על מדרגה, מחזיקה פנס ישן | זה קרה גם לי. וגם לחברה הכי טובה שלי. | צלסטה: שני תווים, כמו שני הבהובים. צרצרים |
+| 2-02 | 0:04 | שתי ילדות רצות ביער, יד ביד | אחרי השריפה עברנו למושב. היא גרה בבית ממול. | צלסטה ופסנתר, צחוק |
+| 2-03 | 0:08 | לילה, שני חלונות, שני פנסים | כל לילה – שני הבהובים בפנס. זה היה ה"לילה טוב" שלנו. | שני התווים, מסונכרנים להבהובים |
+| 2-04 | 0:12.5 | יערה מצביעה על הערימה, האבא מחייך | אצלם העצים היו צמודים לקיר. אמרתי לאבא שלה. הוא חייך: "אחרי הקיץ נסדר." | המוטיב במינור, נעצר |
+| 2-05 | 0:16.5 | לילה: מהחלון, ספוטים נסחפים אל הבית ממול | הקיץ הגיע מוקדם. ואיתו הספוטים (גיצים). | רוח, דופק |
+| 2-05b | 0:20.5 | מאקרו: הספוטים נוחתים בערימת העצים שליד קיר העץ | הם נחתו בדיוק שם. | פצפוץ, דופק |
+| 2-06 | 0:24 | החברה במכונית, כף יד על הזכוכית | פינו אותנו באמצע הלילה. כל משפחה במכונית אחרת. | הכול נבלע, נשאר צליל גבוה |
+| 2-07 | 0:28.5 | יערה במכונית השנייה, כף יד על הזכוכית | לא הספקנו להיפרד. | שני תווים, איטיים |
+| 2-12 | 0:31.5 | החברה מול החלון האחורי, הבית שלה בוער | – | פסנתר, מיתרים נמוכים |
+| 2-08 | 0:35.5 | בוקר: בית שלם מול אפר | אותה אש. אותה רוח. הבית עם החצר הנקייה – נשאר. | שקט, רוח |
+| 2-09 | 0:40 | יערה בחלון, מהבהבת אל מגרש ריק | היא עברה לעיר רחוקה. כל לילה הבהבתי. אף אחד לא ענה. | שני תווים... ושקט |
+| כרטיס | 0:44 | מסך שחור | לא האש שרפה לה את הבית. **חוסר ההיערכות.** | "היט" |
+| S1 | 0:47 | ספוטים (גיצים) נכבים על קרקע נקייה | ספוטים (גיצים) על קרקע נקייה – נכבים. | מיתרים עולים |
+| S2 | 0:50 | האש נחלשת בקו החיץ | קו חיץ מאט את האש – וניתן להשתלט עליה. | פעימה |
+| 2-10 | 0:53.5 | יערה הבוגרת מהבהבת, וילדה בחלון עונה | היום, ב־Modern Forest, אני עוברת מבית לבית. ובכל בית מוכן – מישהו עונה. | שני תווים, והתשובה: המוטיב נפתח במלואו |
+| מחירון | 0:58.5 | גרפיקה | (מחירון) | "רייז" |
+| סיום | 1:04.5 | כרטיס סיום | – | חותמת סיום |
 
 ההבהובים בפנס: Kling מייצר פנס דולק ויציב, ואת ההבהובים אני מייצר בעריכה, מסונכרנים לתווים.
 
 ## שוטים
 
 בית החברה: weathered wooden house with a green door. הבית של יערה במושב: small white plastered house across a narrow village road.
+
+### 2-01 · הפנס הישן · 5 שניות (4) · דחיפה איטית · `@adult`
+```
+@adult is the woman: keep her face, dark curly hair in a high ponytail, tanned skin, olive-green field uniform exactly as in @adult; her sunglasses are pushed up on top of her head.
+Night. She sits alone on the wooden step of a porch at the edge of a dark pine forest, holding a small, old, scratched metal flashlight in both hands, switched off. She turns it slowly in her fingers and looks out into the darkness, remembering, eyes glistening. A warm porch lamp behind her, moonlight on the pines, crickets.
+Camera: slow push-in from a medium shot to a close-up of her face and the flashlight.
+[STYLE] [AVOID]
+```
+בדיקה: פנים כמו בייחוס. האצבעות סביב הפנס תקינות. היא לא מסתכלת למצלמה.
 
 ### 2-02 · שתיהן · 5 שניות (4) · מעקב לאחור · `@yaara` + `@friend`
 ```
@@ -273,6 +289,14 @@ Camera: static.
 ```
 בדיקה: הספוטים נסחפים. אין להבות ליד החלון. האש קטנה ובהתחלה.
 
+### 2-05b · הספוטים בערימה של החברה · 5 שניות (3.5) · מאקרו · בלי דמות
+```
+Night, close-up at ground level, real documentary wildfire footage quality. A messy, real woodpile of split firewood stacked directly against the weathered wooden plank wall of a house, dry yellow grass and dry pine needles at its base. Real glowing orange embers tumble in sideways on a gusty wind and lodge between the logs and in the needles; smoke rises, small irregular real flames start in the needles and creep up the logs toward the dry wooden wall. Orange glow from far behind.
+Camera: very slow push-in.
+[STYLE] [AVOID]
+```
+בדיקה: קיר עץ, לא אבן. ערימה אמיתית ולא מסודרת. אש אמיתית.
+
 ### 2-06 · כף יד על הזכוכית · 6 שניות (5) · קלוז אפ · `@friend` · **שוט השיא**
 ```
 Night, close-up through the side window of a car: @friend (same face, freckles, hazel eyes, long wavy brown hair, faded yellow dress) presses her open palm flat against the glass and looks out, tears in her eyes, searching for someone. Orange glow and passing headlights slide across the glass as the car starts to move. Smoke drifts outside.
@@ -280,6 +304,22 @@ Camera: static, locked to the car.
 [STYLE] [AVOID]
 ```
 בדיקה: כף יד שטוחה עם חמש אצבעות. נמשים ועיני לוז כמו בייחוס. הדמעה עדינה.
+
+### 2-07 · יערה במכונית השנייה · 5 שניות (3) · קלוז אפ · `@yaara`
+```
+Night, close-up through the side window of a different car: @yaara (same face, curly ponytail with sunglasses on her head, olive-green t-shirt) presses her open palm flat against the glass and looks out toward the other side of the road, searching, eyes wet. Orange glow and passing headlights slide across the glass as the car pulls away. Smoke outside. Mirror composition of the previous shot: she faces the opposite direction.
+Camera: static, locked to the car.
+[STYLE] [AVOID]
+```
+בדיקה: כף יד שטוחה עם חמש אצבעות. המבט בכיוון ההפוך מ־2-06.
+
+### 2-12 · החלון האחורי של החברה · 5 שניות (4) · סטטי בתוך הרכב · `@friend`
+```
+Night. Inside a car driving away down a narrow village road. @friend (same face, freckles, long wavy brown hair, faded yellow dress) kneels on the back seat and looks back through the rear window. Far down the road, through the glass, her weathered wooden house is burning, an orange glow and smoke rising between dark pines, slowly receding. Soft orange light on her face, a tear on her cheek.
+Camera: static inside the car, her face in three-quarter profile beside the rear window.
+[STYLE] [AVOID]
+```
+בדיקה: הבית מעץ, מתרחק. אין פנים כפולות בהשתקפות.
 
 ### 2-08 · הבוקר · 5 שניות (4.5) · מנוף איטי למעלה · `@yaara` (קטנה)
 ```
