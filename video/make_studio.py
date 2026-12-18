@@ -132,6 +132,10 @@ class Text:
         self.slam = self.kind == 'big'
         maxw = W - 2 * d.get('mx', 54)
         f = font(size, wt)
+        # a single word wider than the frame (long Russian/German words): shrink the block
+        widest = max([f.getlength(w) for ln in d.get('lines', []) for w in split_words(ln)] or [0])
+        if widest > maxw:
+            size = int(size * maxw / widest) - 1; f = font(size, wt)
         sp = f.getlength(' ') if not CJK else 0
         lines = []
         for ln in d.get('lines', []):
