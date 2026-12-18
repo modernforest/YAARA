@@ -20,7 +20,7 @@ PBR='\n'+open('/home/claude/up/patch_brand.js',encoding='utf8').read()
 PVIS='\n'+open('/home/claude/up/patch_visit.js',encoding='utf8').read()
 PLV2='\n'+open('/home/claude/up/patch_lv2.js',encoding='utf8').read()
 PKEEP='\n'+open('/home/claude/up/patch_keep.js',encoding='utf8').read()
-import sys;sys.path.insert(0,'/home/claude/up');import fix_1812
+import sys;sys.path.insert(0,'/home/claude/up');import fix_1812,prompt_q
 PVAL='\ntry{window.__MFS=S}catch(_){}\n'+open('/home/claude/up/patch_value.js',encoding='utf8').read()
 HTS=json.load(open('/home/claude/up/hook_t.json',encoding='utf8'))
 SKEY={'en':'en','il':'ar','ma':'ar','sa':'ar','es':'es','pt':'pt','ka':'ka','ru':'ru','he':'he','ja':'ja','hr':'hr','ko':'ko','fr':'fr','tr':'tr','de':'de','it':'it','el':'el'}
@@ -76,4 +76,5 @@ def inject(h,v):
     blk='<!--mfx3d-src--><script type="text/plain" id="mfx_src_sim">'+SIMJS+'</script><script type="text/plain" id="mfx_src_film">'+FILMJS+'</script><script type="text/plain" id="mfx_src_vill">'+VILLJS+'</script><script type="text/plain" id="mfx_src_hook2">'+HOOK2+'</script><!--/mfx3d-src-->'
     k=h.index('const S={');h=h[:k]+'window.__YAIMG='+im+';'+h[k:] if 'window.__YAIMG=' not in h else re.sub(r'window\.__YAIMG=\{.*?\};',lambda m:'window.__YAIMG='+im+';',h,count=1,flags=re.S)
     i=h.rindex('</body>');h=h[:i]+blk+h[i:]
+  h=prompt_q.apply(h,v)
   return h
