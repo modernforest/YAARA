@@ -1,0 +1,1352 @@
+{
+ "en": {
+  "rulerLbl": "forest → nearest home",
+  "hook": "How close is the forest to <span class=\"em\">your</span> homes?",
+  "hookSub": "{name} turns one aerial photo into a wildfire-protection plan for your community – in about a minute.",
+  "cta0": "Analyze my community",
+  "cta0b": "See it on a demo village",
+  "cta0c": "▶ Intro video",
+  "trust0": "Based on published wildfire-protection principles · Modern Forest",
+  "anSmall": "ANALYZING",
+  "analysing": "Reading {t}",
+  "ticks": [
+   [
+    "Home line detected",
+    "1.9 km"
+   ],
+   [
+    "Forest edge near the homes",
+    "1.2 km"
+   ],
+   [
+    "Inner zone · 26 m",
+    "drawn"
+   ],
+   [
+    "Outer zone · 50 m",
+    "drawn"
+   ],
+   [
+    "Hydrants on the perimeter",
+    "4 of 10"
+   ],
+   [
+    "First actions, zero budget",
+    "3"
+   ]
+  ],
+  "p1": "Dense pines 8 m from homes",
+  "p2": "One way out",
+  "p3": "Hydrant gap 240 m",
+  "lgIn": "Inner 26 m",
+  "lgOut": "Outer 50 m",
+  "lgHyd": "Hydrant",
+  "cta2": "See what to do first →",
+  "resSmall": "READINESS",
+  "of100": "of 100",
+  "scoreH": "Readiness today: low",
+  "scoreP": "Not a verdict – a starting point. Most of the gap is fixable.",
+  "delta": "61 after phase 1",
+  "today": "Today",
+  "afterLbl": "After phase 1",
+  "demoTag": "Demo village · illustrative numbers · drag to compare",
+  "firstH": "3 things to do first – even with zero budget",
+  "todo": [
+   [
+    "Clear dry grass and slash on the north edge",
+    "420 m · volunteers · 1 weekend",
+    "No cost"
+   ],
+   [
+    "Raise the canopy beside the school",
+    "38 trees · local crew",
+    "Low cost"
+   ],
+   [
+    "Mark and test the 4 existing hydrants",
+    "with the water utility",
+    "Letter ready"
+   ]
+  ],
+  "cta3": "Now analyze my community",
+  "cta3b": "Share the readiness card",
+  "shareTop": "Readiness card",
+  "cardSub": "Wildfire readiness · {name}",
+  "cToday": "TODAY",
+  "cAfter": "AFTER PHASE 1",
+  "arrow": "→",
+  "cardList": [
+   "Clear grass & slash – north edge",
+   "Raise the canopy by the school",
+   "Test the 4 hydrants"
+  ],
+  "cardFt": "Preliminary assessment · not an official rating",
+  "wa": "Wildfire readiness of {t}: 38/100 today → 61 after 3 low-cost steps (demo). {name} by Modern Forest maps where the forest meets the homes.",
+  "ctaWa": "Send on WhatsApp",
+  "back": "‹ Back",
+  "skip": "Skip",
+  "demoTown": "Demo village",
+  "cta0d": "▶ Film: a house facing fire",
+  "replay3d": "▶ Watch the 3D simulation again"
+ },
+ "he": {
+  "rulerLbl": "מהיער לבית הקרוב",
+  "hook": "כמה מטרים מפרידים בין היער <span class=\"em\">לבתים שלכם?</span>",
+  "hookSub": "{name} הופכת תצלום אוויר אחד לתוכנית הגנה מאש ליישוב שלכם – בתוך כדקה.",
+  "cta0": "נתחו את היישוב שלי",
+  "cta0b": "הראו לי על יישוב הדגמה",
+  "cta0c": "▶ סרטון הפתיחה",
+  "trust0": "על בסיס העקרונות המקצועיים להגנה מאש · Modern Forest",
+  "anSmall": "מנתחת",
+  "analysing": "קוראת את {t}",
+  "ticks": [
+   [
+    "קו הבתים זוהה",
+    "1.9 ק\"מ"
+   ],
+   [
+    "קצה היער ליד הבתים",
+    "1.2 ק\"מ"
+   ],
+   [
+    "אזור פנימי · 26 מ׳",
+    "סומן"
+   ],
+   [
+    "אזור חיצוני · 50 מ׳",
+    "סומן"
+   ],
+   [
+    "ברזי כיבוי בהיקף",
+    "4 מתוך 10"
+   ],
+   [
+    "פעולות ראשונות בלי תקציב",
+    "3"
+   ]
+  ],
+  "p1": "אורנים צפופים 8 מ׳ מהבתים",
+  "p2": "דרך מילוט אחת",
+  "p3": "פער ברזים 240 מ׳",
+  "lgIn": "פנימי 26 מ׳",
+  "lgOut": "חיצוני 50 מ׳",
+  "lgHyd": "ברז כיבוי",
+  "cta2": "← מה עושים קודם?",
+  "resSmall": "מדד ההיערכות",
+  "of100": "מתוך 100",
+  "scoreH": "ההיערכות היום: נמוכה",
+  "scoreP": "זה לא פסק דין – זו נקודת פתיחה. רוב הפער ניתן לתיקון.",
+  "delta": "61 אחרי שלב 1",
+  "today": "היום",
+  "afterLbl": "אחרי שלב 1",
+  "demoTag": "יישוב הדגמה · מספרים להמחשה · גררו להשוואה",
+  "firstH": "3 דברים לעשות קודם – גם בלי תקציב",
+  "todo": [
+   [
+    "פינוי עשב יבש וגזם בקצה הצפוני",
+    "420 מ׳ · מתנדבים · סוף שבוע",
+    "בלי עלות"
+   ],
+   [
+    "הגבהת נוף ליד בית הספר",
+    "38 עצים · צוות מקומי",
+    "עלות נמוכה"
+   ],
+   [
+    "סימון ובדיקה של 4 הברזים הקיימים",
+    "מול תאגיד המים",
+    "המכתב מוכן"
+   ]
+  ],
+  "cta3": "עכשיו נתחו את היישוב שלי",
+  "cta3b": "שתפו את כרטיס ההיערכות",
+  "shareTop": "כרטיס היערכות",
+  "cardSub": "היערכות לשריפות יער · {name}",
+  "cToday": "היום",
+  "cAfter": "אחרי שלב 1",
+  "arrow": "←",
+  "cardList": [
+   "פינוי עשב וגזם – הקצה הצפוני",
+   "הגבהת נוף ליד בית הספר",
+   "בדיקת 4 ברזי הכיבוי"
+  ],
+  "cardFt": "הערכה ראשונית · לא דירוג רשמי",
+  "wa": "מדד ההיערכות לשריפות של {t}: 38/100 היום ← 61 אחרי 3 צעדים זולים (הדגמה). {name} של Modern Forest ממפה איפה היער פוגש את הבתים.",
+  "ctaWa": "שליחה בווטסאפ",
+  "back": "חזרה ›",
+  "skip": "דלג",
+  "demoTown": "יישוב הדגמה",
+  "cta0d": "▶ הסרט: בית מול אש",
+  "replay3d": "▶ צפו שוב בהדמיה התלת־ממדית"
+ },
+ "ar": {
+  "rulerLbl": "من الغابة إلى أقرب بيت",
+  "hook": "كم تبعد الغابة عن <span class=\"em\">بيوتكم؟</span>",
+  "hookSub": "تحوّل {name} صورة جوية واحدة إلى خطة حماية من الحرائق لبلدتكم – خلال دقيقة تقريبًا.",
+  "cta0": "حلّلوا بلدتي",
+  "cta0b": "أروني على بلدة تجريبية",
+  "cta0c": "▶ فيديو المقدمة",
+  "trust0": "استنادًا إلى المبادئ المهنية المنشورة للحماية من الحرائق · Modern Forest",
+  "anSmall": "تحليل",
+  "analysing": "تقرأ {t}",
+  "ticks": [
+   [
+    "تم تحديد خط البيوت",
+    "1.9 كم"
+   ],
+   [
+    "حافة الغابة قرب البيوت",
+    "1.2 كم"
+   ],
+   [
+    "الشريط الداخلي · 26 م",
+    "تم الرسم"
+   ],
+   [
+    "الشريط الخارجي · 50 م",
+    "تم الرسم"
+   ],
+   [
+    "حنفيات الإطفاء على المحيط",
+    "4 من 10"
+   ],
+   [
+    "إجراءات أولى بلا ميزانية",
+    "3"
+   ]
+  ],
+  "p1": "صنوبر كثيف على بعد 8 م من البيوت",
+  "p2": "طريق خروج واحد",
+  "p3": "فجوة حنفيات 240 م",
+  "lgIn": "داخلي 26 م",
+  "lgOut": "خارجي 50 م",
+  "lgHyd": "حنفية إطفاء",
+  "cta2": "← ماذا نفعل أولًا؟",
+  "resSmall": "مؤشر الجاهزية",
+  "of100": "من 100",
+  "scoreH": "الجاهزية اليوم: منخفضة",
+  "scoreP": "ليس حكمًا نهائيًا – بل نقطة انطلاق. معظم الفجوة قابل للإصلاح.",
+  "delta": "61 بعد المرحلة 1",
+  "today": "اليوم",
+  "afterLbl": "بعد المرحلة 1",
+  "demoTag": "بلدة تجريبية · أرقام توضيحية · اسحبوا للمقارنة",
+  "firstH": "3 أمور تُنجَز أولًا – حتى بلا ميزانية",
+  "todo": [
+   [
+    "إزالة الأعشاب الجافة والمخلفات في الطرف الشمالي",
+    "420 م · متطوعون · عطلة نهاية أسبوع",
+    "بلا كلفة"
+   ],
+   [
+    "رفع قاعدة تاج الأشجار قرب المدرسة",
+    "38 شجرة · طاقم محلي",
+    "كلفة منخفضة"
+   ],
+   [
+    "تحديد وفحص الحنفيات الأربع القائمة",
+    "مع شركة المياه",
+    "الرسالة جاهزة"
+   ]
+  ],
+  "cta3": "الآن حلّلوا بلدتي",
+  "cta3b": "شاركوا بطاقة الجاهزية",
+  "shareTop": "بطاقة الجاهزية",
+  "cardSub": "الجاهزية لحرائق الغابات · {name}",
+  "cToday": "اليوم",
+  "cAfter": "بعد المرحلة 1",
+  "arrow": "←",
+  "cardList": [
+   "إزالة الأعشاب والمخلفات – الطرف الشمالي",
+   "رفع قاعدة التيجان قرب المدرسة",
+   "فحص الحنفيات الأربع"
+  ],
+  "cardFt": "تقييم أولي · ليس تصنيفًا رسميًا",
+  "wa": "جاهزية {t} لحرائق الغابات: 38/100 اليوم ← 61 بعد 3 خطوات قليلة الكلفة (تجريبي). {name} من Modern Forest ترسم أين تلتقي الغابة بالبيوت.",
+  "ctaWa": "إرسال عبر واتساب",
+  "back": "رجوع ›",
+  "skip": "تخطَّ",
+  "demoTown": "بلدة تجريبية",
+  "cta0d": "▶ الفيلم: بيت في مواجهة النار",
+  "replay3d": "▶ شاهدوا المحاكاة الثلاثية الأبعاد مجددًا"
+ },
+ "es": {
+  "rulerLbl": "del bosque a la casa más cercana",
+  "hook": "¿A cuántos metros está el bosque de <span class=\"em\">sus</span> casas?",
+  "hookSub": "{name} convierte una foto aérea en un plan de protección contra incendios para su población – en aproximadamente un minuto.",
+  "cta0": "Analizar mi población",
+  "cta0b": "Verlo en una población de demostración",
+  "cta0c": "▶ Vídeo de presentación",
+  "trust0": "Basado en principios publicados de protección contra incendios forestales · Modern Forest",
+  "anSmall": "ANALIZANDO",
+  "analysing": "Leyendo {t}",
+  "ticks": [
+   [
+    "Línea de viviendas detectada",
+    "1,9 km"
+   ],
+   [
+    "Borde del bosque junto a las casas",
+    "1,2 km"
+   ],
+   [
+    "Franja interior · 26 m",
+    "trazada"
+   ],
+   [
+    "Franja exterior · 50 m",
+    "trazada"
+   ],
+   [
+    "Hidrantes en el perímetro",
+    "4 de 10"
+   ],
+   [
+    "Primeras acciones, sin presupuesto",
+    "3"
+   ]
+  ],
+  "p1": "Pinos densos a 8 m de las casas",
+  "p2": "Una sola salida",
+  "p3": "Hueco de hidrantes de 240 m",
+  "lgIn": "Interior 26 m",
+  "lgOut": "Exterior 50 m",
+  "lgHyd": "Hidrante",
+  "cta2": "Qué hacer primero →",
+  "resSmall": "PREPARACIÓN",
+  "of100": "de 100",
+  "scoreH": "Preparación hoy: baja",
+  "scoreP": "No es un veredicto: es un punto de partida. La mayor parte de la brecha tiene arreglo.",
+  "delta": "61 tras la fase 1",
+  "today": "Hoy",
+  "afterLbl": "Tras la fase 1",
+  "demoTag": "Población de demostración · cifras ilustrativas · arrastre para comparar",
+  "firstH": "3 cosas que hacer primero – incluso sin presupuesto",
+  "todo": [
+   [
+    "Retirar hierba seca y restos en el borde norte",
+    "420 m · voluntarios · 1 fin de semana",
+    "Sin coste"
+   ],
+   [
+    "Elevar las copas junto a la escuela",
+    "38 árboles · cuadrilla local",
+    "Coste bajo"
+   ],
+   [
+    "Señalizar y probar los 4 hidrantes existentes",
+    "con la empresa de aguas",
+    "Carta lista"
+   ]
+  ],
+  "cta3": "Ahora analizar mi población",
+  "cta3b": "Compartir la tarjeta de preparación",
+  "shareTop": "Tarjeta de preparación",
+  "cardSub": "Preparación ante incendios · {name}",
+  "cToday": "HOY",
+  "cAfter": "TRAS LA FASE 1",
+  "arrow": "→",
+  "cardList": [
+   "Hierba y restos – borde norte",
+   "Elevar copas junto a la escuela",
+   "Probar los 4 hidrantes"
+  ],
+  "cardFt": "Evaluación preliminar · no es una clasificación oficial",
+  "wa": "Preparación ante incendios de {t}: 38/100 hoy → 61 tras 3 pasos de bajo coste (demostración). {name}, de Modern Forest, mapea dónde el bosque se encuentra con las casas.",
+  "ctaWa": "Enviar por WhatsApp",
+  "back": "‹ Atrás",
+  "skip": "Saltar",
+  "demoTown": "Población de demostración",
+  "cta0d": "▶ Película: una casa frente al fuego",
+  "replay3d": "▶ Ver de nuevo la simulación 3D"
+ },
+ "pt": {
+  "rulerLbl": "da floresta à casa mais próxima",
+  "hook": "A quantos metros está a floresta das <span class=\"em\">suas</span> casas?",
+  "hookSub": "A {name} transforma uma fotografia aérea num plano de proteção contra incêndios para a sua localidade – em cerca de um minuto.",
+  "cta0": "Analisar a minha localidade",
+  "cta0b": "Ver numa localidade de demonstração",
+  "cta0c": "▶ Vídeo de apresentação",
+  "trust0": "Com base em princípios publicados de proteção contra incêndios rurais · Modern Forest",
+  "anSmall": "A ANALISAR",
+  "analysing": "A ler {t}",
+  "ticks": [
+   [
+    "Linha de casas detetada",
+    "1,9 km"
+   ],
+   [
+    "Orla da floresta junto às casas",
+    "1,2 km"
+   ],
+   [
+    "Faixa interior · 26 m",
+    "traçada"
+   ],
+   [
+    "Faixa exterior · 50 m",
+    "traçada"
+   ],
+   [
+    "Hidrantes no perímetro",
+    "4 de 10"
+   ],
+   [
+    "Primeiras ações, sem orçamento",
+    "3"
+   ]
+  ],
+  "p1": "Pinheiros densos a 8 m das casas",
+  "p2": "Uma só saída",
+  "p3": "Falha de hidrantes de 240 m",
+  "lgIn": "Interior 26 m",
+  "lgOut": "Exterior 50 m",
+  "lgHyd": "Hidrante",
+  "cta2": "O que fazer primeiro →",
+  "resSmall": "PREPARAÇÃO",
+  "of100": "de 100",
+  "scoreH": "Preparação hoje: baixa",
+  "scoreP": "Não é um veredicto – é um ponto de partida. A maior parte da lacuna tem solução.",
+  "delta": "61 após a fase 1",
+  "today": "Hoje",
+  "afterLbl": "Após a fase 1",
+  "demoTag": "Localidade de demonstração · números ilustrativos · arraste para comparar",
+  "firstH": "3 coisas a fazer primeiro – mesmo sem orçamento",
+  "todo": [
+   [
+    "Retirar erva seca e sobrantes na orla norte",
+    "420 m · voluntários · 1 fim de semana",
+    "Sem custo"
+   ],
+   [
+    "Elevar as copas junto à escola",
+    "38 árvores · equipa local",
+    "Custo baixo"
+   ],
+   [
+    "Sinalizar e testar os 4 hidrantes existentes",
+    "com a entidade gestora da água",
+    "Carta pronta"
+   ]
+  ],
+  "cta3": "Agora analisar a minha localidade",
+  "cta3b": "Partilhar o cartão de preparação",
+  "shareTop": "Cartão de preparação",
+  "cardSub": "Preparação para incêndios · {name}",
+  "cToday": "HOJE",
+  "cAfter": "APÓS A FASE 1",
+  "arrow": "→",
+  "cardList": [
+   "Erva e sobrantes – orla norte",
+   "Elevar copas junto à escola",
+   "Testar os 4 hidrantes"
+  ],
+  "cardFt": "Avaliação preliminar · não é uma classificação oficial",
+  "wa": "Preparação para incêndios de {t}: 38/100 hoje → 61 após 3 passos de baixo custo (demonstração). A {name}, da Modern Forest, mapeia onde a floresta encontra as casas.",
+  "ctaWa": "Enviar por WhatsApp",
+  "back": "‹ Voltar",
+  "skip": "Saltar",
+  "demoTown": "Localidade de demonstração",
+  "cta0d": "▶ Filme: uma casa frente ao fogo",
+  "replay3d": "▶ Ver de novo a simulação 3D"
+ },
+ "ka": {
+  "rulerLbl": "ტყიდან უახლოეს სახლამდე",
+  "hook": "რამდენი მეტრია ტყიდან <span class=\"em\">თქვენს</span> სახლებამდე?",
+  "hookSub": "{name} ერთ აეროფოტოს თქვენი დასახლების ხანძრისგან დაცვის გეგმად აქცევს – დაახლოებით ერთ წუთში.",
+  "cta0": "ჩემი დასახლების ანალიზი",
+  "cta0b": "საჩვენებელ დასახლებაზე ნახვა",
+  "cta0c": "▶ შესავალი ვიდეო",
+  "trust0": "გამოქვეყნებული ხანძარსაწინააღმდეგო პრინციპების საფუძველზე · Modern Forest",
+  "anSmall": "ანალიზი",
+  "analysing": "იკითხება: {t}",
+  "ticks": [
+   [
+    "სახლების ხაზი დადგენილია",
+    "1.9 კმ"
+   ],
+   [
+    "ტყის პირი სახლებთან",
+    "1.2 კმ"
+   ],
+   [
+    "შიდა ზოლი · 26 მ",
+    "დახაზულია"
+   ],
+   [
+    "გარე ზოლი · 50 მ",
+    "დახაზულია"
+   ],
+   [
+    "ჰიდრანტები პერიმეტრზე",
+    "4 / 10"
+   ],
+   [
+    "პირველი ქმედებები ბიუჯეტის გარეშე",
+    "3"
+   ]
+  ],
+  "p1": "ხშირი ფიჭვნარი სახლებიდან 8 მ-ში",
+  "p2": "ერთადერთი გასასვლელი",
+  "p3": "ჰიდრანტებს შორის 240 მ",
+  "lgIn": "შიდა 26 მ",
+  "lgOut": "გარე 50 მ",
+  "lgHyd": "ჰიდრანტი",
+  "cta2": "რა გავაკეთოთ პირველ რიგში →",
+  "resSmall": "მზადყოფნა",
+  "of100": "100-დან",
+  "scoreH": "მზადყოფნა დღეს: დაბალი",
+  "scoreP": "ეს განაჩენი არ არის – ეს საწყისი წერტილია. ხარვეზის უმეტესობა გამოსწორებადია.",
+  "delta": "61 პირველი ეტაპის შემდეგ",
+  "today": "დღეს",
+  "afterLbl": "1-ლი ეტაპის შემდეგ",
+  "demoTag": "საჩვენებელი დასახლება · საილუსტრაციო ციფრები · გადაათრიეთ შესადარებლად",
+  "firstH": "3 რამ, რაც პირველ რიგში უნდა გაკეთდეს – ბიუჯეტის გარეშეც",
+  "todo": [
+   [
+    "მშრალი ბალახისა და ნარჩენების გატანა ჩრდილოეთ კიდეზე",
+    "420 მ · მოხალისეები · 1 შაბათ-კვირა",
+    "უფასო"
+   ],
+   [
+    "ვარჯის ქვედა საზღვრის აწევა სკოლასთან",
+    "38 ხე · ადგილობრივი ჯგუფი",
+    "დაბალი ხარჯი"
+   ],
+   [
+    "არსებული 4 ჰიდრანტის მონიშვნა და შემოწმება",
+    "წყალმომარაგების კომპანიასთან ერთად",
+    "წერილი მზადაა"
+   ]
+  ],
+  "cta3": "ახლა ჩემი დასახლების ანალიზი",
+  "cta3b": "მზადყოფნის ბარათის გაზიარება",
+  "shareTop": "მზადყოფნის ბარათი",
+  "cardSub": "ტყის ხანძრისთვის მზადყოფნა · {name}",
+  "cToday": "დღეს",
+  "cAfter": "1-ლი ეტაპის შემდეგ",
+  "arrow": "→",
+  "cardList": [
+   "ბალახი და ნარჩენები – ჩრდილოეთი",
+   "ვარჯების აწევა სკოლასთან",
+   "4 ჰიდრანტის შემოწმება"
+  ],
+  "cardFt": "წინასწარი შეფასება · არ არის ოფიციალური რეიტინგი",
+  "wa": "{t} – ხანძრისთვის მზადყოფნა: დღეს 38/100 → 61 სამი იაფი ნაბიჯის შემდეგ (საჩვენებელი). Modern Forest-ის {name} ასახავს, სად ხვდება ტყე სახლებს.",
+  "ctaWa": "WhatsApp-ით გაგზავნა",
+  "back": "‹ უკან",
+  "skip": "გამოტოვება",
+  "demoTown": "საჩვენებელი დასახლება",
+  "cta0d": "▶ ფილმი: სახლი ცეცხლის პირისპირ",
+  "replay3d": "▶ 3D სიმულაციის თავიდან ნახვა"
+ },
+ "ru": {
+  "rulerLbl": "от леса до ближайшего дома",
+  "hook": "Сколько метров от леса до <span class=\"em\">ваших</span> домов?",
+  "hookSub": "{name} превращает один аэрофотоснимок в план защиты посёлка от пожаров – примерно за минуту.",
+  "cta0": "Проанализировать мой посёлок",
+  "cta0b": "Показать на демо-посёлке",
+  "cta0c": "▶ Вступительное видео",
+  "trust0": "На основе опубликованных профессиональных принципов защиты от пожаров · Modern Forest",
+  "anSmall": "АНАЛИЗ",
+  "analysing": "Читаю: {t}",
+  "ticks": [
+   [
+    "Линия домов определена",
+    "1,9 км"
+   ],
+   [
+    "Кромка леса у домов",
+    "1,2 км"
+   ],
+   [
+    "Внутренняя полоса · 26 м",
+    "нанесена"
+   ],
+   [
+    "Внешняя полоса · 50 м",
+    "нанесена"
+   ],
+   [
+    "Гидранты по периметру",
+    "4 из 10"
+   ],
+   [
+    "Первые меры без бюджета",
+    "3"
+   ]
+  ],
+  "p1": "Густые сосны в 8 м от домов",
+  "p2": "Один выезд",
+  "p3": "Разрыв между гидрантами 240 м",
+  "lgIn": "Внутр. 26 м",
+  "lgOut": "Внешн. 50 м",
+  "lgHyd": "Гидрант",
+  "cta2": "Что сделать сначала →",
+  "resSmall": "ГОТОВНОСТЬ",
+  "of100": "из 100",
+  "scoreH": "Готовность сегодня: низкая",
+  "scoreP": "Это не приговор, а точка отсчёта. Большую часть разрыва можно устранить.",
+  "delta": "61 после этапа 1",
+  "today": "Сегодня",
+  "afterLbl": "После этапа 1",
+  "demoTag": "Демо-посёлок · иллюстративные цифры · сдвиньте для сравнения",
+  "firstH": "3 первых шага – даже без бюджета",
+  "todo": [
+   [
+    "Убрать сухую траву и порубочные остатки на северной окраине",
+    "420 м · волонтёры · 1 выходные",
+    "Бесплатно"
+   ],
+   [
+    "Поднять кроны у школы",
+    "38 деревьев · местная бригада",
+    "Недорого"
+   ],
+   [
+    "Обозначить и проверить 4 существующих гидранта",
+    "с водоснабжающей организацией",
+    "Письмо готово"
+   ]
+  ],
+  "cta3": "Теперь проанализировать мой посёлок",
+  "cta3b": "Поделиться карточкой готовности",
+  "shareTop": "Карточка готовности",
+  "cardSub": "Готовность к лесным пожарам · {name}",
+  "cToday": "СЕГОДНЯ",
+  "cAfter": "ПОСЛЕ ЭТАПА 1",
+  "arrow": "→",
+  "cardList": [
+   "Трава и остатки – север",
+   "Подъём крон у школы",
+   "Проверка 4 гидрантов"
+  ],
+  "cardFt": "Предварительная оценка · не официальный рейтинг",
+  "wa": "Готовность {t} к лесным пожарам: 38/100 сегодня → 61 после 3 недорогих шагов (демо). {name} от Modern Forest показывает, где лес встречается с домами.",
+  "ctaWa": "Отправить в WhatsApp",
+  "back": "‹ Назад",
+  "skip": "Пропустить",
+  "demoTown": "Демо-посёлок",
+  "cta0d": "▶ Фильм: дом против огня",
+  "replay3d": "▶ Посмотреть 3D-симуляцию ещё раз"
+ },
+ "ja": {
+  "rulerLbl": "森林 → 最も近い住宅",
+  "hook": "森林は<span class=\"em\">あなたの</span>家にどれだけ近い?",
+  "hookSub": "{name} は空撮写真1枚から、あなたの地域の林野火災防護計画を作ります――約1分で。",
+  "cta0": "私の地域を分析",
+  "cta0b": "デモの村で見てみる",
+  "cta0c": "▶ オープニング映像",
+  "trust0": "公表された林野火災防護の原則に基づく · Modern Forest",
+  "anSmall": "分析中",
+  "analysing": "{t} を読み取り中",
+  "ticks": [
+   [
+    "住宅線を検出",
+    "1.9 km"
+   ],
+   [
+    "住宅近くの林縁",
+    "1.2 km"
+   ],
+   [
+    "内側ゾーン · 26 m",
+    "描画済み"
+   ],
+   [
+    "外側ゾーン · 50 m",
+    "描画済み"
+   ],
+   [
+    "外周の消火栓",
+    "10基中4基"
+   ],
+   [
+    "予算ゼロでできる最初の対策",
+    "3"
+   ]
+  ],
+  "p1": "住宅から8 mの密なマツ",
+  "p2": "出口が1つだけ",
+  "p3": "消火栓の空白 240 m",
+  "lgIn": "内側 26 m",
+  "lgOut": "外側 50 m",
+  "lgHyd": "消火栓",
+  "cta2": "最初にやることを見る →",
+  "resSmall": "備え",
+  "of100": "/100",
+  "scoreH": "現在の備え:低い",
+  "scoreP": "判定ではなく出発点です。差の大部分は改善できます。",
+  "delta": "第1段階後は61",
+  "today": "現在",
+  "afterLbl": "第1段階後",
+  "demoTag": "デモの村 · 説明用の数値 · ドラッグで比較",
+  "firstH": "最初の3つ――予算ゼロでも",
+  "todo": [
+   [
+    "北側の縁の枯れ草と枝条を除去",
+    "420 m · ボランティア · 週末1回",
+    "費用なし"
+   ],
+   [
+    "学校の横の木の枝打ち(樹冠の引き上げ)",
+    "38本 · 地元の作業班",
+    "低コスト"
+   ],
+   [
+    "既設の消火栓4基を表示・点検",
+    "水道事業者と",
+    "文書あり"
+   ]
+  ],
+  "cta3": "では私の地域を分析",
+  "cta3b": "備えカードを共有",
+  "shareTop": "備えカード",
+  "cardSub": "林野火災への備え · {name}",
+  "cToday": "現在",
+  "cAfter": "第1段階後",
+  "arrow": "→",
+  "cardList": [
+   "北側の縁の草と枝条を除去",
+   "学校の横の枝打ち",
+   "消火栓4基を点検"
+  ],
+  "cardFt": "予備評価 · 公式の評価ではありません",
+  "wa": "{t} の林野火災への備え:現在38/100 → 低コストの3つの対策で61(デモ)。Modern Forest の {name} が森林と住宅が接する場所を示します。",
+  "ctaWa": "WhatsApp で送る",
+  "back": "‹ 戻る",
+  "skip": "スキップ",
+  "demoTown": "デモの村",
+  "cta0d": "▶ 映像:林野火災に向き合う家",
+  "replay3d": "▶ 3Dシミュレーションをもう一度"
+ },
+ "el": {
+  "rulerLbl": "δάσος → πλησιέστερο σπίτι",
+  "hook": "Πόσο κοντά είναι το δάσος στα <span class=\"em\">δικά σας</span> σπίτια;",
+  "hookSub": "Η {name} μετατρέπει μία αεροφωτογραφία σε σχέδιο πυροπροστασίας για τον οικισμό σας – σε περίπου ένα λεπτό.",
+  "cta0": "Ανάλυση του οικισμού μου",
+  "cta0b": "Δείτε το σε ένα χωριό επίδειξης",
+  "cta0c": "▶ Εισαγωγικό βίντεο",
+  "trust0": "Με βάση δημοσιευμένες αρχές πυροπροστασίας · Modern Forest",
+  "anSmall": "ΑΝΑΛΥΣΗ",
+  "analysing": "Ανάγνωση: {t}",
+  "ticks": [
+   [
+    "Εντοπίστηκε η γραμμή σπιτιών",
+    "1,9 km"
+   ],
+   [
+    "Όριο δάσους κοντά στα σπίτια",
+    "1,2 km"
+   ],
+   [
+    "Εσωτερική ζώνη · 26 m",
+    "σχεδιάστηκε"
+   ],
+   [
+    "Εξωτερική ζώνη · 50 m",
+    "σχεδιάστηκε"
+   ],
+   [
+    "Κρουνοί στην περίμετρο",
+    "4 από 10"
+   ],
+   [
+    "Πρώτες ενέργειες, μηδενικός προϋπολογισμός",
+    "3"
+   ]
+  ],
+  "p1": "Πυκνά πεύκα 8 m από τα σπίτια",
+  "p2": "Μία μόνο έξοδος",
+  "p3": "Κενό κρουνών 240 m",
+  "lgIn": "Εσωτερική 26 m",
+  "lgOut": "Εξωτερική 50 m",
+  "lgHyd": "Κρουνός",
+  "cta2": "Δείτε τι κάνετε πρώτα →",
+  "resSmall": "ΕΤΟΙΜΟΤΗΤΑ",
+  "of100": "στα 100",
+  "scoreH": "Ετοιμότητα σήμερα: χαμηλή",
+  "scoreP": "Όχι ετυμηγορία – σημείο εκκίνησης. Το μεγαλύτερο μέρος του κενού διορθώνεται.",
+  "delta": "61 μετά τη φάση 1",
+  "today": "Σήμερα",
+  "afterLbl": "Μετά τη φάση 1",
+  "demoTag": "Χωριό επίδειξης · ενδεικτικοί αριθμοί · σύρετε για σύγκριση",
+  "firstH": "3 πράγματα για αρχή – ακόμα και με μηδενικό προϋπολογισμό",
+  "todo": [
+   [
+    "Καθαρισμός ξερών χόρτων και κλαδεμάτων στη βόρεια πλευρά",
+    "420 m · εθελοντές · 1 Σαββατοκύριακο",
+    "Χωρίς κόστος"
+   ],
+   [
+    "Ανύψωση κόμης δίπλα στο σχολείο",
+    "38 δέντρα · τοπικό συνεργείο",
+    "Χαμηλό κόστος"
+   ],
+   [
+    "Σήμανση και δοκιμή των 4 υπαρχόντων κρουνών",
+    "με την υπηρεσία ύδρευσης",
+    "Έτοιμη επιστολή"
+   ]
+  ],
+  "cta3": "Τώρα ανάλυση του οικισμού μου",
+  "cta3b": "Κοινοποίηση κάρτας ετοιμότητας",
+  "shareTop": "Κάρτα ετοιμότητας",
+  "cardSub": "Ετοιμότητα για δασικές πυρκαγιές · {name}",
+  "cToday": "ΣΗΜΕΡΑ",
+  "cAfter": "ΜΕΤΑ ΤΗ ΦΑΣΗ 1",
+  "arrow": "→",
+  "cardList": [
+   "Καθαρισμός χόρτων και κλαδεμάτων – βόρεια",
+   "Ανύψωση κόμης στο σχολείο",
+   "Δοκιμή των 4 κρουνών"
+  ],
+  "cardFt": "Προκαταρκτική εκτίμηση · όχι επίσημη βαθμολογία",
+  "wa": "Ετοιμότητα για δασικές πυρκαγιές – {t}: 38/100 σήμερα → 61 μετά από 3 βήματα χαμηλού κόστους (επίδειξη). Η {name} της Modern Forest δείχνει πού το δάσος συναντά τα σπίτια.",
+  "ctaWa": "Αποστολή στο WhatsApp",
+  "back": "‹ Πίσω",
+  "skip": "Παράλειψη",
+  "demoTown": "Χωριό επίδειξης",
+  "cta0d": "▶ Ταινία: ένα σπίτι απέναντι στη φωτιά",
+  "replay3d": "▶ Ξανά η τρισδιάστατη προσομοίωση"
+ },
+ "it": {
+  "rulerLbl": "bosco → casa più vicina",
+  "hook": "Quanto è vicino il bosco alle <span class=\"em\">vostre</span> case?",
+  "hookSub": "{name} trasforma una foto aerea in un piano antincendio per il vostro centro abitato – in circa un minuto.",
+  "cta0": "Analizza il mio centro abitato",
+  "cta0b": "Guardatelo su un paese di prova",
+  "cta0c": "▶ Video introduttivo",
+  "trust0": "Basato su principi antincendio pubblicati · Modern Forest",
+  "anSmall": "ANALISI",
+  "analysing": "Lettura di {t}",
+  "ticks": [
+   [
+    "Linea delle case individuata",
+    "1,9 km"
+   ],
+   [
+    "Margine del bosco vicino alle case",
+    "1,2 km"
+   ],
+   [
+    "Fascia interna · 26 m",
+    "disegnata"
+   ],
+   [
+    "Fascia esterna · 50 m",
+    "disegnata"
+   ],
+   [
+    "Idranti sul perimetro",
+    "4 su 10"
+   ],
+   [
+    "Primi interventi, budget zero",
+    "3"
+   ]
+  ],
+  "p1": "Pini fitti a 8 m dalle case",
+  "p2": "Una sola via d’uscita",
+  "p3": "Vuoto di idranti di 240 m",
+  "lgIn": "Interna 26 m",
+  "lgOut": "Esterna 50 m",
+  "lgHyd": "Idrante",
+  "cta2": "Vedete cosa fare per primo →",
+  "resSmall": "PREPARAZIONE",
+  "of100": "su 100",
+  "scoreH": "Preparazione oggi: bassa",
+  "scoreP": "Non è una sentenza – è un punto di partenza. Gran parte del divario si può colmare.",
+  "delta": "61 dopo la fase 1",
+  "today": "Oggi",
+  "afterLbl": "Dopo la fase 1",
+  "demoTag": "Paese di prova · numeri indicativi · trascinate per confrontare",
+  "firstH": "3 cose da fare per prime – anche a budget zero",
+  "todo": [
+   [
+    "Togliere erba secca e ramaglie sul margine nord",
+    "420 m · volontari · 1 fine settimana",
+    "Nessun costo"
+   ],
+   [
+    "Spalcare gli alberi accanto alla scuola",
+    "38 alberi · squadra locale",
+    "Costo basso"
+   ],
+   [
+    "Segnalare e provare i 4 idranti esistenti",
+    "con il gestore idrico",
+    "Lettera pronta"
+   ]
+  ],
+  "cta3": "Ora analizzate il mio centro abitato",
+  "cta3b": "Condividi la scheda di preparazione",
+  "shareTop": "Scheda di preparazione",
+  "cardSub": "Preparazione agli incendi · {name}",
+  "cToday": "OGGI",
+  "cAfter": "DOPO LA FASE 1",
+  "arrow": "→",
+  "cardList": [
+   "Erba e ramaglie – margine nord",
+   "Spalcatura vicino alla scuola",
+   "Prova dei 4 idranti"
+  ],
+  "cardFt": "Valutazione preliminare · non una valutazione ufficiale",
+  "wa": "Preparazione agli incendi di {t}: 38/100 oggi → 61 dopo 3 passi a basso costo (prova). {name} di Modern Forest mostra dove il bosco incontra le case.",
+  "ctaWa": "Invia su WhatsApp",
+  "back": "‹ Indietro",
+  "skip": "Salta",
+  "demoTown": "Paese di prova",
+  "cta0d": "▶ Film: una casa davanti al fuoco",
+  "replay3d": "▶ Rivedi la simulazione 3D"
+ },
+ "de": {
+  "rulerLbl": "Wald → nächstes Haus",
+  "hook": "Wie nah ist der Wald an <span class=\"em\">Ihren</span> Häusern?",
+  "hookSub": "{name} macht aus einem Luftbild einen Waldbrandschutzplan für Ihren Ort – in etwa einer Minute.",
+  "cta0": "Meinen Ort analysieren",
+  "cta0b": "An einem Beispieldorf ansehen",
+  "cta0c": "▶ Einführungsvideo",
+  "trust0": "Auf Grundlage veröffentlichter Waldbrandschutz-Grundsätze · Modern Forest",
+  "anSmall": "ANALYSE",
+  "analysing": "{t} wird gelesen",
+  "ticks": [
+   [
+    "Häuserlinie erkannt",
+    "1,9 km"
+   ],
+   [
+    "Waldrand nah an den Häusern",
+    "1,2 km"
+   ],
+   [
+    "Innerer Streifen · 26 m",
+    "eingezeichnet"
+   ],
+   [
+    "Äußerer Streifen · 50 m",
+    "eingezeichnet"
+   ],
+   [
+    "Hydranten am Rand",
+    "4 von 10"
+   ],
+   [
+    "Erste Schritte ohne Budget",
+    "3"
+   ]
+  ],
+  "p1": "Dichte Kiefern 8 m von den Häusern",
+  "p2": "Nur ein Ausweg",
+  "p3": "Hydrantenlücke 240 m",
+  "lgIn": "Innen 26 m",
+  "lgOut": "Außen 50 m",
+  "lgHyd": "Hydrant",
+  "cta2": "Sehen, was zuerst zu tun ist →",
+  "resSmall": "VORSORGE",
+  "of100": "von 100",
+  "scoreH": "Vorsorge heute: gering",
+  "scoreP": "Kein Urteil – ein Ausgangspunkt. Der größte Teil der Lücke lässt sich schließen.",
+  "delta": "61 nach Phase 1",
+  "today": "Heute",
+  "afterLbl": "Nach Phase 1",
+  "demoTag": "Beispieldorf · Beispielzahlen · zum Vergleichen ziehen",
+  "firstH": "3 Dinge zuerst – auch ohne Budget",
+  "todo": [
+   [
+    "Trockenes Gras und Schnittgut am Nordrand räumen",
+    "420 m · Freiwillige · 1 Wochenende",
+    "Kostenlos"
+   ],
+   [
+    "Bäume neben der Schule aufasten",
+    "38 Bäume · örtlicher Trupp",
+    "Geringe Kosten"
+   ],
+   [
+    "Die 4 vorhandenen Hydranten kennzeichnen und prüfen",
+    "mit dem Wasserversorger",
+    "Schreiben fertig"
+   ]
+  ],
+  "cta3": "Jetzt meinen Ort analysieren",
+  "cta3b": "Vorsorgekarte teilen",
+  "shareTop": "Vorsorgekarte",
+  "cardSub": "Waldbrandvorsorge · {name}",
+  "cToday": "HEUTE",
+  "cAfter": "NACH PHASE 1",
+  "arrow": "→",
+  "cardList": [
+   "Gras und Schnittgut räumen – Nordrand",
+   "Aufasten an der Schule",
+   "Die 4 Hydranten prüfen"
+  ],
+  "cardFt": "Vorläufige Einschätzung · keine amtliche Bewertung",
+  "wa": "Waldbrandvorsorge in {t}: heute 38/100 → 61 nach 3 günstigen Schritten (Beispiel). {name} von Modern Forest zeigt, wo der Wald auf die Häuser trifft.",
+  "ctaWa": "Per WhatsApp senden",
+  "back": "‹ Zurück",
+  "skip": "Überspringen",
+  "demoTown": "Beispieldorf",
+  "cta0d": "▶ Film: ein Haus im Feuer",
+  "replay3d": "▶ 3D-Simulation noch einmal ansehen"
+ },
+ "tr": {
+  "rulerLbl": "orman → en yakın ev",
+  "hook": "Orman <span class=\"em\">sizin</span> evlerinize ne kadar yakın?",
+  "hookSub": "{name} tek bir hava fotoğrafını yerleşiminiz için bir orman yangını koruma planına dönüştürür – yaklaşık bir dakikada.",
+  "cta0": "Yerleşimimi analiz et",
+  "cta0b": "Örnek bir köyde görün",
+  "cta0c": "▶ Tanıtım videosu",
+  "trust0": "Yayımlanmış yangın koruma ilkelerine dayanır · Modern Forest",
+  "anSmall": "ANALİZ",
+  "analysing": "{t} okunuyor",
+  "ticks": [
+   [
+    "Ev hattı tespit edildi",
+    "1,9 km"
+   ],
+   [
+    "Evlere yakın orman kenarı",
+    "1,2 km"
+   ],
+   [
+    "İç şerit · 26 m",
+    "çizildi"
+   ],
+   [
+    "Dış şerit · 50 m",
+    "çizildi"
+   ],
+   [
+    "Çevredeki hidrantlar",
+    "10’da 4"
+   ],
+   [
+    "Sıfır bütçeyle ilk işler",
+    "3"
+   ]
+  ],
+  "p1": "Evlere 8 m mesafede sık çamlar",
+  "p2": "Tek çıkış yolu",
+  "p3": "240 m hidrant boşluğu",
+  "lgIn": "İç 26 m",
+  "lgOut": "Dış 50 m",
+  "lgHyd": "Hidrant",
+  "cta2": "Önce ne yapılacağını görün →",
+  "resSmall": "HAZIRLIK",
+  "of100": "/ 100",
+  "scoreH": "Bugünkü hazırlık: düşük",
+  "scoreP": "Bir hüküm değil – bir başlangıç noktası. Açığın çoğu kapatılabilir.",
+  "delta": "1. aşamadan sonra 61",
+  "today": "Bugün",
+  "afterLbl": "1. aşamadan sonra",
+  "demoTag": "Örnek köy · temsilî rakamlar · karşılaştırmak için sürükleyin",
+  "firstH": "Önce yapılacak 3 şey – sıfır bütçeyle bile",
+  "todo": [
+   [
+    "Kuzey kenardaki kuru ot ve budama artıklarını temizleyin",
+    "420 m · gönüllüler · 1 hafta sonu",
+    "Maliyetsiz"
+   ],
+   [
+    "Okulun yanındaki ağaçların alt dallarını budayın",
+    "38 ağaç · yerel ekip",
+    "Düşük maliyet"
+   ],
+   [
+    "Mevcut 4 hidrantı işaretleyip test edin",
+    "su idaresiyle",
+    "Yazı hazır"
+   ]
+  ],
+  "cta3": "Şimdi yerleşimimi analiz et",
+  "cta3b": "Hazırlık kartını paylaş",
+  "shareTop": "Hazırlık kartı",
+  "cardSub": "Orman yangını hazırlığı · {name}",
+  "cToday": "BUGÜN",
+  "cAfter": "1. AŞAMADAN SONRA",
+  "arrow": "→",
+  "cardList": [
+   "Ot ve budama artıkları – kuzey kenar",
+   "Okulun yanında alt dal budaması",
+   "4 hidrantı test et"
+  ],
+  "cardFt": "Ön değerlendirme · resmî derece değildir",
+  "wa": "{t} orman yangını hazırlığı: bugün 38/100 → 3 düşük maliyetli adımdan sonra 61 (örnek). Modern Forest’ın {name} uygulaması ormanın evlerle buluştuğu yerleri gösterir.",
+  "ctaWa": "WhatsApp ile gönder",
+  "back": "‹ Geri",
+  "skip": "Geç",
+  "demoTown": "Örnek köy",
+  "cta0d": "▶ Film: ateşle karşı karşıya bir ev",
+  "replay3d": "▶ 3B simülasyonu yeniden izle"
+ },
+ "fr": {
+  "rulerLbl": "forêt → maison la plus proche",
+  "hook": "À quelle distance la forêt est-elle de <span class=\"em\">vos</span> maisons ?",
+  "hookSub": "{name} transforme une photo aérienne en plan de protection contre les feux pour votre commune – en une minute environ.",
+  "cta0": "Analyser ma commune",
+  "cta0b": "Voir sur un village de démonstration",
+  "cta0c": "▶ Vidéo de présentation",
+  "trust0": "Fondé sur des principes publiés de protection contre les feux · Modern Forest",
+  "anSmall": "ANALYSE",
+  "analysing": "Lecture de {t}",
+  "ticks": [
+   [
+    "Ligne des maisons détectée",
+    "1,9 km"
+   ],
+   [
+    "Lisière proche des maisons",
+    "1,2 km"
+   ],
+   [
+    "Bande intérieure · 26 m",
+    "tracée"
+   ],
+   [
+    "Bande extérieure · 50 m",
+    "tracée"
+   ],
+   [
+    "Poteaux en périphérie",
+    "4 sur 10"
+   ],
+   [
+    "Premières actions, budget nul",
+    "3"
+   ]
+  ],
+  "p1": "Pins denses à 8 m des maisons",
+  "p2": "Une seule sortie",
+  "p3": "Trou de 240 m sans poteau",
+  "lgIn": "Intérieure 26 m",
+  "lgOut": "Extérieure 50 m",
+  "lgHyd": "Poteau",
+  "cta2": "Voir par quoi commencer →",
+  "resSmall": "PRÉPARATION",
+  "of100": "sur 100",
+  "scoreH": "Préparation aujourd’hui : faible",
+  "scoreP": "Ce n’est pas un verdict – c’est un point de départ. L’essentiel de l’écart peut être comblé.",
+  "delta": "61 après la phase 1",
+  "today": "Aujourd’hui",
+  "afterLbl": "Après la phase 1",
+  "demoTag": "Village de démonstration · chiffres indicatifs · faites glisser pour comparer",
+  "firstH": "3 choses à faire d’abord – même avec un budget nul",
+  "todo": [
+   [
+    "Enlever l’herbe sèche et les rémanents en lisière nord",
+    "420 m · bénévoles · 1 week-end",
+    "Sans frais"
+   ],
+   [
+    "Élaguer les arbres près de l’école",
+    "38 arbres · équipe locale",
+    "Faible coût"
+   ],
+   [
+    "Signaler et tester les 4 poteaux existants",
+    "avec le service des eaux",
+    "Courrier prêt"
+   ]
+  ],
+  "cta3": "Maintenant, analyser ma commune",
+  "cta3b": "Partager la fiche de préparation",
+  "shareTop": "Fiche de préparation",
+  "cardSub": "Préparation aux feux de forêt · {name}",
+  "cToday": "AUJOURD’HUI",
+  "cAfter": "APRÈS LA PHASE 1",
+  "arrow": "→",
+  "cardList": [
+   "Herbe et rémanents – lisière nord",
+   "Élagage près de l’école",
+   "Tester les 4 poteaux"
+  ],
+  "cardFt": "Évaluation préliminaire · pas un classement officiel",
+  "wa": "Préparation aux feux de forêt de {t} : 38/100 aujourd’hui → 61 après 3 actions peu coûteuses (démo). {name} de Modern Forest montre où la forêt rencontre les maisons.",
+  "ctaWa": "Envoyer sur WhatsApp",
+  "back": "‹ Retour",
+  "skip": "Passer",
+  "demoTown": "Village de démonstration",
+  "cta0d": "▶ Film : une maison face au feu",
+  "replay3d": "▶ Revoir la simulation 3D"
+ },
+ "ko": {
+  "rulerLbl": "숲 → 가장 가까운 주택",
+  "hook": "숲은 <span class=\"em\">우리</span> 집과 얼마나 가까울까요?",
+  "hookSub": "{name}는 항공사진 한 장으로 우리 마을의 산불 방호 계획을 만듭니다 – 약 1분 만에.",
+  "cta0": "우리 마을 분석하기",
+  "cta0b": "예시 마을로 보기",
+  "cta0c": "▶ 소개 영상",
+  "trust0": "공개된 산불 방호 원칙에 기반 · Modern Forest",
+  "anSmall": "분석 중",
+  "analysing": "{t} 읽는 중",
+  "ticks": [
+   [
+    "주택선 찾음",
+    "1.9 km"
+   ],
+   [
+    "주택 가까운 숲 가장자리",
+    "1.2 km"
+   ],
+   [
+    "내부 구역 · 26 m",
+    "그림"
+   ],
+   [
+    "외부 구역 · 50 m",
+    "그림"
+   ],
+   [
+    "외곽 소화전",
+    "10개 중 4개"
+   ],
+   [
+    "예산 없이 할 첫 조치",
+    "3"
+   ]
+  ],
+  "p1": "주택에서 8 m 거리의 빽빽한 소나무",
+  "p2": "출구가 하나뿐",
+  "p3": "소화전 공백 240 m",
+  "lgIn": "내부 26 m",
+  "lgOut": "외부 50 m",
+  "lgHyd": "소화전",
+  "cta2": "먼저 할 일 보기 →",
+  "resSmall": "대비",
+  "of100": "/100",
+  "scoreH": "현재 대비: 낮음",
+  "scoreP": "판정이 아니라 출발점입니다. 대부분의 부족함은 고칠 수 있습니다.",
+  "delta": "1단계 후 61",
+  "today": "현재",
+  "afterLbl": "1단계 후",
+  "demoTag": "예시 마을 · 설명용 수치 · 끌어서 비교",
+  "firstH": "먼저 할 세 가지 – 예산이 없어도",
+  "todo": [
+   [
+    "북쪽 가장자리의 마른 풀과 잔가지 제거",
+    "420 m · 자원봉사 · 주말 하루",
+    "비용 없음"
+   ],
+   [
+    "학교 옆 나무 가지치기(수관 올리기)",
+    "38그루 · 지역 작업반",
+    "저비용"
+   ],
+   [
+    "기존 소화전 4개 표시·점검",
+    "상수도 사업소와",
+    "공문 준비됨"
+   ]
+  ],
+  "cta3": "이제 우리 마을 분석하기",
+  "cta3b": "대비 카드 공유",
+  "shareTop": "대비 카드",
+  "cardSub": "산불 대비 · {name}",
+  "cToday": "현재",
+  "cAfter": "1단계 후",
+  "arrow": "→",
+  "cardList": [
+   "북쪽 가장자리 풀·잔가지 제거",
+   "학교 옆 가지치기",
+   "소화전 4개 점검"
+  ],
+  "cardFt": "예비 평가 · 공식 등급 아님",
+  "wa": "{t}의 산불 대비: 현재 38/100 → 저비용 조치 3개 후 61(예시). Modern Forest의 {name}가 숲과 주택이 만나는 곳을 보여 줍니다.",
+  "ctaWa": "WhatsApp으로 보내기",
+  "back": "‹ 뒤로",
+  "skip": "건너뛰기",
+  "demoTown": "예시 마을",
+  "cta0d": "▶ 영상: 산불 앞의 집",
+  "replay3d": "▶ 3D 시뮬레이션 다시 보기"
+ },
+ "hr": {
+  "rulerLbl": "šuma → najbliža kuća",
+  "hook": "Koliko je šuma blizu <span class=\"em\">vašim</span> kućama?",
+  "hookSub": "{name} od jedne zračne snimke izrađuje plan zaštite od požara za vaše naselje – za otprilike minutu.",
+  "cta0": "Analiziraj moje naselje",
+  "cta0b": "Pogledaj na oglednom selu",
+  "cta0c": "▶ Uvodni video",
+  "trust0": "Prema objavljenim načelima zaštite od požara · Modern Forest",
+  "anSmall": "ANALIZA",
+  "analysing": "Čitam: {t}",
+  "ticks": [
+   [
+    "Pronađena linija kuća",
+    "1,9 km"
+   ],
+   [
+    "Rub šume blizu kuća",
+    "1,2 km"
+   ],
+   [
+    "Unutarnja zona · 26 m",
+    "ucrtano"
+   ],
+   [
+    "Vanjska zona · 50 m",
+    "ucrtano"
+   ],
+   [
+    "Hidranti na obodu",
+    "4 od 10"
+   ],
+   [
+    "Prve mjere bez proračuna",
+    "3"
+   ]
+  ],
+  "p1": "Gusti borovi 8 m od kuća",
+  "p2": "Samo jedan izlaz",
+  "p3": "Praznina bez hidranta 240 m",
+  "lgIn": "Unutarnja 26 m",
+  "lgOut": "Vanjska 50 m",
+  "lgHyd": "Hidrant",
+  "cta2": "Pogledajte što prvo →",
+  "resSmall": "PRIPREMLJENOST",
+  "of100": "od 100",
+  "scoreH": "Pripremljenost danas: niska",
+  "scoreP": "Nije presuda – nego polazište. Najveći dio razlike može se nadoknaditi.",
+  "delta": "61 nakon faze 1",
+  "today": "Danas",
+  "afterLbl": "Nakon faze 1",
+  "demoTag": "Ogledno selo · ilustrativni brojevi · povucite za usporedbu",
+  "firstH": "3 stvari za početak – i bez proračuna",
+  "todo": [
+   [
+    "Ukloniti suhu travu i granje na sjevernom rubu",
+    "420 m · volonteri · 1 vikend",
+    "Bez troška"
+   ],
+   [
+    "Podići krošnje uz školu",
+    "38 stabala · lokalna ekipa",
+    "Mali trošak"
+   ],
+   [
+    "Označiti i ispitati 4 postojeća hidranta",
+    "s vodovodom",
+    "Dopis spreman"
+   ]
+  ],
+  "cta3": "Sada analiziraj moje naselje",
+  "cta3b": "Podijeli karticu pripremljenosti",
+  "shareTop": "Kartica pripremljenosti",
+  "cardSub": "Pripremljenost za šumske požare · {name}",
+  "cToday": "DANAS",
+  "cAfter": "NAKON FAZE 1",
+  "arrow": "→",
+  "cardList": [
+   "Trava i granje – sjeverni rub",
+   "Podizanje krošanja uz školu",
+   "Ispitati 4 hidranta"
+  ],
+  "cardFt": "Preliminarna procjena · nije službena ocjena",
+  "wa": "Pripremljenost za šumske požare – {t}: danas 38/100 → 61 nakon 3 jeftina koraka (primjer). {name} tvrtke Modern Forest pokazuje gdje šuma dodiruje kuće.",
+  "ctaWa": "Pošalji na WhatsApp",
+  "back": "‹ Natrag",
+  "skip": "Preskoči",
+  "demoTown": "Ogledno selo",
+  "cta0d": "▶ Film: kuća pred vatrom",
+  "replay3d": "▶ Ponovno 3D simulacija"
+ }
+}

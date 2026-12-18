@@ -1,0 +1,324 @@
+{
+ "en": {
+  "intro": "I do this work as a service, because every community that gets ready in time is one less home lost to fire. So I leave it to you to decide what the plan is worth to you. Whatever you give helps me reach the next community.",
+  "other": "What is it worth to you? ($)",
+  "empty": "Write what the plan is worth to you.",
+  "up": "Get the full plan – you decide what it's worth to you.",
+  "btn": "Get my full plan",
+  "lo": [
+   "Thank you for wanting to be part of this. So that you get the full plan too, we kept it at $4.99 – our lowest price.",
+   "I value every amount. So that I can keep reaching more communities, the lowest I can accept is $4.99 – I've updated it for you.",
+   "Every amount is welcome. So that the full plan reaches you too, it's been updated to $19, our lowest price.",
+   "I want every community to get its plan. To make that work, the minimum is $4.99 – I've set it for you."
+  ],
+  "hi": [
+   "Wow, thank you! Because of you I'll reach the next community.",
+   "You nailed it. You're helping me help one more community.",
+   "Well done. This is exactly what keeps me going.",
+   "Thank you so much! Now you're part of keeping communities safe too."
+  ],
+  "big": [
+   "How wonderful! You're not only getting ready yourselves – you're helping the next community get ready too.",
+   "Wow. That's moving. Thank you on behalf of everyone this plan will help."
+  ]
+ },
+ "ar": {
+  "intro": "أقوم بهذا العمل كخدمة، لأن كل بلدة تستعد في الوقت المناسب تعني بيتًا أقل يحترق. لذلك أترك لكم أن تقرروا كم تساوي الخطة بالنسبة لكم. ما تقدمونه يساعدني على الوصول إلى البلدة التالية.",
+  "other": "كم تساوي لكم؟ ($)",
+  "empty": "اكتبوا كم تساوي الخطة بالنسبة لكم.",
+  "up": "احصلوا على الخطة الكاملة – أنتم تقررون كم تساوي لكم.",
+  "btn": "احصلوا على الخطة الكاملة",
+  "lo": [
+   "شكرًا لأنكم تريدون أن تكونوا جزءًا من هذا. لكي تحصلوا أنتم أيضًا على الخطة الكاملة، أبقيناها عند 4.99$ – أدنى سعر لدينا.",
+   "أقدّر كل مبلغ. لكي أستمر في الوصول إلى بلدات أخرى، أقل مبلغ يمكنني قبوله هو 4.99$ – وقد حدّثته لكم.",
+   "كل مبلغ مُرحَّب به. لكي تصلكم الخطة الكاملة أيضًا، تم تحديث المبلغ إلى 4.99$، أدنى سعر لدينا.",
+   "أريد أن تحصل كل بلدة على خطتها. لكي ينجح ذلك، الحد الأدنى هو 4.99$ – وقد حددته لكم."
+  ],
+  "hi": [
+   "واو، شكرًا! بفضلكم سأصل إلى البلدة التالية.",
+   "أحسنتم. أنتم تساعدونني على مساعدة بلدة أخرى.",
+   "كل الاحترام. هذا بالضبط ما يجعلني أستمر.",
+   "شكرًا جزيلًا! الآن أنتم أيضًا جزء من حماية البلدات."
+  ],
+  "big": [
+   "رائع! أنتم لا تستعدون لأنفسكم فقط – بل تساعدون البلدة التالية على الاستعداد أيضًا.",
+   "واو. هذا مؤثر. شكرًا باسم كل من ستساعده هذه الخطة."
+  ]
+ },
+ "es": {
+  "intro": "Hago este trabajo como un servicio, porque cada comunidad que se prepara a tiempo es una casa menos que se quema. Por eso dejo en tus manos decidir cuánto vale el plan para ti. Lo que aportes me ayuda a llegar a la siguiente comunidad.",
+  "other": "¿Cuánto vale para ti? (€)",
+  "empty": "Escribe cuánto vale el plan para ti.",
+  "up": "Consigue el plan completo – tú decides cuánto vale para ti.",
+  "btn": "Quiero mi plan completo",
+  "lo": [
+   "Gracias por querer ser parte de esto. Para que tú también recibas el plan completo, lo dejamos en 4,99 €, nuestro precio más bajo.",
+   "Valoro cualquier importe. Para poder seguir llegando a más comunidades, lo mínimo que puedo aceptar es 4,99 €; ya lo actualicé por ti.",
+   "Todo importe es bienvenido. Para que el plan completo también te llegue a ti, se actualizó a 4,99 €, nuestro precio más bajo.",
+   "Quiero que cada comunidad tenga su plan. Para que funcione, el mínimo es 4,99 €; ya lo ajusté por ti."
+  ],
+  "hi": [
+   "¡Guau, gracias! Gracias a ti llegaré a la siguiente comunidad.",
+   "¡Te luciste! Me ayudas a ayudar a una comunidad más.",
+   "Bien hecho. Esto es justo lo que me permite seguir.",
+   "¡Muchas gracias! Ahora tú también eres parte de proteger a las comunidades."
+  ],
+  "big": [
+   "¡Qué maravilla! No solo te preparas tú: ayudas a que la siguiente comunidad también se prepare.",
+   "Guau. Me emociona. Gracias en nombre de todos a quienes este plan ayudará."
+  ]
+ },
+ "pt": {
+  "intro": "Faço este trabalho como um serviço, porque cada comunidade que se prepara a tempo é uma casa a menos que arde. Por isso deixo-te decidir quanto vale o plano para ti. O que deres ajuda-me a chegar à próxima comunidade.",
+  "other": "Quanto vale para ti? (€)",
+  "empty": "Escreve quanto vale o plano para ti.",
+  "up": "Obtém o plano completo – tu decides quanto vale para ti.",
+  "btn": "Quero o plano completo",
+  "lo": [
+   "Obrigada por quereres fazer parte disto. Para que também recebas o plano completo, mantivemo-lo nos 4,99 €, o nosso preço mais baixo.",
+   "Valorizo qualquer valor. Para poder continuar a chegar a mais comunidades, o mínimo que posso aceitar é 4,99 € – já o atualizei por ti.",
+   "Qualquer valor é bem-vindo. Para que o plano completo também chegue a ti, foi atualizado para 4,99 €, o nosso preço mais baixo.",
+   "Quero que cada comunidade tenha o seu plano. Para isso funcionar, o mínimo é 4,99 € – já o acertei por ti."
+  ],
+  "hi": [
+   "Uau, obrigada! Graças a ti vou chegar à próxima comunidade.",
+   "Arrasaste! Estás a ajudar-me a ajudar mais uma comunidade.",
+   "Muito bem. É exatamente isto que me faz continuar.",
+   "Muito obrigada! Agora também fazes parte da proteção das comunidades."
+  ],
+  "big": [
+   "Que maravilha! Não te estás só a preparar a ti – estás a ajudar a próxima comunidade a preparar-se também.",
+   "Uau. Isto emociona-me. Obrigada em nome de todos os que este plano vai ajudar."
+  ]
+ },
+ "ru": {
+  "intro": "Я делаю эту работу как службу, потому что каждый посёлок, подготовившийся вовремя, – это на один сгоревший дом меньше. Поэтому решать, сколько стоит для вас этот план, – вам. Ваш вклад поможет мне добраться до следующего посёлка.",
+  "other": "Сколько это стоит для вас? ($)",
+  "empty": "Напишите, сколько для вас стоит этот план.",
+  "up": "Получите полный план – вы сами решаете, сколько он для вас стоит.",
+  "btn": "Получить полный план",
+  "lo": [
+   "Спасибо, что хотите быть частью этого. Чтобы полный план достался и вам, мы оставили цену $4.99 – это наша минимальная цена.",
+   "Я ценю любую сумму. Чтобы и дальше помогать новым посёлкам, минимум, который я могу принять, – $19. Я обновила сумму за вас.",
+   "Любая сумма принимается с благодарностью. Чтобы полный план дошёл и до вас, сумма обновлена до $4.99 – это наша минимальная цена.",
+   "Я хочу, чтобы каждый посёлок получил свой план. Чтобы это работало, минимум – $19. Я выставила его за вас."
+  ],
+  "hi": [
+   "Ух ты, спасибо! Благодаря вам я доберусь до следующего посёлка.",
+   "Вы молодцы! Вы помогаете мне помочь ещё одному посёлку.",
+   "Браво. Именно это даёт мне силы продолжать.",
+   "Огромное спасибо! Теперь и вы участвуете в защите посёлков."
+  ],
+  "big": [
+   "Как здорово! Вы готовитесь не только сами – вы помогаете подготовиться и следующему посёлку.",
+   "Ух ты. Это трогает. Спасибо от имени всех, кому поможет этот план."
+  ]
+ },
+ "ka": {
+  "intro": "ამ საქმეს სამსახურად ვაკეთებ, რადგან ყოველი დასახლება, რომელიც დროულად ემზადება, ერთი დამწვარი სახლით ნაკლებს ნიშნავს. ამიტომ თქვენ გადაწყვიტეთ, რამდენი ღირს ეს გეგმა თქვენთვის. თქვენი წვლილი შემდეგ დასახლებამდე მისვლაში დამეხმარება.",
+  "other": "რამდენი ღირს თქვენთვის? ($)",
+  "empty": "ჩაწერეთ, რამდენი ღირს გეგმა თქვენთვის.",
+  "up": "მიიღეთ სრული გეგმა – თქვენ წყვეტთ, რამდენი ღირს ის თქვენთვის.",
+  "btn": "მინდა სრული გეგმა",
+  "lo": [
+   "მადლობა, რომ ამის ნაწილი გსურთ იყოთ. რომ სრული გეგმა თქვენც მიიღოთ, ის $4.99-ზე დავტოვეთ – ეს ჩვენი ყველაზე დაბალი ფასია.",
+   "ყველა თანხას ვაფასებ. რომ სხვა დასახლებებამდეც მივიდე, მინიმუმი, რისი მიღებაც შემიძლია, $4.99-ია – თქვენთვის განვაახლე.",
+   "ნებისმიერი თანხა სიხარულით მიიღება. რომ სრული გეგმა თქვენც მოგივიდეთ, თანხა $4.99-მდე განახლდა – ეს ჩვენი ყველაზე დაბალი ფასია.",
+   "მინდა, ყველა დასახლებამ მიიღოს თავისი გეგმა. ამისთვის მინიმუმი $4.99-ია – თქვენთვის დავაყენე."
+  ],
+  "hi": [
+   "ვაუ, მადლობა! თქვენი წყალობით შემდეგ დასახლებამდე მივალ.",
+   "ყოჩაღ! თქვენ მეხმარებით კიდევ ერთი დასახლების დახმარებაში.",
+   "ბრავო. სწორედ ეს მაძლევს გაგრძელების ძალას.",
+   "დიდი მადლობა! ახლა თქვენც დასახლებების დაცვის ნაწილი ხართ."
+  ],
+  "big": [
+   "რა მშვენიერია! თქვენ მხოლოდ თავად კი არ ემზადებით – შემდეგ დასახლებასაც ეხმარებით მომზადებაში.",
+   "ვაუ. ეს გულს მიჩუყებს. მადლობა ყველას სახელით, ვისაც ეს გეგმა დაეხმარება."
+  ]
+ },
+ "ja": {
+  "intro": "この仕事は奉仕として行っています。間に合うように備えた地域が1つ増えるたびに、火災で失われる家が1軒減るからです。ですから、この計画にどれだけの価値があるかは、あなたに決めていただきます。いただいた金額は、次の地域に届くための力になります。",
+  "other": "あなたにとっての価値は?($)",
+  "empty": "計画があなたにとってどれだけの価値か、入力してください。",
+  "up": "完全な計画を受け取る――価値はあなたが決めます。",
+  "btn": "完全な計画を受け取る",
+  "lo": [
+   "参加しようとしてくださり、ありがとうございます。完全な計画をお届けできるよう、最低価格の$4.99にしました。",
+   "どんな金額も大切です。より多くの地域に届け続けるため、お受けできる最低額は$4.99です。こちらで調整しました。",
+   "どんな金額でも歓迎です。完全な計画をお届けできるよう、最低価格の$4.99に更新しました。",
+   "すべての地域に計画が届いてほしいと思っています。そのため最低額は$4.99です。こちらで設定しました。"
+  ],
+  "hi": [
+   "わあ、ありがとうございます!おかげで次の地域に届けられます。",
+   "ありがとうございます。もう1つの地域を助ける力になります。",
+   "素晴らしいです。これが私の原動力です。",
+   "本当にありがとうございます!あなたも地域を守る仲間です。"
+  ],
+  "big": [
+   "なんて素晴らしい!ご自身の備えだけでなく、次の地域の備えも助けてくださっています。",
+   "感動しました。この計画が助けるすべての人を代表して、ありがとうございます。"
+  ]
+ },
+ "el": {
+  "intro": "Κάνω αυτή τη δουλειά ως υπηρεσία, γιατί κάθε οικισμός που προετοιμάζεται έγκαιρα σημαίνει ένα σπίτι λιγότερο χαμένο στη φωτιά. Γι’ αυτό σας αφήνω να αποφασίσετε πόσο αξίζει για εσάς το σχέδιο. Ό,τι δώσετε με βοηθά να φτάσω στον επόμενο οικισμό.",
+  "other": "Πόσο αξίζει για εσάς; (€)",
+  "empty": "Γράψτε πόσο αξίζει για εσάς το σχέδιο.",
+  "up": "Αποκτήστε το πλήρες σχέδιο – εσείς αποφασίζετε πόσο αξίζει.",
+  "btn": "Θέλω το πλήρες σχέδιο",
+  "lo": [
+   "Σας ευχαριστώ που θέλετε να συμμετέχετε. Για να πάρετε κι εσείς το πλήρες σχέδιο, το κρατήσαμε στα 4,99 € – τη χαμηλότερη τιμή μας.",
+   "Εκτιμώ κάθε ποσό. Για να συνεχίσω να φτάνω σε περισσότερους οικισμούς, το ελάχιστο που μπορώ να δεχτώ είναι 4,99 € – το ενημέρωσα για εσάς.",
+   "Κάθε ποσό είναι ευπρόσδεκτο. Για να φτάσει και σε εσάς το πλήρες σχέδιο, ενημερώθηκε στα 4,99 €, τη χαμηλότερη τιμή μας.",
+   "Θέλω κάθε οικισμός να πάρει το σχέδιό του. Για να γίνει αυτό, το ελάχιστο είναι 4,99 € – το όρισα για εσάς."
+  ],
+  "hi": [
+   "Ευχαριστώ πολύ! Χάρη σε εσάς θα φτάσω στον επόμενο οικισμό.",
+   "Το πετύχατε. Με βοηθάτε να βοηθήσω άλλον έναν οικισμό.",
+   "Μπράβο. Αυτό ακριβώς με κρατά να συνεχίζω.",
+   "Σας ευχαριστώ πολύ! Τώρα είστε κι εσείς μέρος της προστασίας των οικισμών."
+  ],
+  "big": [
+   "Υπέροχο! Δεν προετοιμάζεστε μόνο εσείς – βοηθάτε και τον επόμενο οικισμό να προετοιμαστεί.",
+   "Συγκινητικό. Σας ευχαριστώ εκ μέρους όλων όσοι θα βοηθηθούν από αυτό το σχέδιο."
+  ]
+ },
+ "it": {
+  "intro": "Faccio questo lavoro come un servizio, perché ogni centro abitato che si prepara in tempo è una casa in meno persa nel fuoco. Per questo lascio a voi decidere quanto vale per voi il piano. Quello che date mi aiuta a raggiungere il prossimo centro abitato.",
+  "other": "Quanto vale per voi? (€)",
+  "empty": "Scrivete quanto vale per voi il piano.",
+  "up": "Ottenete il piano completo – decidete voi quanto vale.",
+  "btn": "Voglio il piano completo",
+  "lo": [
+   "Grazie per voler partecipare. Perché riceviate anche voi il piano completo, l’abbiamo tenuto a 4,99 € – il nostro prezzo più basso.",
+   "Apprezzo ogni importo. Per continuare a raggiungere altri centri abitati, il minimo che posso accettare è 4,99 € – l’ho aggiornato per voi.",
+   "Ogni importo è benvenuto. Perché il piano completo arrivi anche a voi, è stato aggiornato a 4,99 €, il nostro prezzo più basso.",
+   "Voglio che ogni centro abitato abbia il suo piano. Per renderlo possibile, il minimo è 4,99 € – l’ho impostato per voi."
+  ],
+  "hi": [
+   "Grazie davvero! Grazie a voi raggiungerò il prossimo centro abitato.",
+   "Ottimo. Mi aiutate ad aiutare un altro centro abitato.",
+   "Bravi. È proprio questo che mi fa andare avanti.",
+   "Grazie mille! Ora anche voi fate parte di chi protegge le comunità."
+  ],
+  "big": [
+   "Che bello! Non vi state preparando solo voi – state aiutando anche il prossimo centro abitato a prepararsi.",
+   "Commovente. Grazie a nome di tutti quelli che questo piano aiuterà."
+  ]
+ },
+ "de": {
+  "intro": "Ich mache diese Arbeit als Dienst, denn jeder Ort, der sich rechtzeitig vorbereitet, ist ein Haus weniger, das im Feuer verloren geht. Deshalb überlasse ich Ihnen, was der Plan Ihnen wert ist. Was Sie geben, hilft mir, den nächsten Ort zu erreichen.",
+  "other": "Was ist es Ihnen wert? (€)",
+  "empty": "Schreiben Sie, was Ihnen der Plan wert ist.",
+  "up": "Holen Sie sich den vollständigen Plan – Sie entscheiden, was er Ihnen wert ist.",
+  "btn": "Ich will den vollständigen Plan",
+  "lo": [
+   "Danke, dass Sie dabei sein wollen. Damit auch Sie den vollständigen Plan bekommen, haben wir ihn bei 4,99 € gelassen – unserem niedrigsten Preis.",
+   "Ich schätze jeden Betrag. Damit ich weitere Orte erreichen kann, ist das Minimum, das ich annehmen kann, 4,99 € – ich habe es für Sie angepasst.",
+   "Jeder Betrag ist willkommen. Damit der vollständige Plan auch Sie erreicht, wurde er auf 4,99 € gesetzt, unseren niedrigsten Preis.",
+   "Ich möchte, dass jeder Ort seinen Plan bekommt. Damit das klappt, liegt das Minimum bei 4,99 € – ich habe es für Sie eingestellt."
+  ],
+  "hi": [
+   "Wow, danke! Dank Ihnen erreiche ich den nächsten Ort.",
+   "Großartig. Sie helfen mir, noch einem Ort zu helfen.",
+   "Sehr gut. Genau das treibt mich an.",
+   "Vielen Dank! Jetzt gehören auch Sie zu denen, die Orte schützen."
+  ],
+  "big": [
+   "Wie schön! Sie bereiten nicht nur sich selbst vor – Sie helfen auch dem nächsten Ort.",
+   "Das berührt mich. Danke im Namen aller, denen dieser Plan helfen wird."
+  ]
+ },
+ "tr": {
+  "intro": "Bu işi bir hizmet olarak yapıyorum, çünkü zamanında hazırlanan her yerleşim, yangında kaybedilmeyen bir ev demek. Bu yüzden planın sizin için ne kadar değerli olduğuna siz karar verin. Verdiğiniz her şey bir sonraki yerleşime ulaşmama yardım eder.",
+  "other": "Sizin için değeri ne? ($)",
+  "empty": "Planın sizin için değerini yazın.",
+  "up": "Eksiksiz planı alın – değerine siz karar verin.",
+  "btn": "Eksiksiz planı istiyorum",
+  "lo": [
+   "Katılmak istediğiniz için teşekkürler. Eksiksiz plan size de ulaşsın diye en düşük fiyatımız olan $4.99’da tuttuk.",
+   "Her tutarı değerli buluyorum. Daha fazla yerleşime ulaşmaya devam edebilmem için kabul edebileceğim en düşük tutar $4.99 – sizin için güncelledim.",
+   "Her tutar memnuniyetle karşılanır. Eksiksiz plan size de ulaşsın diye en düşük fiyatımız olan $4.99’a güncellendi.",
+   "Her yerleşimin kendi planına sahip olmasını istiyorum. Bunun için en düşük tutar $4.99 – sizin için ayarladım."
+  ],
+  "hi": [
+   "Çok teşekkürler! Sayenizde bir sonraki yerleşime ulaşacağım.",
+   "Harika. Bir yerleşime daha yardım etmeme yardım ediyorsunuz.",
+   "Çok güzel. Beni devam ettiren tam da bu.",
+   "Çok teşekkür ederim! Artık siz de yerleşimleri koruyanlardansınız."
+  ],
+  "big": [
+   "Ne güzel! Yalnızca kendiniz hazırlanmıyorsunuz – bir sonraki yerleşimin hazırlanmasına da yardım ediyorsunuz.",
+   "Çok etkileyici. Bu planın yardım edeceği herkes adına teşekkür ederim."
+  ]
+ },
+ "fr": {
+  "intro": "Je fais ce travail comme un service, car chaque commune qui se prépare à temps, c’est une maison de moins perdue dans le feu. Je vous laisse donc décider de ce que vaut ce plan pour vous. Ce que vous donnez m’aide à atteindre la commune suivante.",
+  "other": "Combien cela vaut-il pour vous ? (€)",
+  "empty": "Indiquez ce que vaut le plan pour vous.",
+  "up": "Obtenez le plan complet – c’est vous qui décidez de sa valeur.",
+  "btn": "Je veux le plan complet",
+  "lo": [
+   "Merci de vouloir participer. Pour que vous receviez aussi le plan complet, nous l’avons maintenu à 4,99 € – notre prix le plus bas.",
+   "Chaque montant compte. Pour continuer à atteindre d’autres communes, le minimum que je peux accepter est de 4,99 € – je l’ai mis à jour pour vous.",
+   "Tout montant est le bienvenu. Pour que le plan complet vous parvienne aussi, il a été ajusté à 4,99 €, notre prix le plus bas.",
+   "Je veux que chaque commune ait son plan. Pour que ce soit possible, le minimum est de 4,99 € – je l’ai réglé pour vous."
+  ],
+  "hi": [
+   "Merci beaucoup ! Grâce à vous, j’atteindrai la commune suivante.",
+   "Bravo. Vous m’aidez à aider une commune de plus.",
+   "Très bien. C’est exactement ce qui me fait avancer.",
+   "Merci infiniment ! Vous faites désormais partie de ceux qui protègent les communes."
+  ],
+  "big": [
+   "Formidable ! Vous ne vous préparez pas seulement vous-même – vous aidez aussi la commune suivante à se préparer.",
+   "C’est touchant. Merci au nom de tous ceux que ce plan aidera."
+  ]
+ },
+ "ko": {
+  "intro": "저는 이 일을 봉사로 합니다. 제때 대비한 마을이 하나 늘 때마다 산불로 잃는 집이 하나 줄기 때문입니다. 그래서 이 계획이 여러분께 얼마의 가치가 있는지는 여러분이 정하시도록 합니다. 주신 금액은 다음 마을에 닿는 힘이 됩니다.",
+  "other": "여러분께 얼마의 가치가 있나요? ($)",
+  "empty": "이 계획이 여러분께 얼마의 가치가 있는지 적어 주세요.",
+  "up": "완전한 계획을 받으세요 – 가치는 여러분이 정합니다.",
+  "btn": "완전한 계획 받기",
+  "lo": [
+   "함께해 주셔서 고맙습니다. 완전한 계획을 받으실 수 있도록 최저 가격인 $4.99로 맞췄습니다.",
+   "어떤 금액이든 소중합니다. 더 많은 마을에 닿기 위해 받을 수 있는 최저 금액은 $4.99입니다 – 그렇게 조정했습니다.",
+   "어떤 금액도 환영합니다. 완전한 계획이 전해지도록 최저 가격인 $4.99로 맞췄습니다.",
+   "모든 마을이 계획을 갖기를 바랍니다. 그래서 최저 금액은 $4.99입니다 – 그렇게 설정했습니다."
+  ],
+  "hi": [
+   "정말 고맙습니다! 덕분에 다음 마을에 닿을 수 있습니다.",
+   "고맙습니다. 마을 하나를 더 돕는 힘이 됩니다.",
+   "훌륭합니다. 이것이 제가 계속하는 이유입니다.",
+   "정말 감사합니다! 이제 여러분도 마을을 지키는 사람입니다."
+  ],
+  "big": [
+   "멋집니다! 여러분 스스로 대비할 뿐 아니라 다음 마을의 대비도 돕고 계십니다.",
+   "감동입니다. 이 계획이 도울 모든 분을 대신해 감사드립니다."
+  ]
+ },
+ "hr": {
+  "intro": "Ovaj posao radim kao uslugu, jer svako naselje koje se na vrijeme pripremi znači jednu kuću manje izgubljenu u požaru. Zato vama prepuštam da odlučite koliko vam plan vrijedi. Što god date, pomaže mi stići do sljedećeg naselja.",
+  "other": "Koliko vam vrijedi? (€)",
+  "empty": "Upišite koliko vam plan vrijedi.",
+  "up": "Uzmite potpuni plan – vi odlučujete koliko vrijedi.",
+  "btn": "Želim potpuni plan",
+  "lo": [
+   "Hvala što želite sudjelovati. Kako biste i vi dobili potpuni plan, zadržali smo ga na 4,99 € – našoj najnižoj cijeni.",
+   "Cijenim svaki iznos. Da bih nastavio stizati do novih naselja, najmanje što mogu prihvatiti je 4,99 € – to sam vam namjestio.",
+   "Svaki je iznos dobrodošao. Kako bi potpuni plan stigao i do vas, postavljen je na 4,99 €, našu najnižu cijenu.",
+   "Želim da svako naselje dobije svoj plan. Zato je najmanji iznos 4,99 € – postavio sam ga za vas."
+  ],
+  "hi": [
+   "Hvala vam! Zahvaljujući vama stići ću do sljedećeg naselja.",
+   "Odlično. Pomažete mi pomoći još jednom naselju.",
+   "Bravo. Upravo me to tjera naprijed.",
+   "Hvala vam od srca! Sada ste i vi dio onih koji čuvaju naselja."
+  ],
+  "big": [
+   "Divno! Ne pripremate se samo vi – pomažete i sljedećem naselju da se pripremi.",
+   "Dirljivo. Hvala u ime svih kojima će ovaj plan pomoći."
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+/* country under the Sylvia name */
+try{(function(v){var D={en:'',il:'IL',ma:'MA',sa:'SA',es:'ES',pt:'PT',ka:'GE',ru:'IL',ja:'JP',hr:'HR',ko:'KR',fr:'FR',tr:'TR',de:'DE',it:'IT',el:'GR'},L={en:'en',il:'ar',ma:'ar',sa:'ar',es:'es',pt:'pt',ka:'ka',ru:'ru',ja:'ja',hr:'hr',ko:'ko',fr:'fr',tr:'tr',de:'de',it:'it',el:'el'}[v]||'en',c=D[v];
+if(v==='en'||v==='es'||v==='pt'||v==='ru'||v==='fr'){var ls=navigator.languages||[navigator.language];for(var i=0;i<ls.length;i++){var m=/^[a-z]{2,3}-([A-Za-z]{2})$/.exec(ls[i]||'');if(m){c=m[1].toUpperCase();break}}}
+if(!c)c='US';var nm=c;try{nm=new Intl.DisplayNames([L],{type:'region'}).of(c)||c}catch(_){}
+var KA={GE:'საქართველო',US:'აშშ',IL:'ისრაელი',RU:'რუსეთი',UA:'უკრაინა',TR:'თურქეთი',AM:'სომხეთი',AZ:'აზერბაიჯანი',DE:'გერმანია',GB:'დიდი ბრიტანეთი'};if(L==='ka'&&KA[c])nm=KA[c];if(nm===c){try{nm=new Intl.DisplayNames(['en'],{type:'region'}).of(c)||c}catch(_){}}
+function add(){if(c==='IL')return;document.querySelectorAll('.sp-name').forEach(function(e){var n=e.nextElementSibling;if(n&&n.classList.contains('mfCty'))return;var d=document.createElement('div');d.className='mfCty';d.textContent=nm;d.style.cssText='font-size:13px;letter-spacing:3px;text-transform:uppercase;opacity:.8;font-weight:700;margin:-2px 0 6px;color:#e9a817';e.insertAdjacentElement('afterend',d)})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();setTimeout(add,1200)})('@V@')}catch(_){}

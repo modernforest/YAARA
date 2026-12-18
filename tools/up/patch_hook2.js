@@ -1,0 +1,10 @@
+/* interactive first-run hook v2 */
+{function mfxHookHTML(){let b=(window.__MF&&window.__MF.X&&window.__MF.X.hook2)||'';if(!b){const el=document.getElementById('mfx_src_hook2');b=el?el.textContent.trim():''}if(!b)return '';try{const bin=atob(b),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return new TextDecoder().decode(u)}catch(_){return ''}}
+window.__mfxHook2=function(cb){const html=mfxHookHTML();if(!html){cb&&cb();return false}if(document.getElementById('mfxHook2'))return true;
+ const L=(document.documentElement.lang||'he').slice(0,2);const lang=['he','en','ar','es','pt','ka','ru'].includes(L)?L:'en';
+ const pre='<script>window.__MFQ="skip2027=1&lang='+lang+'"<\/script>';const doc=html.replace(/<head[^>]*>/i,m=>m+pre);
+ const o=document.createElement('div');o.id='mfxHook2';o.style.cssText='position:fixed;inset:0;z-index:2147483630;background:#000';
+ const f=document.createElement('iframe');f.srcdoc=doc;f.setAttribute('allow','autoplay');f.style.cssText='border:0;width:100%;height:100%;display:block';o.appendChild(f);const xb=document.createElement('button');xb.textContent='✕';xb.setAttribute('aria-label','close');xb.style.cssText='position:absolute;bottom:14px;left:14px;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.45);color:#fff;font-size:14px;opacity:0;transition:opacity .4s;z-index:2';setTimeout(()=>{xb.style.opacity='.7'},4000);o.appendChild(xb);document.body.appendChild(o);
+ let done=false;const fin=(k)=>{if(done)return;done=true;window.removeEventListener('message',onm);o.remove();try{localStorage.setItem('mfx_hook6','1')}catch(_){}
+  if(k==='analyse'){setTimeout(()=>{const h=document.getElementById('hero')||document.getElementById('map');if(h)h.scrollIntoView({behavior:'smooth',block:'center'});const t=document.getElementById('geTown');if(t)t.focus({preventScroll:true})},200)}cb&&cb(k)};
+ xb.onclick=()=>fin('skip');const onm=e=>{const d=e&&e.data;if(d&&d.mfHook&&e.source===f.contentWindow)fin(d.mfHook)};window.addEventListener('message',onm);return true};}
