@@ -1,0 +1,154 @@
+{
+ "country": "ja",
+ "docs": [
+  {
+   "id": "ja-shinrin",
+   "title": "森林法（昭和二十六年法律第二百四十九号）",
+   "short": "森林法",
+   "url": "https://laws.e-gov.go.jp/law/326AC1000000249",
+   "file": "sources/ja/shinrinho.xml",
+   "edition": "Current consolidated text from the e-Gov law API (laws.e-gov.go.jp/api/1/lawdata/326AC1000000249), retrieved 2026-12-18",
+   "secondary": false
+  },
+  {
+   "id": "ja-shobo",
+   "title": "消防法（昭和二十三年法律第百八十六号）",
+   "short": "消防法",
+   "url": "https://laws.e-gov.go.jp/law/323AC1000000186",
+   "file": "sources/ja/shoboho.xml",
+   "edition": "Current consolidated text from the e-Gov law API (laws.e-gov.go.jp/api/1/lawdata/323AC1000000186), retrieved 2026-12-18",
+   "secondary": false
+  },
+  {
+   "id": "ja-fdma",
+   "title": "林野火災への備え（総務省消防庁）",
+   "short": "消防庁 林野火災への備え",
+   "url": "https://www.fdma.go.jp/mission/prevention/rinyakasai/sonae.html",
+   "file": "sources/ja/fdma_sonae.html",
+   "edition": "Web page as downloaded 2026-12-18 (mentions events to April 2026)",
+   "secondary": false
+  }
+ ],
+ "cites": [
+  {
+   "id": "ja-shinrin-21-1",
+   "doc": "ja-shinrin",
+   "section": "第二十一条第一項",
+   "quote": "森林又は森林に接近している政令で定める範囲内にある原野、山岳、荒廃地その他の土地においては、その森林又は土地の所在する市町村の長の許可を受けてその指示するところに従つてでなければ火入れをしてはならない。",
+   "types": [
+    "general"
+   ],
+   "topic": "Burning in or near forest needs permit"
+  },
+  {
+   "id": "ja-shinrin-22",
+   "doc": "ja-shinrin",
+   "section": "第二十二条",
+   "quote": "前条第一項の森林又は土地において火入をする者は、あらかじめ必要な防火の設備をし、且つ、火入をしようとする森林又は土地に接近している農林水産省令で定める範囲内にある立木竹の所有者又は管理者にその旨を通知しなければならない。",
+   "types": [
+    "general"
+   ],
+   "topic": "Fire precautions and notice before burning"
+  },
+  {
+   "id": "ja-shinrin-23",
+   "doc": "ja-shinrin",
+   "section": "第二十三条",
+   "quote": "前二条に規定するものの外、都道府県は、条例をもつて森林における火災の予防その他危害防止のため必要な定をすることができる。",
+   "types": [
+    "general"
+   ],
+   "topic": "Prefectural forest fire prevention ordinances"
+  },
+  {
+   "id": "ja-shinrin-205-1",
+   "doc": "ja-shinrin",
+   "section": "第二百五条第一項",
+   "quote": "第二十一条第一項又は第二十二条の規定に違反した者は、二十万円以下の罰金に処する。この場合において、その火入れをした森林が保安林であるときは、三十万円以下の罰金に処する。",
+   "types": [
+    "general"
+   ],
+   "topic": "Fine for burning without permit"
+  },
+  {
+   "id": "ja-shobo-3-1",
+   "doc": "ja-shobo",
+   "section": "第三条第一項",
+   "quote": "消防長（消防本部を置かない市町村においては、市町村長。第六章及び第三十五条の三の二を除き、以下同じ。）、消防署長その他の消防吏員は、屋外において火災の予防に危険であると認める行為者又は火災の予防に危険であると認める物件若しくは消火、避難その他の消防の活動に支障になると認める物件の所有者、管理者若しくは占有者で権原を有する者に対して、次に掲げる必要な措置をとるべきことを命ずることができる。",
+   "types": [
+    "general"
+   ],
+   "topic": "Fire chief may order outdoor hazard removal"
+  },
+  {
+   "id": "ja-shobo-21-1",
+   "doc": "ja-shobo",
+   "section": "第二十一条第一項",
+   "quote": "消防長又は消防署長は、池、泉水、井戸、水そうその他消防の用に供し得る水利についてその所有者、管理者又は占有者の承諾を得て、これを消防水利に指定して、常時使用可能の状態に置くことができる。",
+   "types": [
+    "water"
+   ],
+   "topic": "Ponds and wells as designated fire water"
+  },
+  {
+   "id": "ja-shobo-22-3",
+   "doc": "ja-shobo",
+   "section": "第二十二条第三項・第四項",
+   "quote": "市町村長は、前項の通報を受けたとき又は気象の状況が火災の予防上危険であると認めるときは、火災に関する警報を発することができる。 前項の規定による警報が発せられたときは、警報が解除されるまでの間、その市町村の区域内に在る者は、市町村条例で定める火の使用の制限に従わなければならない。",
+   "types": [
+    "general"
+   ],
+   "topic": "Fire weather warnings restrict fire use"
+  },
+  {
+   "id": "ja-shobo-23",
+   "doc": "ja-shobo",
+   "section": "第二十三条",
+   "quote": "市町村長は、火災の警戒上特に必要があると認めるときは、期間を限つて、一定区域内におけるたき火又は喫煙の制限をすることができる。",
+   "types": [
+    "general"
+   ],
+   "topic": "Temporary bans on bonfires and smoking"
+  },
+  {
+   "id": "ja-fdma-season",
+   "doc": "ja-fdma",
+   "section": "林野火災の予防",
+   "quote": "林野火災は、降水量が少なく空気が乾燥し、強風が吹く2月から5月頃を中心に多く発生します。",
+   "types": [
+    "general"
+   ],
+   "topic": "Wildfire season February to May"
+  },
+  {
+   "id": "ja-fdma-law",
+   "doc": "ja-fdma",
+   "section": "林野火災の予防",
+   "quote": "「廃棄物の処理及び清掃に関する法律」では廃棄物の焼却は原則禁止されており、「森林法」では森林又は森林の周囲1kmでの火入れには市町村長の許可が必要とされています。",
+   "types": [
+    "general"
+   ],
+   "topic": "Burning within 1 km of forest needs permit"
+  },
+  {
+   "id": "ja-fdma-keiho",
+   "doc": "ja-fdma",
+   "section": "林野火災注意報・林野火災警報",
+   "quote": "林野火災警報：林野火災注意報の条件に加えて、強風注意報が発表され、発生した林野火災が大規模化しやすい危険な状況です。発令時には、その地域では屋外での火の使用が禁止されます。",
+   "types": [
+    "general"
+   ],
+   "topic": "Wildfire warning bans outdoor fire"
+  },
+  {
+   "id": "ja-fdma-tips",
+   "doc": "ja-fdma",
+   "section": "林野火災防止のための注意点",
+   "quote": "① 乾燥・強風の日は火を使わない ② たき火や火入れは複数人で行う ③ 火から目を離さない ④ 消火用の水を準備する ⑤ 使用後は完全に消火する",
+   "types": [
+    "general"
+   ],
+   "topic": "Official tips for safe outdoor fire use"
+  }
+ ]
+}

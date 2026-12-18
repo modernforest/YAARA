@@ -32,8 +32,14 @@ async function mfxCard(){if(!MFC)return;const b=$('mfxCard'),t=b.textContent;b.d
     const blob=await new Promise(r=>c.toBlob(r,'image/png'));await mfxDeliver(blob,`Modern-Forest-${(S.town||'card').replace(/[^\p{L}\p{N}]+/gu,'-')}.png`,'image/png')}catch(e){console.warn(e)}finally{b.disabled=false;b.textContent=t}}
 {const MR=mfxResults;mfxResults=function(){MR.apply(this,arguments);try{const row=$('redraw')&&$('redraw').parentElement;if(MFC&&row&&!$('mfxCard')){const p=$('mfxPdf');(p||row.firstChild)?(p||row.firstChild).insertAdjacentHTML(p?'afterend':'beforebegin',`<button class="btn" id="mfxCard">🖼 ${esc(MFC.btn)}</button>`):row.insertAdjacentHTML('beforeend',`<button class="btn" id="mfxCard">🖼 ${esc(MFC.btn)}</button>`);$('mfxCard').onclick=mfxCard}}catch(e){console.warn(e)}}}
 /* survey-sheet PDF pages: neatline frame, ticks, footer */
-mfxPdfBlob=(function(OLD){return async function(c){if(!MFC)return OLD(c);const W=c.width,PH0=841.89,PW0=595.28,ph=Math.round(W*PH0/PW0),m=Math.round(W*.055),fh=Math.round(W*.035),s=(W-2*m)/W,innerH=ph-2*m-fh,sh=Math.floor(innerH/s),N=Math.ceil(c.height/sh);
+mfxPdfBlob=(function(OLD){return async function(c){if(!MFC)return OLD(c);const W=c.width,PH0=841.89,PW0=595.28,ph=Math.round(W*PH0/PW0),m=Math.round(W*.055),fh=Math.round(W*.035),s=(W-2*m)/W,innerH=ph-2*m-fh,sh=Math.floor(innerH/s);
+  /* page breaks fall on a uniform pixel row (between lines), never through text */
+  const cx=c.getContext('2d'),B=[0];{let y=0;while(y+sh<c.height){let end=y+sh;const band=Math.round(sh*.22),t0=end-band;let cut=end;
+    try{const d=cx.getImageData(0,t0,W,band).data;for(let r=band-1;r>=0;r--){const o=r*W*4;let ok=true;const R0=d[o+Math.round(W*.02)*4],G0=d[o+Math.round(W*.02)*4+1],B0=d[o+Math.round(W*.02)*4+2];
+      for(let px=Math.round(W*.02);px<W*.98;px+=3){const k=o+px*4;if(Math.abs(d[k]-R0)+Math.abs(d[k+1]-G0)+Math.abs(d[k+2]-B0)>24){ok=false;break}}if(ok){cut=t0+r;break}}}catch(_){}
+    B.push(cut);y=cut}}
+  const N=B.length;
   const big=document.createElement('canvas');big.width=W;big.height=ph*N;const x=big.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,W,big.height);
-  for(let i=0;i<N;i++){const y=i*sh,h=Math.min(sh,c.height-y),oy=i*ph;x.drawImage(c,0,y,W,h,m,oy+m,W*s,h*s);x.save();x.translate(0,oy);mfcNeat(x,m-8,m-8,W-2*m+16,innerH+16);
+  for(let i=0;i<N;i++){const y=B[i],h=Math.min((i+1<N?B[i+1]:c.height)-y,sh),oy=i*ph;x.drawImage(c,0,y,W,h,m,oy+m,W*s,h*s);x.save();x.translate(0,oy);mfcNeat(x,m-8,m-8,W-2*m+16,innerH+16);
     x.fillStyle='#0f2a3a';x.font=MFCF(700,Math.round(W*.016));x.direction='ltr';x.textAlign='left';x.fillText('MODERN FOREST · '+MFC.ft,m-8,m+innerH+fh*.95);x.textAlign='right';x.fillText((i+1)+' / '+N+'  ·  '+mfcDate(),W-m+8,m+innerH+fh*.95);x.restore()}
   return OLD(big)}})(mfxPdfBlob);

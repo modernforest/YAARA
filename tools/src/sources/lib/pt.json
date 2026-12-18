@@ -1,0 +1,309 @@
+{
+ "country": "pt",
+ "docs": [
+  {
+   "id": "pt-sgifr",
+   "title": "Decreto-Lei n.º 82/2021, de 13 de outubro – Sistema de Gestão Integrada de Fogos Rurais no território continental",
+   "short": "DL 82/2021 (SGIFR)",
+   "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2021-172745166",
+   "file": "sources/pt/dl82_2021_consolidado.txt",
+   "edition": "Versão consolidada no Diário da República (inclui alterações até Lei n.º 18/2026, de 5 de maio, e DL n.º 86/2026); consultada em 18/12/2026. A versão consolidada não tem valor legal",
+   "secondary": false
+  },
+  {
+   "id": "pt-criterios",
+   "title": "Anexo ao Decreto-Lei n.º 124/2006, de 28 de junho, na redação do Decreto-Lei n.º 10/2018, de 14 de fevereiro – Critérios para a gestão de combustíveis no âmbito das redes secundárias de gestão de combustível",
+   "short": "Critérios de gestão de combustível (DL 10/2018)",
+   "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2018-114685734",
+   "file": "sources/pt/dl10_2018.txt",
+   "edition": "DL 10/2018 (Diário da República n.º 32/2018, Série I, de 14/02/2018); mantém-se em vigor por força do art. 79.º, n.º 7, do DL 82/2021 até à publicação do regulamento do ICNF previsto no art. 47.º, n.º 3",
+   "secondary": false
+  }
+ ],
+ "cites": [
+  {
+   "id": "pt-sgifr-47-1",
+   "doc": "pt-sgifr",
+   "section": "art. 47.º, n.º 1",
+   "quote": "A gestão do combustível existente nos territórios rurais é realizada através de faixas e de áreas estratégicas, situadas em locais que potenciam a prossecução de determinadas funções, onde se procede à modificação da estrutura vertical ou horizontal e à remoção total ou parcial da biomassa.",
+   "types": [
+    "thinning",
+    "general"
+   ],
+   "topic": "Fuel management definition"
+  },
+  {
+   "id": "pt-sgifr-47-9",
+   "doc": "pt-sgifr",
+   "section": "art. 47.º, n.º 9",
+   "quote": "É interdito o depósito de madeiras e outros produtos resultantes de exploração florestal ou agrícola, de outros materiais de origem vegetal e de produtos altamente inflamáveis no interior ou nos 20 m contíguos das faixas de gestão de combustível.",
+   "types": [
+    "other"
+   ],
+   "topic": "No wood storage in fuel strips"
+  },
+  {
+   "id": "pt-sgifr-47-10",
+   "doc": "pt-sgifr",
+   "section": "art. 47.º, n.º 10",
+   "quote": "Os carregadouros e os depósitos referidos no número anterior devem possuir uma área sem vegetação com 10 m de largura em todo o seu redor e garantindo a gestão de combustíveis nos restantes 40 m.",
+   "types": [
+    "other"
+   ],
+   "topic": "Clearance around timber depots"
+  },
+  {
+   "id": "pt-sgifr-49-4a",
+   "doc": "pt-sgifr",
+   "section": "art. 49.º, n.º 4, alínea a)",
+   "quote": "Na rede rodoviária, a gestão do combustível nas faixas laterais de terreno confinantes ao limite exterior da plataforma de estrada, com uma largura padrão de 10 m;",
+   "types": [
+    "roadbuffer"
+   ],
+   "topic": "10 m fuel strip along roads"
+  },
+  {
+   "id": "pt-sgifr-49-5",
+   "doc": "pt-sgifr",
+   "section": "art. 49.º, n.º 5",
+   "quote": "as entidades gestoras ou, na falta destas, os proprietários das instalações, são obrigados a proceder à gestão de combustível numa faixa envolvente com uma largura padrão de 100 m.",
+   "types": [
+    "other",
+    "homeline"
+   ],
+   "topic": "100 m strip around campsites, industry"
+  },
+  {
+   "id": "pt-sgifr-49-6",
+   "doc": "pt-sgifr",
+   "section": "art. 49.º, n.º 6",
+   "quote": "Na envolvente das áreas edificadas, quando confinante com territórios florestais, os proprietários, arrendatários, usufrutuários ou entidades que, a qualquer título, aí detenham terrenos asseguram a gestão de combustível numa faixa envolvente com largura padrão de 100 m a partir da interface de áreas edificadas.",
+   "types": [
+    "homeline",
+    "general"
+   ],
+   "topic": "100 m strip around settlements"
+  },
+  {
+   "id": "pt-sgifr-49-7",
+   "doc": "pt-sgifr",
+   "section": "art. 49.º, n.º 7",
+   "quote": "Os proprietários, arrendatários, usufrutuários ou entidades que, a qualquer título, detenham terrenos a menos de 50 m de edifícios que estejam a ser utilizados para habitação ou atividades económicas não previstas no n.º 5 são obrigados a proceder à gestão de combustível,",
+   "types": [
+    "homeline",
+    "general"
+   ],
+   "topic": "Landowners within 50 m of buildings"
+  },
+  {
+   "id": "pt-sgifr-49-7a",
+   "doc": "pt-sgifr",
+   "section": "art. 49.º, n.º 7, alínea a)",
+   "quote": "Largura padrão de 50 m, medida a partir da alvenaria exterior do edifício, caso esta faixa abranja territórios florestais;",
+   "types": [
+    "homeline"
+   ],
+   "topic": "50 m strip in forest land"
+  },
+  {
+   "id": "pt-sgifr-49-7b",
+   "doc": "pt-sgifr",
+   "section": "art. 49.º, n.º 7, alínea b)",
+   "quote": "Largura de 10 m, medida a partir da alvenaria exterior do edifício, caso a faixa abranja territórios agrícolas.",
+   "types": [
+    "homeline"
+   ],
+   "topic": "10 m strip in farmland"
+  },
+  {
+   "id": "pt-sgifr-49-2",
+   "doc": "pt-sgifr",
+   "section": "art. 49.º, n.º 2",
+   "quote": "podendo, em casos devidamente justificados, e em função da perigosidade e do risco de incêndio rural, ser adotadas faixas de largura até 50 % superior ou inferior à estabelecida nos referidos n.os 4 a 7.",
+   "types": [
+    "general"
+   ],
+   "topic": "Strip width may vary ±50%"
+  },
+  {
+   "id": "pt-sgifr-49-10",
+   "doc": "pt-sgifr",
+   "section": "art. 49.º, n.º 10",
+   "quote": "Na inexistência de entidade gestora ou não cumprimento das obrigações definidas nos n.os 4 a 9, compete à câmara municipal proceder à execução coerciva dos respetivos trabalhos",
+   "types": [
+    "general"
+   ],
+   "topic": "Municipality enforces fuel management"
+  },
+  {
+   "id": "pt-sgifr-48-2",
+   "doc": "pt-sgifr",
+   "section": "art. 48.º, n.º 2",
+   "quote": "As faixas referidas no número anterior têm uma largura padrão de 126 m e compartimentam áreas que devem, preferencialmente, possuir entre 500 a 10 000 ha.",
+   "types": [
+    "other"
+   ],
+   "topic": "Primary network strip 126 m"
+  },
+  {
+   "id": "pt-sgifr-56-1c-iii",
+   "doc": "pt-sgifr",
+   "section": "art. 56.º, n.º 1, alínea c), subalínea iii)",
+   "quote": "Proceder à manutenção da infraestrutura, executando o corte de árvores ou removendo qualquer estrutura ou instalação que interfira com o acesso e visibilidade do ponto de água, designadamente por meios aéreos,",
+   "types": [
+    "water",
+    "pine"
+   ],
+   "topic": "Keep water points accessible"
+  },
+  {
+   "id": "pt-sgifr-56-1c-ii",
+   "doc": "pt-sgifr",
+   "section": "art. 56.º, n.º 1, alínea c), subalínea ii)",
+   "quote": "Facultar o acesso aos pontos de água por parte das entidades responsáveis pela sua manutenção e permissão de acesso e utilização dos mesmos por parte das forças envolvidas nas fases de prevenção, pré-supressão ou supressão e socorro do SGIFR;",
+   "types": [
+    "water",
+    "road"
+   ],
+   "topic": "Access to water points"
+  },
+  {
+   "id": "pt-sgifr-61-1",
+   "doc": "pt-sgifr",
+   "section": "art. 61.º, n.º 1",
+   "quote": "as obras de construção ou ampliação de edifícios em solo rústico fora de aglomerados rurais, quando se situem em território florestal ou a menos de 50 m de territórios florestais, devem cumprir as seguintes condições cumulativas:",
+   "types": [
+    "homeline",
+    "general"
+   ],
+   "topic": "Conditions for new rural buildings"
+  },
+  {
+   "id": "pt-sgifr-61-1a",
+   "doc": "pt-sgifr",
+   "section": "art. 61.º, n.º 1, alínea a)",
+   "quote": "Adoção pelo interessado de uma faixa de gestão de combustível com a largura de 50 m em redor do edifício ou conjunto de edifícios;",
+   "types": [
+    "homeline"
+   ],
+   "topic": "New building 50 m fuel strip"
+  },
+  {
+   "id": "pt-sgifr-61-1b",
+   "doc": "pt-sgifr",
+   "section": "art. 61.º, n.º 1, alínea b)",
+   "quote": "Afastamento à estrema do prédio, ou à estrema de prédio confinante pertencente ao mesmo proprietário, nunca inferior a 50 m, no caso de obras de construção.",
+   "types": [
+    "homeline"
+   ],
+   "topic": "50 m setback from boundary"
+  },
+  {
+   "id": "pt-sgifr-79-7",
+   "doc": "pt-sgifr",
+   "section": "art. 79.º, n.º 7",
+   "quote": "Até à publicação do regulamento previsto no n.º 3 do artigo anterior, mantêm-se em vigor os critérios para a gestão de combustível no âmbito da rede secundária de gestão de combustível, constantes do anexo ao Decreto-Lei n.º 124/2006, de 28 de junho, na sua redação atual.",
+   "types": [
+    "general"
+   ],
+   "topic": "2006 criteria still apply transitionally"
+  },
+  {
+   "id": "pt-crit-Ia",
+   "doc": "pt-criterios",
+   "section": "Anexo, ponto I, alínea a)",
+   "quote": "No estrato arbóreo a distância entre as copas das árvores deve ser no mínimo de 10 m nos povoamentos de pinheiro bravo e eucalipto, devendo estar desramadas em 50 % da sua altura até que esta atinja os 8 m, altura a partir da qual a desramação deve alcançar no mínimo 4 m acima do solo;",
+   "types": [
+    "thinning",
+    "pruning",
+    "pine"
+   ],
+   "topic": "Pine/eucalyptus 10 m crown spacing"
+  },
+  {
+   "id": "pt-crit-Ib",
+   "doc": "pt-criterios",
+   "section": "Anexo, ponto I, alínea b)",
+   "quote": "No estrato arbóreo, nas espécies não mencionadas na alínea anterior, a distância entre as copas das árvores permitidas deve ser no mínimo de 4 m e a desramação deve ser de 50 % da altura da árvore até que esta atinja os 8 m,",
+   "types": [
+    "thinning",
+    "pruning"
+   ],
+   "topic": "Other trees 4 m crown spacing"
+  },
+  {
+   "id": "pt-crit-Ic",
+   "doc": "pt-criterios",
+   "section": "Anexo, ponto I, alínea c)",
+   "quote": "No estrato arbustivo a altura máxima da vegetação não pode exceder 50 cm;",
+   "types": [
+    "grass"
+   ],
+   "topic": "Shrubs maximum 50 cm"
+  },
+  {
+   "id": "pt-crit-Id",
+   "doc": "pt-criterios",
+   "section": "Anexo, ponto I, alínea d)",
+   "quote": "No estrato subarbustivo a altura máxima da vegetação não pode exceder 20 cm.",
+   "types": [
+    "grass"
+   ],
+   "topic": "Sub-shrubs maximum 20 cm"
+  },
+  {
+   "id": "pt-crit-II",
+   "doc": "pt-criterios",
+   "section": "Anexo, ponto II",
+   "quote": "deve ser garantida na preservação do arvoredo o disposto no número anterior numa faixa correspondente à projeção vertical dos limites das suas copas acrescida de uma faixa de largura não inferior a 10 m para cada lado.",
+   "types": [
+    "roadbuffer"
+   ],
+   "topic": "Roadside tree alignments 10 m"
+  },
+  {
+   "id": "pt-crit-III1",
+   "doc": "pt-criterios",
+   "section": "Anexo, ponto III, n.º 1",
+   "quote": "As copas das árvores e dos arbustos devem estar distanciadas no mínimo 5 m da edificação, evitando-se ainda a sua projeção sobre a cobertura do edifício.",
+   "types": [
+    "pine",
+    "homeline",
+    "pruning"
+   ],
+   "topic": "Crowns at least 5 m from building"
+  },
+  {
+   "id": "pt-crit-III3",
+   "doc": "pt-criterios",
+   "section": "Anexo, ponto III, n.º 3",
+   "quote": "Sempre que possível, deverá ser criada uma faixa pavimentada de 1 m a 2 m de largura, circundando todo o edifício.",
+   "types": [
+    "homeline"
+   ],
+   "topic": "Paved 1–2 m strip around building"
+  },
+  {
+   "id": "pt-crit-III4",
+   "doc": "pt-criterios",
+   "section": "Anexo, ponto III, n.º 4",
+   "quote": "Não poderão ocorrer quaisquer acumulações de substâncias combustíveis, como lenha, madeira ou sobrantes de exploração florestal ou agrícola, bem como de outras substâncias altamente inflamáveis.",
+   "types": [
+    "homeline",
+    "grass",
+    "other"
+   ],
+   "topic": "No fuel accumulations near building"
+  },
+  {
+   "id": "pt-crit-I-scope",
+   "doc": "pt-criterios",
+   "section": "Anexo, ponto I",
+   "quote": "Para efeitos de gestão de combustíveis no âmbito das redes secundárias de gestão de combustível envolventes aos edifícios, aglomerados populacionais, equipamentos e infraestruturas,",
+   "types": [
+    "general"
+   ],
+   "topic": "Scope of fuel management criteria"
+  }
+ ]
+}

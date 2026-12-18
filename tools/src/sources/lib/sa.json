@@ -1,0 +1,46 @@
+{
+ "country": "sa",
+ "docs": [
+  {
+   "id": "sa-logging-2024",
+   "title": "اللائحة التنفيذية للاحتطاب",
+   "short": "اللائحة التنفيذية للاحتطاب (تعديل 2024)",
+   "url": "https://www.uqn.gov.sa/details?p=25443",
+   "file": "sources/sa/logging_2024_uqn.html",
+   "edition": "Umm al-Qura official gazette, 1446-3-02 H / 05-09-2024 (added definitions and the violations and penalties tables); downloaded 2026-12-18",
+   "secondary": false
+  }
+ ],
+ "cites": [
+  {
+   "id": "sa-log24-def",
+   "doc": "sa-logging-2024",
+   "section": "المادة الأولى (1) التعريفات – المخالفة الجسيمة",
+   "quote": "المخالفة الجسيمة: مخالفة أحكام نظام البيئة ولوائحه التنفيذية بممارسة أي نشاط أو ارتكاب أي فعل يحدث ضرراً على مكونات الغطاء النباتي وتركيبته الطبيعية كقطع الأشجار، أو الشجيرات المحلية، أو الاستزراع أو نثر البذور وجمعها أو إشعال النار في أراضي الغطاء النباتي",
+   "types": [
+    "general"
+   ],
+   "topic": "Fire on vegetation land is a grave violation"
+  },
+  {
+   "id": "sa-log24-t1-cut",
+   "doc": "sa-logging-2024",
+   "section": "جدول (1) المخالفات والعقوبات – مخالفات قطع الأشجار والشجيرات والأعشاب والنباتات",
+   "quote": "قطع الأشجار من أراضي الغطاء النباتي أو اقتلاعها أو نقلها أو جرفها أو الاتجار بها، دون ترخيص.",
+   "types": [
+    "other"
+   ],
+   "topic": "Cutting trees without license is penalized"
+  },
+  {
+   "id": "sa-log24-t1-burn",
+   "doc": "sa-logging-2024",
+   "section": "جدول (1) المخالفات والعقوبات – مخالفات قطع الأشجار والشجيرات والأعشاب والنباتات",
+   "quote": "حرق الأشجار أو الشجيرات أو سكب المواد أو السوائل كالديزل ونحوه عليها أو على أجزاءها أو على تربتها التي تؤدي إلى الإضرار بها",
+   "types": [
+    "general"
+   ],
+   "topic": "Penalty for burning trees or shrubs"
+  }
+ ]
+}

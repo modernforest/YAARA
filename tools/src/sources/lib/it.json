@@ -1,0 +1,147 @@
+{
+ "country": "it",
+ "docs": [
+  {
+   "id": "it-l353",
+   "title": "LEGGE 21 novembre 2000, n. 353 – Legge-quadro in materia di incendi boschivi",
+   "short": "L. 353/2000",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000-11-21;353",
+   "file": "sources/it/l353_2000_completo.html",
+   "edition": "Testo vigente al 18-12-2026 (Normattiva, esportazione atto completo)",
+   "secondary": false
+  }
+ ],
+ "cites": [
+  {
+   "id": "it-l353-art2-1",
+   "doc": "it-l353",
+   "section": "art. 2, comma 1",
+   "quote": "Per incendio boschivo si intende un fuoco con suscettività a espandersi su aree boscate, cespugliate o arborate, comprese eventuali strutture e infrastrutture antropizzate poste all'interno delle predette aree, oppure su terreni coltivati o incolti e pascoli limitrofi a dette aree.",
+   "types": [
+    "general"
+   ],
+   "topic": "Definition of forest fire"
+  },
+  {
+   "id": "it-l353-art2-1bis",
+   "doc": "it-l353",
+   "section": "art. 2, comma 1-bis",
+   "quote": "per zone di interfaccia urbano-rurale si intendono le zone, aree o fasce, nelle quali l'interconnessione tra le abitazioni o altre strutture antropiche e le aree naturali o la vegetazione combustibile è molto stretta",
+   "types": [
+    "homeline",
+    "general"
+   ],
+   "topic": "Definition of wildland-urban interface"
+  },
+  {
+   "id": "it-l353-art3-3d",
+   "doc": "it-l353",
+   "section": "art. 3, comma 3, lett. d)",
+   "quote": "i periodi a rischio di incendio boschivo, con l'indicazione dei dati anemologici e dell'esposizione ai venti",
+   "types": [
+    "general"
+   ],
+   "topic": "Regional plan sets fire-risk periods"
+  },
+  {
+   "id": "it-l353-art3-3i",
+   "doc": "it-l353",
+   "section": "art. 3, comma 3, lett. i)",
+   "quote": "la consistenza e la localizzazione delle vie di accesso e dei tracciati spartifuoco nonché di adeguate fonti di approvvigionamento idrico",
+   "types": [
+    "road",
+    "water"
+   ],
+   "topic": "Access roads, firebreaks and water sources"
+  },
+  {
+   "id": "it-l353-art3-3l",
+   "doc": "it-l353",
+   "section": "art. 3, comma 3, lett. l)",
+   "quote": "le operazioni silvicolturali di pulizia e manutenzione del bosco, con facoltà di previsione di interventi sostitutivi del proprietario inadempiente in particolare nelle aree a più elevato rischio",
+   "types": [
+    "thinning",
+    "grass",
+    "general"
+   ],
+   "topic": "Forest cleaning; substitute for negligent owner"
+  },
+  {
+   "id": "it-l353-art4-2",
+   "doc": "it-l353",
+   "section": "art. 4, comma 2",
+   "quote": "L'attività di prevenzione consiste nel porre in essere azioni mirate a ridurre le cause e il potenziale innesco d'incendio nonché interventi finalizzati alla mitigazione dei danni conseguenti.",
+   "types": [
+    "general"
+   ],
+   "topic": "Definition of fire prevention activity"
+  },
+  {
+   "id": "it-l353-art4-2bis",
+   "doc": "it-l353",
+   "section": "art. 4, comma 2-bis",
+   "quote": "Gli interventi colturali di cui al comma 2 nonché quelli di cui all'articolo 3, comma 3, lettera l), comprendono interventi di trattamento dei combustibili mediante tecniche selvicolturali",
+   "types": [
+    "thinning",
+    "grass",
+    "pruning"
+   ],
+   "topic": "Fuel treatment by silvicultural techniques"
+  },
+  {
+   "id": "it-l353-art4-3",
+   "doc": "it-l353",
+   "section": "art. 4, comma 3",
+   "quote": "Possono altresì, nell'ambito dell'attività di prevenzione, concedere contributi a privati proprietari di aree boscate, per operazioni di pulizia e di manutenzione selvicolturale, prioritariamente finalizzate alla prevenzione degli incendi boschivi.",
+   "types": [
+    "thinning",
+    "grass",
+    "general"
+   ],
+   "topic": "Grants to private owners for forest cleaning"
+  },
+  {
+   "id": "it-l353-art4-4",
+   "doc": "it-l353",
+   "section": "art. 4, comma 4",
+   "quote": "nell'esercizio delle proprie competenze in materia urbanistica e di pianificazione territoriale, tengono conto del grado di rischio di incendio boschivo del territorio.",
+   "types": [
+    "homeline",
+    "general"
+   ],
+   "topic": "Planning must consider forest-fire risk"
+  },
+  {
+   "id": "it-l353-art10-1",
+   "doc": "it-l353",
+   "section": "art. 10, comma 1",
+   "quote": "Le zone boscate ed i pascoli i cui soprassuoli siano stati percorsi dal fuoco non possono avere una destinazione diversa da quella preesistente all'incendio per almeno quindici anni.",
+   "types": [
+    "general",
+    "other"
+   ],
+   "topic": "Burned land: 15-year land-use freeze"
+  },
+  {
+   "id": "it-l353-art10-5",
+   "doc": "it-l353",
+   "section": "art. 10, comma 5",
+   "quote": "Nelle aree e nei periodi a rischio di incendio boschivo sono vietate tutte le azioni, individuate ai sensi dell'articolo 3, comma 3, lettera f), determinanti anche solo potenzialmente l'innesco di incendio.",
+   "types": [
+    "general",
+    "other"
+   ],
+   "topic": "Ban on ignition-risk actions in risk periods"
+  },
+  {
+   "id": "it-l353-art10-6",
+   "doc": "it-l353",
+   "section": "art. 10, comma 6",
+   "quote": "Per le trasgressioni ai divieti di cui al comma 5 si applica la sanzione amministrativa del pagamento di una somma non inferiore a ((euro 5.000 e non superiore a euro 50.000))",
+   "types": [
+    "general"
+   ],
+   "topic": "Fines EUR 5,000–50,000"
+  }
+ ]
+}

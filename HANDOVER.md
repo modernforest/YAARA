@@ -145,3 +145,12 @@
 - **בנייה:** תמיד מהגיבוי של הארטיפקטים החיים (`/home/claude/bak4/*_art.html` → `sylall`, `sylka`, `yaara`), ואז `rebuild.sh`. הבנייה אידמפוטנטית: בנייה שנייה נותנת קובץ זהה.
 - יערה `app/sw.js` = yaara-v43.
 - בדיקת האתרים דרך HTTP: `tools/build/sitetest.py`.
+
+## שלב 2 – ערב 18.12.2026 (19:20)
+- ספריית ציטוטים לכל מדינה: `tools/src/sources/lib/<cc>.json`, המסמכים ב-`sources/<cc>/`. אימות: `python3 tools/src/sources/srctool.py verify` (הבנייה נכשלת אם ציטוט לא נמצא מילה במילה). שכבת התצוגה: `tools/up/cite.py` + `cite.js`. הבינה בוחרת רק `src` (מזהה). אין מקור → "המלצה מקצועית של המייסד, לפי ניסיון מעשי". שדה `edition` פנימי – לא מוצג.
+- סעודיה: 5 ציטוטים ממתינים להחלטה ב-`lib_pending_sa.json`. ארה"ב: אין ציטוטים מ-1299.03 (התיקון מ-30.11.2026 שינה אותיות). טורקיה: בלי 21(5) (מתקני תעשייה).
+- שכבת עיצוב אחרונה: `tools/up/patch_ds.css/js` (כתב לפי שפה, משוב לחיצה, אנימציות, שלב 2 בגריד). לא להוסיף `scroll-behavior:smooth` גלובלי.
+- PDF: שבירת עמוד בשורה אחידה (`patch_card.js`), כותרות עם פס (`/*mfxH2*/` ב-inject.py).
+- inject: הסקריפט האחרון נכנס לפני `<!--/mfx3d-src-->` (build_ya דורש את הסמן צמוד ל-`</body>`).
+- סרטונים: `make_intro.py` – סצנה `prices`, grade + grain, CRF 18. צריך `opencv-python-headless`, `scipy` ופונטים OpenSans/Montserrat ב-`/usr/share/fonts/truetype/google-fonts/ofl/`. גרסה לאפליקציה: CRF 24.
+- sw = yaara-v44.

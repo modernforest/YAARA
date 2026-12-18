@@ -15,7 +15,7 @@ window.__mfCiteH=function(a){const c=pick(a);
   if(!c)return `<div class="mf-cite mf-cite-f"><span class="mf-cite-k">${E(D.L.src)}</span> ${E(D.L.founder)}</div>`;
   const d=docs[c.doc];return `<div class="mf-cite" dir="auto"><span class="mf-cite-k">${E(D.L.src)}</span> <a href="${E(d.url)}" target="_blank" rel="noopener">${E(ref(c))}</a><q lang="${E(D.ql)}" dir="auto">${E(c.quote)}</q>${D.L.orig?`<span class="mf-cite-o">${E(D.L.orig)}</span>`:''}</div>`};
 window.__mfBasisH=function(){const ds=D.docs.filter(d=>D.cites.some(c=>c.doc===d.id));if(!ds.length)return'';
-  return `<div class="mf-basis"><b>${E(D.L.basis)}</b> ${ds.map(d=>`<a href="${E(d.url)}" target="_blank" rel="noopener">${E(d.title)}</a>${d.edition?` <span>(${E(d.edition)})</span>`:''}${d.secondary?` <span>– ${E(D.L.second)}</span>`:''}`).join(' · ')}</div>`};
+  return `<div class="mf-basis"><b>${E(D.L.basis)}</b><ul>${ds.map(d=>`<li><a href="${E(d.url)}" target="_blank" rel="noopener" dir="auto">${E(d.title)}</a>${d.secondary?`<span> – ${E(D.L.second)}</span>`:''}</li>`).join('')}</ul></div>`};
 /* PDF (canvas): x = 2d context, R = left/right margin, y = current y, w = width. Returns new y. */
 function wrap(x,t,X,y,w,lh){if(typeof wrapText==='function')return wrapText(x,t,X,y,w,lh);x.fillText(t,X,y);return y+lh}
 window.__mfCiteP=function(x,a,R,y,w){const c=pick(a);x.save();const rtl=x.direction==='rtl';
@@ -27,7 +27,7 @@ window.__mfCiteP=function(x,a,R,y,w){const c=pick(a);x.save();const rtl=x.direct
   bar(y0,yy-22);x.restore();return yy+12};
 window.__mfBasisP=function(x,R,y,w){const ds=D.docs.filter(d=>D.cites.some(c=>c.doc===d.id));if(!ds.length)return y;x.save();
   x.font='700 21px Heebo,sans-serif';x.fillStyle='#0b3d2a';y=wrap(x,D.L.basis,R,y,w,30);x.font='400 19px Heebo,sans-serif';x.fillStyle='#3d4d45';
-  ds.forEach(d=>{y=wrap(x,'• '+d.title+(d.edition?' ('+d.edition+')':'')+(d.secondary?' – '+D.L.second:''),R,y,w,27)});x.restore();return y+14};
+  ds.forEach(d=>{y=wrap(x,'• '+d.title+(d.secondary?' – '+D.L.second:''),R,y,w,27)});x.restore();return y+14};
 window.__mfSrcPrompt=function(){if(!D.cites.length)return'';
   return '\n[mfxSRC] SOURCES – for every action set "src" to the id of the ONE quote below that most directly supports that action, or null if none fits. Choose only from this list; never write a quote, a section number or a law name yourself.\n'+D.cites.map(c=>c.id+' | '+c.types.join(',')+' | '+c.topic).join('\n')};
 })();

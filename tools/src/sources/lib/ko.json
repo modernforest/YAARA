@@ -1,0 +1,209 @@
+{
+ "country": "ko",
+ "docs": [
+  {
+   "id": "ko-disaster-act",
+   "title": "산림재난방지법",
+   "short": "산림재난방지법",
+   "url": "https://www.law.go.kr/법령/산림재난방지법",
+   "file": "sources/ko/forest_disaster_act.txt",
+   "edition": "[시행 2026. 11. 13.] [법률 제21622호, 2026. 5. 12., 일부개정]; page text saved from law.go.kr 2026-12-18",
+   "secondary": false
+  },
+  {
+   "id": "ko-disaster-decree",
+   "title": "산림재난방지법 시행령",
+   "short": "산림재난방지법 시행령",
+   "url": "https://www.law.go.kr/법령/산림재난방지법시행령",
+   "file": "sources/ko/forest_disaster_decree.txt",
+   "edition": "[시행 2026. 11. 13.] [대통령령 제36829호, 2026. 11. 12., 일부개정]; page text saved from law.go.kr 2026-12-18",
+   "secondary": false
+  },
+  {
+   "id": "ko-forest-protection",
+   "title": "산림보호법",
+   "short": "산림보호법",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286917",
+   "file": "sources/ko/forest_protection.txt",
+   "edition": "[시행 2026. 12. 17.] [법률 제21801호, 2026. 6. 16., 타법개정]; page text saved from law.go.kr 2026-12-18 (wildfire articles were moved to 산림재난방지법 on 2025. 1. 31.)",
+   "secondary": false
+  }
+ ],
+ "cites": [
+  {
+   "id": "ko-act-4-1",
+   "doc": "ko-disaster-act",
+   "section": "제4조제1호",
+   "quote": "산불에 관한 규정: 「산림자원의 조성 및 관리에 관한 법률」 제2조제1호에 따른 산림과 산림인접지역[산림으로부터 100미터 이내에 위치한 토지(건물의 부속 토지는 제외한다)를 말한다. 이하 같다]",
+   "types": [
+    "general",
+    "homeline"
+   ],
+   "topic": "Forest-adjacent zone defined as 100 m"
+  },
+  {
+   "id": "ko-act-10-1",
+   "doc": "ko-disaster-act",
+   "section": "제10조제1항",
+   "quote": "산림 및 산림과 잇닿은 토지의 건축물 등의 신축ㆍ증축ㆍ개축ㆍ재축(再築)ㆍ용도변경 또는 대수선(大修繕)의 허가를 하거나 신고를 수리(受理)할 권한이 있는 행정기관의 장은 허가 신청을 받거나 신고를 받은 때에는 그 건축물 등의 시공지 또는 소재지를 관할하는 지방산림청장에게 대통령령으로 정하는 바에 따라 지체 없이 통보하여야 한다.",
+   "types": [
+    "homeline"
+   ],
+   "topic": "Building permits near forest sent for review"
+  },
+  {
+   "id": "ko-act-14-2",
+   "doc": "ko-disaster-act",
+   "section": "제14조제2항",
+   "quote": "산림청장 또는 지방자치단체의 장은 대통령령으로 정하는 바에 따라 산불위험지수가 높아 산불이 발생할 위험이 높은 기간을 산불조심기간으로 정하고, 산불조심기간 중 산불방지를 위하여 특별한 대책이 필요한 기간을 산불특별대책기간으로 정할 수 있다.",
+   "types": [
+    "general"
+   ],
+   "topic": "Wildfire caution season"
+  },
+  {
+   "id": "ko-act-16-1",
+   "doc": "ko-disaster-act",
+   "section": "제16조제1항",
+   "quote": "산림 또는 산림인접지역의 소유자ㆍ점유자 또는 관리인(국가나 지방자치단체로부터 권한이나 사무를 위탁받거나 대행하는 법인을 포함한다. 이하 같다)은 불을 피우는 행위를 금지하거나 화기(火器), 인화(引火) 물질 및 발화(發火) 물질의 제거 등 대통령령으로 정하는 산불방지에 필요한 조치를 하여야 한다.",
+   "types": [
+    "general",
+    "grass",
+    "homeline"
+   ],
+   "topic": "Owners must remove ignition sources and flammables"
+  },
+  {
+   "id": "ko-act-16-5",
+   "doc": "ko-disaster-act",
+   "section": "제16조제5항",
+   "quote": "산림청장 또는 산림재난방지기관의 장은 산불방지를 위하여 필요한 경우에는 산림소유자의 동의를 받아 산불피해 발생 위험이 높은 시설물로서 대통령령으로 정하는 시설물 인근의 입목을 제거할 수 있다.",
+   "types": [
+    "pine"
+   ],
+   "topic": "Removing trees near high-risk facilities"
+  },
+  {
+   "id": "ko-act-16-7",
+   "doc": "ko-disaster-act",
+   "section": "제16조제7항",
+   "quote": "산림청장 또는 산림재난방지기관의 장은 산불방지에 관한 연구ㆍ조사 및 산불 예방을 위한 숲가꾸기 등 농림축산식품부령으로 정하는 산불방지 사업을 수행할 수 있다.",
+   "types": [
+    "thinning"
+   ],
+   "topic": "Forest tending for wildfire prevention"
+  },
+  {
+   "id": "ko-act-17-2-2",
+   "doc": "ko-disaster-act",
+   "section": "제17조제2항제2호",
+   "quote": "「산림자원의 조성 및 관리에 관한 법률」 제9조에 따른 임도와 산불예방ㆍ진화시설의 설치",
+   "types": [
+    "road"
+   ],
+   "topic": "Forest roads and fire-control facilities"
+  },
+  {
+   "id": "ko-act-18-1",
+   "doc": "ko-disaster-act",
+   "section": "제18조제1항",
+   "quote": "누구든지 산림 또는 산림인접지역에서 다음 각 호의 행위를 하여서는 아니 된다. 1. 불을 피우거나 불을 가지고 들어가는 행위 2. 담배를 피우거나 담배꽁초를 버리는 행위",
+   "types": [
+    "general"
+   ],
+   "topic": "Ban on fire and smoking near forest"
+  },
+  {
+   "id": "ko-act-18-2-1",
+   "doc": "ko-disaster-act",
+   "section": "제18조제2항제1호",
+   "quote": "산불확산을 방지하기 위하여 불이 탈 가능성이 있는 물질을 제거하는 등 대통령령으로 정하는 경우로서 농림축산식품부령으로 정하는 바에 따라 특별자치시장ㆍ특별자치도지사ㆍ시장ㆍ군수ㆍ구청장 또는 지방산림청장의 허가를 받은 경우",
+   "types": [
+    "general",
+    "grass"
+   ],
+   "topic": "Permitted burning to remove combustibles"
+  },
+  {
+   "id": "ko-act-30-2",
+   "doc": "ko-disaster-act",
+   "section": "제30조제2항",
+   "quote": "산림재난방지기관의 장 및 「국립공원공단법」에 따른 공원사무소의 장은 산불경보가 발령되면 대통령령으로 정하는 산불경보별 조치기준에 따라 입산 통제 등 필요한 조치를 하여야 한다.",
+   "types": [
+    "general"
+   ],
+   "topic": "Wildfire alert triggers access control"
+  },
+  {
+   "id": "ko-act-76-4",
+   "doc": "ko-disaster-act",
+   "section": "제76조제4항",
+   "quote": "과실로 인하여 타인 또는 자신의 산림을 불에 태워 공공을 위험에 빠뜨린 사람은 5년 이하의 징역 또는 5천만원 이하의 벌금에 처한다.",
+   "types": [
+    "general"
+   ],
+   "topic": "Penalty for negligent forest fire"
+  },
+  {
+   "id": "ko-dec-6-2-1",
+   "doc": "ko-disaster-decree",
+   "section": "제6조제2항제1호",
+   "quote": "건축물 등이 있는 토지 주변의 산림재난 위험성에 관한 사항",
+   "types": [
+    "homeline"
+   ],
+   "topic": "Building review: forest disaster risk around site"
+  },
+  {
+   "id": "ko-dec-11-1",
+   "doc": "ko-disaster-decree",
+   "section": "제11조제1항",
+   "quote": "1. 불을 피우는 행위의 금지 2. 화기, 인화 물질 및 발화 물질의 제거 3. 법 제31조제1항에 따른 산불 신고 4. 그 밖에 산불의 발생ㆍ확산 방지를 위하여 필요한 조치",
+   "types": [
+    "general",
+    "grass"
+   ],
+   "topic": "Owners' required wildfire prevention measures"
+  },
+  {
+   "id": "ko-dec-11-2",
+   "doc": "ko-disaster-decree",
+   "section": "제11조제2항",
+   "quote": "1. 「경비업법」 제2조제1호마목에 따른 국가중요시설 2. 「문화유산의 보존 및 활용에 관한 법률」 제2조제3항에 따른 지정문화유산 3. 그 밖에 산불피해 발생 위험이 높다고 산림청장 또는 산림재난방지기관의 장이 인정하는 시설물",
+   "types": [
+    "pine"
+   ],
+   "topic": "Facilities where nearby trees may be removed"
+  },
+  {
+   "id": "ko-dec-11-3-1",
+   "doc": "ko-disaster-decree",
+   "section": "제11조제3항제1호",
+   "quote": "시설물 인근의 입목이 내화수림대(耐火樹林帶: 불에 잘 견디는 숲)로 조성된 경우",
+   "types": [
+    "pine"
+   ],
+   "topic": "Fire-resistant tree belt near facilities"
+  },
+  {
+   "id": "ko-dec-12-1",
+   "doc": "ko-disaster-decree",
+   "section": "제12조제1항",
+   "quote": "1. 불이 탈 가능성이 있는 물질의 제거 2. 산림병해충 방제 3. 학술연구조사 4. 그 밖에 산불의 발생ㆍ확산 방지를 위하여 필요한 행위",
+   "types": [
+    "grass"
+   ],
+   "topic": "Removing combustibles: allowed fire use"
+  },
+  {
+   "id": "ko-fp-15-1",
+   "doc": "ko-forest-protection",
+   "section": "제15조제1항",
+   "quote": "특별자치시장ㆍ특별자치도지사ㆍ시장ㆍ군수ㆍ구청장 또는 지방산림청장은 산불 예방, 자연경관 유지, 자연환경 보전, 그 밖에 산림보호를 위하여 필요하면 일정한 기간을 정하여 산림의 일부 지역(「자연공원법」에 따른 공원구역은 제외한다)을 입산통제구역으로 지정하여 사람의 출입 또는 차량의 통행을 제한할 수 있다.",
+   "types": [
+    "general"
+   ],
+   "topic": "Restricted-entry zones for fire prevention"
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "country": "fr",
+ "docs": [
+  {
+   "id": "fr-mte-old",
+   "title": "Débroussaillage obligatoire : protéger son habitation des feux de forêt",
+   "short": "Ministère de la Transition écologique – page OLD",
+   "url": "https://www.ecologie.gouv.fr/ayons-bons-reflexes-face-aux-feux-foret-vegetation/debroussailler-comment-proteger-votre-habitation",
+   "file": "sources/fr/debroussailler-comment-proteger-votre-habitation.html",
+   "edition": "Publié le 10 octobre 2024, mis à jour le 20 avril 2026 (official ministry guidance, not the text of the Code forestier)",
+   "secondary": false
+  },
+  {
+   "id": "fr-mte-fiche2026",
+   "title": "Fiche presse – Les obligations légales de débroussaillement (OLD) en France",
+   "short": "Fiche presse OLD 2026",
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/06.01.2026_OLD_Fiche-Presse-2026_0.pdf",
+   "file": "sources/fr/06.01.2026_OLD_Fiche-Presse-2026_0.pdf",
+   "edition": "6 janvier 2026 (official ministry guidance)",
+   "secondary": false
+  },
+  {
+   "id": "fr-mte-depliant2026",
+   "title": "L’obligation légale de débroussaillement, la ceinture de sécurité de votre habitation face aux feux de forêt et de végétation (dépliant explicatif OLD)",
+   "short": "Dépliant explicatif OLD 2026",
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Depliant_explicatif_OLD_2026.pdf",
+   "file": "sources/fr/Depliant_explicatif_OLD_2026.pdf",
+   "edition": "2026 (official ministry leaflet)",
+   "secondary": false
+  }
+ ],
+ "cites": [
+  {
+   "id": "fr-old-50m",
+   "doc": "fr-mte-old",
+   "section": "Comment savoir si je suis concerné par les obligations légales de débroussaillement ?",
+   "quote": "Si je suis concerné, je dois débroussailler autour des bâtiments sur une profondeur de 50 mètres. Cette distance peut être portée à 100 mètres par décision du maire ou du préfet.",
+   "types": [
+    "homeline",
+    "grass"
+   ],
+   "topic": "50 m clearing depth around buildings"
+  },
+  {
+   "id": "fr-old-52dep",
+   "doc": "fr-mte-old",
+   "section": "Comment savoir si je suis concerné par les obligations légales de débroussaillement ?",
+   "quote": "En France, le débroussaillement est obligatoire dans les 52 départements exposés au risque de feux de forêt et de végétation (près de 7 600 communes).",
+   "types": [
+    "general"
+   ],
+   "topic": "Where clearing is mandatory in France"
+  },
+  {
+   "id": "fr-old-200m",
+   "doc": "fr-mte-old",
+   "section": "Comment savoir si je suis concerné par les obligations légales de débroussaillement ?",
+   "quote": "Je peux être concerné si elle se trouve dans un territoire classé à risque d'incendie ou à moins de 200 mètres de bois et forêts concernés par cette réglementation.",
+   "types": [
+    "general",
+    "homeline"
+   ],
+   "topic": "Properties within 200 m of forests"
+  },
+  {
+   "id": "fr-old-prefet",
+   "doc": "fr-mte-old",
+   "section": "Comment savoir si je suis concerné par les obligations légales de débroussaillement ?",
+   "quote": "Les règles précises à respecter sont fixées par arrêté préfectoral. Je me renseigne auprès de la préfecture de département ou de la mairie.",
+   "types": [
+    "general"
+   ],
+   "topic": "Precise rules set by prefectoral order"
+  },
+  {
+   "id": "fr-old-roads",
+   "doc": "fr-mte-old",
+   "section": "Comment bien débroussailler ? Outils et techniques",
+   "quote": "Le débroussaillement désigne plusieurs types de travaux, des plus simples aux plus techniques, qui consistent à réduire la masse de végétaux dans une zone de 50 mètres (portée à 100 mètres dans certains cas) autour des bâtiments d'habitation ou autres installations, et de part et d'autre des voies de circulation routières, des voies ferrées et des lignes électriques.",
+   "types": [
+    "grass",
+    "homeline",
+    "roadbuffer"
+   ],
+   "topic": "Clearing zone around buildings and roads"
+  },
+  {
+   "id": "fr-old-heavy",
+   "doc": "fr-mte-old",
+   "section": "Comment bien débroussailler ? Outils et techniques",
+   "quote": "Je supprime les arbustes situés sous les arbres et je coupe les branches des arbres en contact avec les bâtiments pour créer des discontinuités dans la végétation.",
+   "types": [
+    "pruning",
+    "thinning",
+    "pine"
+   ],
+   "topic": "Remove understorey shrubs, cut touching branches"
+  },
+  {
+   "id": "fr-old-maint",
+   "doc": "fr-mte-old",
+   "section": "Comment bien débroussailler ? Outils et techniques",
+   "quote": "Je tonds l'herbe, je coupe les broussailles, je nettoie mes gouttières, j'élague les branches basses des arbres et je taille mes haies.",
+   "types": [
+    "grass",
+    "pruning",
+    "other"
+   ],
+   "topic": "Year-round mowing, pruning lower branches"
+  },
+  {
+   "id": "fr-old-annual",
+   "doc": "fr-mte-old",
+   "section": "Questions fréquentes – Quand dois-je débroussailler ?",
+   "quote": "Le débroussaillement doit être réalisé chaque année. Je peux le faire tout au long de l'année, mais l'automne et l'hiver sont les périodes les plus propices aux travaux importants.",
+   "types": [
+    "general",
+    "grass"
+   ],
+   "topic": "Annual clearing, heavy work in winter"
+  },
+  {
+   "id": "fr-old-summer",
+   "doc": "fr-mte-old",
+   "section": "Questions fréquentes – Quand dois-je débroussailler ?",
+   "quote": "En été , le débroussaillement est déconseillé et peut être interdit par arrêté préfectoral, afin d'éviter les départs de feu provoqués par des étincelles pendant les travaux.",
+   "types": [
+    "general"
+   ],
+   "topic": "Summer clearing may be prohibited"
+  },
+  {
+   "id": "fr-old-neighbour",
+   "doc": "fr-mte-old",
+   "section": "Questions fréquentes – Comment dois-je procéder pour débroussailler ?",
+   "quote": "Le débroussaillement doit être réalisé chaque année sur mon terrain et éventuellement sur les parcelles voisines dans le cas où le propriétaire voisin n'est lui-même pas soumis à la réglementation et que son terrain est à moins de 50 mètres de votre construction.",
+   "types": [
+    "homeline",
+    "general"
+   ],
+   "topic": "Clearing may extend onto neighbouring plots"
+  },
+  {
+   "id": "fr-old-priority",
+   "doc": "fr-mte-old",
+   "section": "Questions fréquentes – Comment dois-je procéder pour débroussailler ?",
+   "quote": "L'objectif du débroussaillement n'est pas nécessairement de supprimer toutes les petites herbes, mais de maîtriser en priorité la végétation telle que les broussailles et les arbustes qui sont à l'origine de la propagation du feu.",
+   "types": [
+    "grass",
+    "thinning"
+   ],
+   "topic": "Priority on shrubs and brush"
+  },
+  {
+   "id": "fr-old-sanctions",
+   "doc": "fr-mte-old",
+   "section": "Questions fréquentes – Quelles sont les conséquences si je ne débroussaille pas ?",
+   "quote": "Le maire peut me mettre en demeure de réaliser les travaux. Cette mise en demeure peut être assortie d'une astreinte, c'est-à-dire d'une somme à payer par jour de retard dans la réalisation des travaux.",
+   "types": [
+    "general"
+   ],
+   "topic": "Mayor's formal notice and daily penalty"
+  },
+  {
+   "id": "fr-old-camping",
+   "doc": "fr-mte-old",
+   "section": "Cas particuliers – Les campings et les parcs de loisirs",
+   "quote": "En plus du débroussaillement à réaliser dans un rayon de 50 mètres autour des installations concernées, l'ensemble du terrain doit également être débroussaillé.",
+   "types": [
+    "homeline",
+    "grass"
+   ],
+   "topic": "Campsites: whole site must be cleared"
+  },
+  {
+   "id": "fr-old-seveso",
+   "doc": "fr-mte-old",
+   "section": "Cas particuliers – Les établissements Seveso",
+   "quote": "Ces établissements mentionnés à l'article L. 515-32 du Code de l'environnement, doivent débroussailler leurs abords sur une profondeur de 100 mètres à partir des limites de propriété de l'établissement.",
+   "types": [
+    "homeline",
+    "other"
+   ],
+   "topic": "Seveso sites: 100 m clearing"
+  },
+  {
+   "id": "fr-old-linear",
+   "doc": "fr-mte-old",
+   "section": "Cas particuliers – Les infrastructures linéaires",
+   "quote": "Pour les voies ouvertes à la circulation, les voies ferrées et les lignes électriques, le propriétaire ou le gestionnaire de l'infrastructure linéaire est responsable du débroussaillement de ses abords.",
+   "types": [
+    "roadbuffer"
+   ],
+   "topic": "Road and rail managers clear verges"
+  },
+  {
+   "id": "fr-fiche-def",
+   "doc": "fr-mte-fiche2026",
+   "section": "1/ Comprendre les obligations légales de débroussaillement – Le débroussaillement, qu’est-ce que c’est ?",
+   "quote": "Débroussailler vise à réduire la quantité de végétaux dans une zone de 50 mètres autour des constructions, chantiers et installations de toute nature (qui peut être portée à 100 mètres lorsque les enjeux le justifient).",
+   "types": [
+    "homeline",
+    "grass"
+   ],
+   "topic": "Definition: reduce vegetation within 50 m"
+  },
+  {
+   "id": "fr-fiche-trees",
+   "doc": "fr-mte-fiche2026",
+   "section": "1/ Comprendre les obligations légales de débroussaillement – Le débroussaillement, qu’est-ce que c’est ?",
+   "quote": "Le débroussaillement n’est ni une coupe rase, ni un défrichement. Il correspond à plusieurs types de travaux : des travaux de réduction forte de la végétation qui peuvent nécessiter la coupe d’arbres ou d’arbustes",
+   "types": [
+    "pine",
+    "thinning",
+    "general"
+   ],
+   "topic": "Clearing may require cutting trees"
+  },
+  {
+   "id": "fr-fiche-discont",
+   "doc": "fr-mte-fiche2026",
+   "section": "Comment débroussailler ?",
+   "quote": "Le débroussaillement implique la réduction de la quantité de végétaux sur un terrain en créant des discontinuités dans la végétation.",
+   "types": [
+    "thinning",
+    "grass"
+   ],
+   "topic": "Create discontinuities in vegetation"
+  },
+  {
+   "id": "fr-fiche-who",
+   "doc": "fr-mte-fiche2026",
+   "section": "Qui est concerné par le débroussaillement ?",
+   "quote": "Tout propriétaire de bâtiments, d’installations, ou d’équipements situés dans un territoire exposé au risque d’incendie de forêt ou à moins de 200 mètres de celui-ci est concerné par cette obligation.",
+   "types": [
+    "general"
+   ],
+   "topic": "Owners within 200 m of exposed land"
+  },
+  {
+   "id": "fr-fiche-mayor",
+   "doc": "fr-mte-fiche2026",
+   "section": "Qui est concerné par le débroussaillement ?",
+   "quote": "Le maire est chargé du contrôle du respect des obligations légales de débroussaillement.",
+   "types": [
+    "general"
+   ],
+   "topic": "Mayor enforces clearing obligations"
+  },
+  {
+   "id": "fr-dep-trees",
+   "doc": "fr-mte-depliant2026",
+   "section": "J’entreprends les travaux les plus lourds",
+   "quote": "Je coupe les branches ou les arbres en contact avec ma maison et, quand c’est obligatoire, les arbres trop proches les uns des autres.",
+   "types": [
+    "pine",
+    "thinning",
+    "pruning"
+   ],
+   "topic": "Cut trees touching house, thin crowded trees"
+  },
+  {
+   "id": "fr-dep-roof",
+   "doc": "fr-mte-depliant2026",
+   "section": "Je nettoie",
+   "quote": "Je retire les feuilles et les aiguilles de la toiture et des gouttières.",
+   "types": [
+    "other",
+    "grass"
+   ],
+   "topic": "Clear leaves and needles from roof"
+  },
+  {
+   "id": "fr-dep-wood",
+   "doc": "fr-mte-depliant2026",
+   "section": "Je nettoie",
+   "quote": "J’éloigne les réserves de bois de mon habitation.",
+   "types": [
+    "other",
+    "homeline"
+   ],
+   "topic": "Move firewood away from the house"
+  }
+ ]
+}

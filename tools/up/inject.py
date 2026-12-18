@@ -84,7 +84,18 @@ def inject(h,v):
     seg,n2=re.subn(r'(?<![\w.])h\((("|\')[^"\'\n]{3,90}\2)\);\(a\.milestones\|\|\[\]\)\.forEach',lambda m:'if((a.milestones||[]).length)h('+m.group(1)+');(a.milestones||[]).forEach',seg,count=1)
     assert n1==1 and n2==1,(v,'sumH',n1,n2)
     h=h[:k]+seg+h[k+20000:]
+  # PDF: section headings get an ember accent bar and more air (luxury report)
+  _o="const h=t=>{x.font='800 30px Heebo,sans-serif';x.fillStyle='#0b3d2a';y=wrapText(x,t,R,y,w,40)+6;"
+  _n="const h=t=>{/*mfxH2*/y+=12;const _r=x.textAlign==='right'||x.direction==='rtl';x.fillStyle='#e4571b';x.fillRect(_r?R-5:R,y-27,5,32);x.font='800 30px Heebo,sans-serif';x.fillStyle='#0b3d2a';y=wrapText(x,t,_r?R-18:R+18,y,w-18,40)+10;"
+  if '/*mfxH2*/' not in h: h=h.replace(_o,_n)
   h=prompt_q.apply(h,v)
   h=water_fix.apply(h,v)
   h=cite.apply(h,v)
+  # design system v2 (last layer)
+  h=re.sub(r'<style id="mfds">.*?</style>','',h,flags=re.S);h=re.sub(r'<script id="mfdsjs">.*?</script>','',h,flags=re.S)
+  _c=open(os.path.join(_UPD,'patch_ds.css'),encoding='utf8').read();_j=open(os.path.join(_UPD,'patch_ds.js'),encoding='utf8').read()
+  h=h.replace('</head>','<style id="mfds">'+_c+'</style></head>',1)
+  _k=h.rindex('</body>')
+  if h[:_k].endswith('<!--/mfx3d-src-->'):_k-=len('<!--/mfx3d-src-->')
+  h=h[:_k]+'<script id="mfdsjs">'+_j+'</script>'+h[_k:]
   return h

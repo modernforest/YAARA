@@ -1,0 +1,668 @@
+{
+ "country": "us",
+ "docs": [
+  {
+   "id": "us-prc4291",
+   "title": "California Public Resources Code § 4291 – Defensible Space",
+   "short": "PRC § 4291",
+   "url": "https://osfm.fire.ca.gov/-/media/osfm-website/what-we-do/community-wildfire-preparedness-and-mitigation/prevention-field-guides/2023-property-inspection-guide.pdf",
+   "file": "sources/us/calfire_property_inspection_guide_2023.pdf",
+   "edition": "Property Inspection Guide 2023 (OSFM); statute text as amended by AB 3074 (2020). Official leginfo.legislature.ca.gov page blocked by Cloudflare",
+   "secondary": false
+  },
+  {
+   "id": "us-ccr1299",
+   "title": "California Code of Regulations, Title 14, §§ 1299.01–1299.05 – Fire Hazard Reduction Around Buildings and Structures",
+   "short": "14 CCR §§ 1299.01–1299.05",
+   "url": "https://osfm.fire.ca.gov/-/media/osfm-website/what-we-do/community-wildfire-preparedness-and-mitigation/prevention-field-guides/2023-property-inspection-guide.pdf",
+   "file": "sources/us/calfire_property_inspection_guide_2023.pdf",
+   "edition": "Text in force before the Zone 0 amendments (effective 30 Nov 2026), which add Zone 0 and re-letter the Zone 1/Zone 2 subsections; final 2026 rule text is only a scanned PDF (sources/us/bof_zone0_final_rule_text_scanned.pdf) and is not quoted",
+   "secondary": false
+  },
+  {
+   "id": "us-ccr1270",
+   "title": "California Code of Regulations, Title 14, §§ 1270–1276 – SRA/VHFHSZ Fire Safe Regulations",
+   "short": "14 CCR Fire Safe Regulations",
+   "url": "https://osfm.fire.ca.gov/-/media/osfm-website/what-we-do/community-wildfire-preparedness-and-mitigation/prevention-field-guides/2023-property-inspection-guide.pdf",
+   "file": "sources/us/calfire_property_inspection_guide_2023.pdf",
+   "edition": "Property Inspection Guide 2023 (OSFM)",
+   "secondary": false
+  },
+  {
+   "id": "us-bof-guidelines",
+   "title": "General Guidelines for Creating Defensible Space – State Board of Forestry and Fire Protection (incorporated by reference in 14 CCR § 1299.03)",
+   "short": "BOF General Guidelines",
+   "url": "https://bof.fire.ca.gov/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/defensible-space-guidance-document_ada.pdf",
+   "file": "sources/us/bof_general_guidelines_defensible_space_2006.pdf",
+   "edition": "Adopted by BOF 8 Feb 2006; approved by OAL 8 May 2006",
+   "secondary": false
+  },
+  {
+   "id": "us-bof-guidance-2026",
+   "title": "Guidance for establishing and maintaining defensible space for Zones 0, 1, & 2 – California State Board of Forestry and Fire Protection (guidance document)",
+   "short": "BOF Zone 0–2 Guidance",
+   "url": "https://bof.fire.ca.gov/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/zonezeroguidancedocnovemberfinal-20261.docx",
+   "file": "sources/us/bof_zone0_2_guidance_nov2026.txt",
+   "edition": "September 2026, revised November 2026 (adopted by BOF 19 Aug 2026); text extracted from the official .docx",
+   "secondary": false
+  },
+  {
+   "id": "us-firewise",
+   "title": "Preparing homes for wildfire – NFPA Firewise USA (guidance)",
+   "short": "Firewise USA",
+   "url": "https://www.nfpa.org/education-and-research/wildfire/preparing-homes-for-wildfire",
+   "file": "sources/us/firewise_preparing_homes.html",
+   "edition": "Web page as fetched 18 Dec 2026",
+   "secondary": false
+  }
+ ],
+ "cites": [
+  {
+   "id": "us-prc4291-a",
+   "doc": "us-prc4291",
+   "section": "§ 4291(a)",
+   "quote": "A person who owns, leases, controls, operates, or maintains a building or structure in, upon, or adjoining a mountainous area, forest-covered lands, shrub-covered lands, grass-covered lands, or land that is covered with flammable material, shall at all times do all of the following:",
+   "types": [
+    "general",
+    "homeline"
+   ],
+   "topic": "Who must maintain defensible space"
+  },
+  {
+   "id": "us-prc4291-a1A-100ft",
+   "doc": "us-prc4291",
+   "section": "§ 4291(a)(1)(A)",
+   "quote": "Maintain defensible space of 100 feet from each side and from the front and rear of the structure, but not beyond the property line, except as provided in subparagraph (B).",
+   "types": [
+    "homeline",
+    "general"
+   ],
+   "topic": "100-foot defensible space requirement"
+  },
+  {
+   "id": "us-prc4291-a1A-spacing",
+   "doc": "us-prc4291",
+   "section": "§ 4291(a)(1)(A)",
+   "quote": "Fuels shall be maintained and spaced in a condition so that a wildfire burning under average weather conditions would be unlikely to ignite the structure.",
+   "types": [
+    "thinning",
+    "pine",
+    "homeline"
+   ],
+   "topic": "Fuel spacing so structure unlikely ignites"
+  },
+  {
+   "id": "us-prc4291-a1A-specimen",
+   "doc": "us-prc4291",
+   "section": "§ 4291(a)(1)(A)",
+   "quote": "This subparagraph does not apply to single specimens of trees or other vegetation that are well-pruned and maintained so as to effectively manage fuels and not form a means of rapidly transmitting fire from other nearby vegetation to a structure or from a structure to other nearby vegetation or to interrupt the advance of embers toward a structure.",
+   "types": [
+    "pine",
+    "pruning"
+   ],
+   "topic": "Well-pruned single trees may be retained"
+  },
+  {
+   "id": "us-prc4291-a1A-zones",
+   "doc": "us-prc4291",
+   "section": "§ 4291(a)(1)(A)",
+   "quote": "The intensity of fuel management may vary within the 100-foot perimeter of the structure, with more intense fuel reductions being utilized between 5 and 30 feet around the structure, and an ember-resistant zone being required within 5 feet of the structure,",
+   "types": [
+    "homeline",
+    "thinning"
+   ],
+   "topic": "Fuel reduction intensity by distance zones"
+  },
+  {
+   "id": "us-prc4291-a2",
+   "doc": "us-prc4291",
+   "section": "§ 4291(a)(2)",
+   "quote": "Remove that portion of a tree that extends within 10 feet of the outlet of a chimney or stovepipe.",
+   "types": [
+    "pruning",
+    "pine"
+   ],
+   "topic": "Tree clearance 10 ft from chimney"
+  },
+  {
+   "id": "us-prc4291-a3",
+   "doc": "us-prc4291",
+   "section": "§ 4291(a)(3)",
+   "quote": "Maintain a tree, shrub, or other plant adjacent to or overhanging a building free of dead or dying wood.",
+   "types": [
+    "pruning",
+    "grass"
+   ],
+   "topic": "No dead wood over buildings"
+  },
+  {
+   "id": "us-prc4291-a4",
+   "doc": "us-prc4291",
+   "section": "§ 4291(a)(4)",
+   "quote": "Maintain the roof of a structure free of leaves, needles, or other vegetative materials.",
+   "types": [
+    "homeline",
+    "grass"
+   ],
+   "topic": "Keep roof free of vegetation"
+  },
+  {
+   "id": "us-ccr1299-02a",
+   "doc": "us-ccr1299",
+   "section": "§ 1299.02(a)",
+   "quote": "The buffer that landowners are required to create on their property between a “Building or Structure” and the plants, brush and trees or other items surrounding the “Building or Structure” that could ignite in the event of a fire.",
+   "types": [
+    "general",
+    "homeline"
+   ],
+   "topic": "Definition of defensible space"
+  },
+  {
+   "id": "us-ccr1299-04b",
+   "doc": "us-ccr1299",
+   "section": "§ 1299.04(b)",
+   "quote": "Within the intent of the regulations, a fire expert designated by the Director may require more than one hundred feet (100 ft.) of defensible space.",
+   "types": [
+    "general",
+    "homeline"
+   ],
+   "topic": "Additional clearance beyond 100 ft"
+  },
+  {
+   "id": "us-ccr1273-00",
+   "doc": "us-ccr1270",
+   "section": "§ 1273.00",
+   "quote": "Roads and driveways, whether public or private, unless exempted under 14 CCR § 1270.02(d), shall provide for safe access for emergency wildfire equipment and civilian evacuation concurrently,",
+   "types": [
+    "road"
+   ],
+   "topic": "Roads must allow fire equipment access"
+  },
+  {
+   "id": "us-ccr1273-01a",
+   "doc": "us-ccr1270",
+   "section": "§ 1273.01(a)",
+   "quote": "All roads shall be constructed to provide a minimum of two ten (10) foot traffic lanes, not including shoulder and striping.",
+   "types": [
+    "road"
+   ],
+   "topic": "Road width two 10-ft lanes"
+  },
+  {
+   "id": "us-ccr1273-01c",
+   "doc": "us-ccr1270",
+   "section": "§ 1273.01(c)",
+   "quote": "All driveways shall be constructed to provide a minimum of one (1) ten (10) foot traffic lane, fourteen (14) feet unobstructed horizontal clearance, and unobstructed vertical clearance of thirteen feet, six inches",
+   "types": [
+    "road",
+    "roadbuffer"
+   ],
+   "topic": "Driveway width and clearances"
+  },
+  {
+   "id": "us-ccr1273-03a",
+   "doc": "us-ccr1270",
+   "section": "§ 1273.03(a)",
+   "quote": "At no point shall the grade for all roads and driveways exceed 16 percent.",
+   "types": [
+    "road"
+   ],
+   "topic": "Maximum road grade 16 percent"
+  },
+  {
+   "id": "us-ccr1273-05",
+   "doc": "us-ccr1270",
+   "section": "§ 1273.05(a)–(b)",
+   "quote": "Turnarounds are required on driveways and dead-end roads. (b) The minimum turning radius for a turnaround shall be forty (40) feet, not including parking,",
+   "types": [
+    "road"
+   ],
+   "topic": "Turnarounds on driveways and dead ends"
+  },
+  {
+   "id": "us-ccr1273-05c",
+   "doc": "us-ccr1270",
+   "section": "§ 1273.05(c)",
+   "quote": "Driveways exceeding 150 feet in length, but less than 800 feet in length, shall provide a turnout near the midpoint of the driveway. Where the driveway exceeds 800 feet, turnouts shall be provided no more than 400 feet apart.",
+   "types": [
+    "road"
+   ],
+   "topic": "Driveway turnouts"
+  },
+  {
+   "id": "us-ccr1275-00",
+   "doc": "us-ccr1270",
+   "section": "§ 1275.00",
+   "quote": "Emergency water for wildfire protection shall be available, accessible, and maintained in quantities and locations specified in the statute and these regulations in order to attack a wildfire or defend property from a wildfire.",
+   "types": [
+    "water"
+   ],
+   "topic": "Emergency water must be available"
+  },
+  {
+   "id": "us-ccr1275-02c",
+   "doc": "us-ccr1270",
+   "section": "§ 1275.02(c)",
+   "quote": "Such emergency water may be provided in a fire agency mobile water tender, or naturally occurring or manmade containment structure, as long as the specified quantity is immediately available.",
+   "types": [
+    "water"
+   ],
+   "topic": "Acceptable emergency water sources"
+  },
+  {
+   "id": "us-ccr1275-03a",
+   "doc": "us-ccr1270",
+   "section": "§ 1275.03(a)",
+   "quote": "The hydrant or fire valve shall be eighteen (18) inches above the finished surface.",
+   "types": [
+    "water"
+   ],
+   "topic": "Hydrant height 18 inches"
+  },
+  {
+   "id": "us-ccr1275-04",
+   "doc": "us-ccr1270",
+   "section": "§ 1275.04(a)(1)",
+   "quote": "if located along a driveway, a reflectorized blue marker, with a minimum dimension of three (3) inches shall be located on the driveway address sign and mounted on a fire-retardant post,",
+   "types": [
+    "water",
+    "road"
+   ],
+   "topic": "Blue marker for water source"
+  },
+  {
+   "id": "us-ccr1276-00",
+   "doc": "us-ccr1270",
+   "section": "§ 1276.00",
+   "quote": "the strategic siting of fuel modification and greenbelts shall provide for increased safety for emergency fire equipment and evacuating civilians by its utilization around structures and roads, including driveways, and a point of attack or defense from a wildfire.",
+   "types": [
+    "roadbuffer",
+    "homeline"
+   ],
+   "topic": "Fuel modification around structures and roads"
+  },
+  {
+   "id": "us-ccr1276-01a",
+   "doc": "us-ccr1270",
+   "section": "§ 1276.01(a)",
+   "quote": "All parcels shall provide a minimum thirty (30) foot setback for all buildings from all property lines and/or the center of a road.",
+   "types": [
+    "homeline",
+    "general"
+   ],
+   "topic": "30-foot building setback"
+  },
+  {
+   "id": "us-ccr1276-03",
+   "doc": "us-ccr1270",
+   "section": "§ 1276.03",
+   "quote": "Disposal, including chipping, burying, burning, or removal to a site approved by the local jurisdiction, of flammable vegetation and fuels caused by site development and construction, road and driveway construction, and fuel modification shall be completed prior to completion of road construction or final inspection of a building permit.",
+   "types": [
+    "grass",
+    "other"
+   ],
+   "topic": "Dispose of cut vegetation"
+  },
+  {
+   "id": "us-ccr1276-04",
+   "doc": "us-ccr1270",
+   "section": "§ 1276.04",
+   "quote": "shall locate said greenbelts strategically as a separation between wildland fuels and structures.",
+   "types": [
+    "homeline",
+    "other"
+   ],
+   "topic": "Greenbelts separating wildland and structures"
+  },
+  {
+   "id": "us-bofg-defn",
+   "doc": "us-bof-guidelines",
+   "section": "B. Definitions",
+   "quote": "The area is characterized by the establishment and maintenance of emergency vehicle access, emergency water reserves, street names and building identification, and fuel modification measures.",
+   "types": [
+    "general",
+    "road",
+    "water"
+   ],
+   "topic": "Defensible space includes access and water"
+  },
+  {
+   "id": "us-bofg-methods",
+   "doc": "us-bof-guidelines",
+   "section": "A. Purpose of Guidelines",
+   "quote": "Defensible space can be created removing dead vegetation, separating fuels, and pruning lower limbs.",
+   "types": [
+    "thinning",
+    "pruning",
+    "grass"
+   ],
+   "topic": "How defensible space is created"
+  },
+  {
+   "id": "us-bofg-notbare",
+   "doc": "us-bof-guidelines",
+   "section": "A. Purpose of Guidelines",
+   "quote": "It does not mean cutting down all trees and shrubs, or creating a bare ring of earth across the property.",
+   "types": [
+    "pine",
+    "general"
+   ],
+   "topic": "Not clear-cutting all trees"
+  },
+  {
+   "id": "us-bofg-1",
+   "doc": "us-bof-guidelines",
+   "section": "C. General Guideline 1",
+   "quote": "Maintain a firebreak by removing and clearing away all flammable vegetation and other combustible growth within 30 feet of each building or structure, with certain exceptions pursuant to PRC §4291(a).",
+   "types": [
+    "homeline",
+    "grass"
+   ],
+   "topic": "30-foot firebreak around buildings"
+  },
+  {
+   "id": "us-bofg-1-specimen",
+   "doc": "us-bof-guidelines",
+   "section": "C. General Guideline 1",
+   "quote": "Single specimens of trees or other vegetation may be retained provided they are well-spaced, well-pruned, and create a condition that avoids spread of fire to other vegetation or to a building or structure.",
+   "types": [
+    "pine",
+    "pruning",
+    "thinning"
+   ],
+   "topic": "Retain only well-spaced, pruned trees"
+  },
+  {
+   "id": "us-bofg-2",
+   "doc": "us-bof-guidelines",
+   "section": "C. General Guideline 2",
+   "quote": "Dead and dying woody surface fuels and aerial fuels within the Reduced Fuel Zone shall be removed. Loose surface litter, normally consisting of fallen leaves or needles, twigs, bark, cones, and small branches, shall be permitted to a depth of 3 inches.",
+   "types": [
+    "grass"
+   ],
+   "topic": "Remove dead fuels, litter 3 inches"
+  },
+  {
+   "id": "us-bofg-4a-grass",
+   "doc": "us-bof-guidelines",
+   "section": "C. 4a. Reduced Fuel Zone: Fuel Separation",
+   "quote": "Grass generally should not exceed 4 inches in height. However, homeowners may keep grass and other forbs less than 18 inches in height above the ground when these grasses are isolated from other fuels or where necessary to stabilize the soil and prevent erosion.",
+   "types": [
+    "grass"
+   ],
+   "topic": "Grass height 4 inches"
+  },
+  {
+   "id": "us-bofg-4a-vertical",
+   "doc": "us-bof-guidelines",
+   "section": "C. 4a. Reduced Fuel Zone: Fuel Separation",
+   "quote": "Vertical clearance between lower limbs of aerial fuels and the nearest surface fuels and grass/weeds. Vertical clearance removes ladder fuels and helps prevent a fire from moving from the shorter fuels to the taller fuels.",
+   "types": [
+    "pruning"
+   ],
+   "topic": "Vertical clearance removes ladder fuels"
+  },
+  {
+   "id": "us-bofg-4a-horizontal",
+   "doc": "us-bof-guidelines",
+   "section": "C. 4a. Reduced Fuel Zone: Fuel Separation",
+   "quote": "Horizontal clearance between aerial fuels, such as the outside edge of the tree crowns or high brush. Horizontal clearance helps stop the spread of fire from one fuel to the next.",
+   "types": [
+    "thinning",
+    "pine"
+   ],
+   "topic": "Horizontal spacing between tree crowns"
+  },
+  {
+   "id": "us-bofg-4a-example",
+   "doc": "us-bof-guidelines",
+   "section": "C. 4a. Case Example: Sierra Nevada conifer forests",
+   "quote": "Application of the guideline under 4a. would result in horizontal spacing between large tree branches of 10 feet; removal of many of the smaller trees to create vertical space between large trees and smaller trees",
+   "types": [
+    "thinning",
+    "pine"
+   ],
+   "topic": "Example: 10 ft spacing, remove small trees"
+  },
+  {
+   "id": "us-bofg-4b-prune",
+   "doc": "us-bof-guidelines",
+   "section": "C. 4b. Defensible Space With Continuous Tree Canopy",
+   "quote": "Remove lower limbs of trees (“prune”) to at least 6 feet up to 15 feet (or the lower 1/3 branches for small trees).",
+   "types": [
+    "pruning"
+   ],
+   "topic": "Prune lower limbs 6–15 feet"
+  },
+  {
+   "id": "us-bofg-4b-surface",
+   "doc": "us-bof-guidelines",
+   "section": "C. 4b. Defensible Space With Continuous Tree Canopy",
+   "quote": "Generally, remove all surface fuels greater than 4 inches in height.",
+   "types": [
+    "grass"
+   ],
+   "topic": "Remove surface fuels over 4 inches"
+  },
+  {
+   "id": "us-bofgd-effective",
+   "doc": "us-bof-guidance-2026",
+   "section": "Title page",
+   "quote": "Adopted by the State Board of Forestry and Fire Protection on August 19, 2026 Effective date of Zone Zero Regulations: November 30, 2026",
+   "types": [
+    "general"
+   ],
+   "topic": "Zone 0 regulations effective date"
+  },
+  {
+   "id": "us-bofgd-z0-def",
+   "doc": "us-bof-guidance-2026",
+   "section": "Appendix – Zone 0 Requirements / Table",
+   "quote": "Zone 0 is the first five feet around the building/structure, beginning at the exterior surface of the exterior wall, attached deck, stairs, or pergola.",
+   "types": [
+    "homeline",
+    "general"
+   ],
+   "topic": "Zone 0 is first five feet"
+  },
+  {
+   "id": "us-bofgd-z0-debris",
+   "doc": "us-bof-guidance-2026",
+   "section": "Zone 0: Purpose, Goal, and Standard",
+   "quote": "Remove all dead and dying debris on roof, gutters, and under decks",
+   "types": [
+    "homeline",
+    "grass"
+   ],
+   "topic": "Zone 0 remove debris roof and decks"
+  },
+  {
+   "id": "us-bofgd-z0-branches",
+   "doc": "us-bof-guidance-2026",
+   "section": "Zone 0: Purpose, Goal, and Standard",
+   "quote": "Remove tree branches under eaves, within 10 feet of chimneys and stovepipes, and 5 feet above a roof",
+   "types": [
+    "pruning",
+    "homeline"
+   ],
+   "topic": "Zone 0 branch clearance"
+  },
+  {
+   "id": "us-bofgd-z0-ladder",
+   "doc": "us-bof-guidance-2026",
+   "section": "Zone 0: Purpose, Goal, and Standard",
+   "quote": "Remove ladder fuels/branches on the tree’s first 6 feet from the ground (or first third, whichever is smaller)",
+   "types": [
+    "pruning"
+   ],
+   "topic": "Zone 0 remove ladder fuels 6 ft"
+  },
+  {
+   "id": "us-bofgd-z0-mulch",
+   "doc": "us-bof-guidance-2026",
+   "section": "Zone 0: Purpose, Goal, and Standard",
+   "quote": "No combustible mulches, such as bark, woodchips, or synthetic materials such as mulch from shredded tires",
+   "types": [
+    "homeline"
+   ],
+   "topic": "Zone 0 no combustible mulch"
+  },
+  {
+   "id": "us-bofgd-z0-veg",
+   "doc": "us-bof-guidance-2026",
+   "section": "Zone 0: Purpose, Goal, and Standard",
+   "quote": "No vegetation within 5 feet of decks, stairs, or pergolas attached to structure",
+   "types": [
+    "homeline"
+   ],
+   "topic": "Zone 0 vegetation-free near decks"
+  },
+  {
+   "id": "us-bofgd-z2",
+   "doc": "us-bof-guidance-2026",
+   "section": "Zone 2: Purpose, Goal, and Standard",
+   "quote": "Fuel modification includes removing dead vegetation and reducing living vegetation to eliminate fuel ladders and creating vegetation separation between individual or islands of trees or shrubs.",
+   "types": [
+    "thinning",
+    "pruning",
+    "grass"
+   ],
+   "topic": "Zone 2 fuel modification approach"
+  },
+  {
+   "id": "us-fw-immediate",
+   "doc": "us-firewise",
+   "section": "Immediate zone",
+   "quote": "The home and the area 0-5’ from the furthest attached exterior point of the home; defined as a non-combustible area.",
+   "types": [
+    "homeline"
+   ],
+   "topic": "Immediate zone 0–5 ft non-combustible"
+  },
+  {
+   "id": "us-fw-roof",
+   "doc": "us-firewise",
+   "section": "Immediate zone",
+   "quote": "Clean roofs and gutters of dead leaves, debris and pine needles that could catch embers.",
+   "types": [
+    "homeline",
+    "grass"
+   ],
+   "topic": "Clean roofs and gutters"
+  },
+  {
+   "id": "us-fw-move",
+   "doc": "us-firewise",
+   "section": "Immediate zone",
+   "quote": "Move any flammable material away from wall exteriors – mulch, flammable plants, leaves and needles, firewood piles – anything that can burn.",
+   "types": [
+    "homeline"
+   ],
+   "topic": "Move flammables away from walls"
+  },
+  {
+   "id": "us-fw-mow",
+   "doc": "us-firewise",
+   "section": "Intermediate zone",
+   "quote": "Keep lawns and native grasses mowed to a height of four inches.",
+   "types": [
+    "grass"
+   ],
+   "topic": "Mow grass to four inches"
+  },
+  {
+   "id": "us-fw-ladder",
+   "doc": "us-firewise",
+   "section": "Intermediate zone",
+   "quote": "Remove ladder fuels (vegetation under trees) so a surface fire cannot reach the crowns. Prune trees up to six to ten feet from the ground; for shorter trees do not exceed 1/3 of the overall tree height.",
+   "types": [
+    "pruning"
+   ],
+   "topic": "Prune trees six to ten feet"
+  },
+  {
+   "id": "us-fw-space18",
+   "doc": "us-firewise",
+   "section": "Intermediate zone",
+   "quote": "Space trees to have a minimum of eighteen feet between crowns with the distance increasing with the percentage of slope.",
+   "types": [
+    "thinning",
+    "pine"
+   ],
+   "topic": "18 ft between crowns 5–30 ft"
+  },
+  {
+   "id": "us-fw-canopy10",
+   "doc": "us-firewise",
+   "section": "Intermediate zone",
+   "quote": "Tree placement should be planned to ensure the mature canopy is no closer than ten feet to the edge of the structure.",
+   "types": [
+    "pine",
+    "homeline"
+   ],
+   "topic": "Canopy at least 10 ft from house"
+  },
+  {
+   "id": "us-fw-breaks",
+   "doc": "us-firewise",
+   "section": "Intermediate zone",
+   "quote": "Create fuel breaks with driveways, walkways/paths, patios, and decks.",
+   "types": [
+    "homeline",
+    "road"
+   ],
+   "topic": "Fuel breaks using driveways and paths"
+  },
+  {
+   "id": "us-fw-conifers",
+   "doc": "us-firewise",
+   "section": "Extended zone",
+   "quote": "Remove small conifers growing between mature trees.",
+   "types": [
+    "thinning",
+    "pine"
+   ],
+   "topic": "Remove small conifers between trees"
+  },
+  {
+   "id": "us-fw-12ft",
+   "doc": "us-firewise",
+   "section": "Extended zone",
+   "quote": "Trees 30 to 60 feet from the home should have at least 12 feet between canopy tops.",
+   "types": [
+    "thinning"
+   ],
+   "topic": "12 ft canopy spacing 30–60 ft"
+  },
+  {
+   "id": "us-fw-6ft",
+   "doc": "us-firewise",
+   "section": "Extended zone",
+   "quote": "Trees 60 to 100 feet from the home should have at least 6 feet between the canopy tops.",
+   "types": [
+    "thinning"
+   ],
+   "topic": "6 ft canopy spacing 60–100 ft"
+  },
+  {
+   "id": "us-fw-litter",
+   "doc": "us-firewise",
+   "section": "Extended zone",
+   "quote": "Dispose of heavy accumulations of ground litter/debris.",
+   "types": [
+    "grass"
+   ],
+   "topic": "Dispose ground litter"
+  },
+  {
+   "id": "us-fw-propane",
+   "doc": "us-firewise",
+   "section": "Intermediate zone",
+   "quote": "Clear vegetation from under large stationary propane tanks.",
+   "types": [
+    "other"
+   ],
+   "topic": "Clear vegetation under propane tanks"
+  }
+ ]
+}

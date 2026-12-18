@@ -1,0 +1,248 @@
+{
+ "country": "hr",
+ "docs": [
+  {
+   "id": "hr-pravilnik-sume",
+   "title": "Pravilnik o zaštiti šuma od požara",
+   "short": "Pravilnik o zaštiti šuma od požara (NN 33/2014)",
+   "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2014_03_33_599.html",
+   "file": "sources/hr/pravilnik_sume_nn33_2014.html",
+   "edition": "Narodne novine 33/2014 (14.3.2014.), broj dokumenta 599",
+   "secondary": false
+  },
+  {
+   "id": "hr-zakon-pozar",
+   "title": "Zakon o zaštiti od požara",
+   "short": "Zakon o zaštiti od požara (NN 92/10, 114/22)",
+   "url": "https://www.zakon.hr/z/349/Zakon-o-za%C5%A1titi-od-po%C5%BEara",
+   "file": "sources/hr/zakon_pozar.html",
+   "edition": "NN 92/10, 114/22 – pročišćeni tekst na zakon.hr, na snazi od 01.01.2023.",
+   "secondary": true
+  }
+ ],
+ "cites": [
+  {
+   "id": "hr-pr-cl2-ciscenje",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 2.",
+   "quote": "Čišćenje - uklanjanje biljnog materijala u sloju prizemnog rašća u cilju smanjenja požarnog opterećenja",
+   "types": [
+    "grass"
+   ],
+   "topic": "Definition of clearing ground vegetation"
+  },
+  {
+   "id": "hr-pr-cl2-prosjeka",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 2.",
+   "quote": "Protupožarna prosjeka s elementima šumske ceste - prosječeni prostor u šumi u obliku pruge, očišćen od drveća i niskog raslinja, širine 4-15 m s elementima šumske ceste koji ima namjenu prolaska vatrogasnih vozila do požarišta.",
+   "types": [
+    "road"
+   ],
+   "topic": "Firebreak road 4–15 m for fire engines"
+  },
+  {
+   "id": "hr-pr-cl13",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 13. stavak 2.",
+   "quote": "Motriteljsko-dojavna služba uspostavlja se u periodu ljetne požarne sezone koja traje od 1. lipnja do 15. rujna tekuće godine.",
+   "types": [
+    "general"
+   ],
+   "topic": "Summer fire season 1 June – 15 Sept"
+  },
+  {
+   "id": "hr-pr-cl20-owners",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 20. stavak 2.",
+   "quote": "moraju na šumama u svom vlasništvu odnosno posjedu odnosno na šumama na kojima ostvaruju stvarna prava provoditi slijedeće preventivno-uzgojne radove: - njegu sastojina, - kresanje i uklanjanje suhog granja, - provedbu šumskog reda nakon provedenih radova u šumi u što kraćem roku, a najkasnije do početka sezone povećane opasnosti od požara.",
+   "types": [
+    "thinning",
+    "pruning",
+    "grass"
+   ],
+   "topic": "Owners: tending, pruning, slash removal"
+  },
+  {
+   "id": "hr-pr-cl20-lgu",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 20. stavak 3.",
+   "quote": "Županije, gradovi i općine moraju planirati i provoditi slijedeće preventivno-uzgojne radove na površinama šuma koje se nalaze na njihovom području, a koje su u vlasništvu šumoposjednika: - izrada i održavanje protupožarnih prosjeka i puteva;",
+   "types": [
+    "road",
+    "general"
+   ],
+   "topic": "Municipalities build firebreaks and paths"
+  },
+  {
+   "id": "hr-pr-cl20-roadside",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 20. stavak 3.",
+   "quote": "čišćenje i održavanje rubnih pojaseva uz javne prometnice i željezničke pruge; - čišćenje i uspostava sigurnosnih visina i udaljenosti na trasama elektroenergetskih vodova; - održavanje čistim i uređivanje postojećih izvora vode u šumama;",
+   "types": [
+    "roadbuffer",
+    "water"
+   ],
+   "topic": "Clear road verges; maintain forest water"
+  },
+  {
+   "id": "hr-pr-cl21",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 21. stavak 1.",
+   "quote": "Pod preventivno-uzgojnim radovima smatraju se: - njega sastojina; - pravodobna proreda sastojina; - kresanje i uklanjanje suhog granja;",
+   "types": [
+    "thinning",
+    "pruning"
+   ],
+   "topic": "Preventive work: thinning, pruning"
+  },
+  {
+   "id": "hr-pr-cl21-2",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 21. stavak 2.",
+   "quote": "U šumama razvrstanim u I. i II. stupanj opasnosti od požara, šumske radove kresanja i uklanjanja suhog granja iz šume i uspostavu šumskog reda treba provesti prema načelima šumarske znanosti i prakse i obavezno dovršiti do početka ljetne požarne sezone.",
+   "types": [
+    "pruning",
+    "grass",
+    "general"
+   ],
+   "topic": "Pruning done before summer fire season"
+  },
+  {
+   "id": "hr-pr-cl22-1",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 22. stavak 1.",
+   "quote": "u svim šumama, bez obzira na stupanj opasnosti od požara, moraju uređivati i održavati čistim postojeće pristupačne vodene resurse za potrebe gašenja šumskog požara.",
+   "types": [
+    "water"
+   ],
+   "topic": "Maintain accessible water for firefighting"
+  },
+  {
+   "id": "hr-pr-cl22-2",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 22. stavak 2.",
+   "quote": "Ako se u šumi ili na šumskom zemljištu nalazi vanjska hidrantska mreža, vlasnici hidrantske mreže imaju obvezu redovito održavati i osiguravati njenu uporabnu funkciju.",
+   "types": [
+    "water"
+   ],
+   "topic": "Hydrant owners must maintain hydrants"
+  },
+  {
+   "id": "hr-pr-cl23-width",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 23. stavak 4.",
+   "quote": "Širina protupožarnih prosjeka i protupožarnih prosjeka s elementima šumske ceste treba iznositi od 4-15 m, ovisno o vrsti drveća (bjelogorice i crnogorice), starosti sastojina, obliku i sastavu zemljišta te jačini stalnih i povremenih vjetrova.",
+   "types": [
+    "road",
+    "other"
+   ],
+   "topic": "Firebreak width 4–15 m"
+  },
+  {
+   "id": "hr-pr-cl23-clean",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 23. stavak 5.",
+   "quote": "Protupožarne prosjeke, prosjeke s elementima šumske ceste i protupožarne puteve treba redovito čistiti od drvenastog korova i održavati ih prohodnim za vatrogasna vozila i gasitelje.",
+   "types": [
+    "road",
+    "grass"
+   ],
+   "topic": "Keep firebreaks passable for engines"
+  },
+  {
+   "id": "hr-pr-cl24-3",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 24. stavak 3.",
+   "quote": "Vlasnici poljoprivrednih zemljišta koja graniče sa šumama visokog uzgojnog oblika, razvrstanim u I. stupanj opasnosti od požara, kao i šumama od posebnog gospodarskog, ekološkog, zaštitnog ili drugog posebnog značaja, dužni su tijekom cijele požarne sezone čistiti rubne dijelove svojih parcela uz šumu, a u cilju sprečavanja prijenosa požara s tih površina na šumu.",
+   "types": [
+    "grass",
+    "homeline"
+   ],
+   "topic": "Clear field edges bordering forests"
+  },
+  {
+   "id": "hr-pr-cl25",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 25.",
+   "quote": "dužne su na bankinama i razdjelnom pojasu cesta uz šume razvrstane u I. i II. stupanj opasnosti od šumskog požara pokositi travu do početka lipnja, na području unutrašnjosti i u rujnu, a cestovni pojas očistiti od lakozapaljivih tvari, suhe trave i korova, suhog šiblja, granja i drveća",
+   "types": [
+    "roadbuffer",
+    "grass"
+   ],
+   "topic": "Mow road verges by early June"
+  },
+  {
+   "id": "hr-pr-cl28-2",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 28. stavak 2.",
+   "quote": "moraju podržavati i uzgojnim postupcima ubrzavati izmjenu kultura četinjača prema autohtonim ili staništu prihvatljivim fitocenozama, naročito na terenima uz prometnice i rubne pojaseve uz naselja.",
+   "types": [
+    "pine"
+   ],
+   "topic": "Convert conifer plantations near settlements"
+  },
+  {
+   "id": "hr-pr-cl30",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 30.",
+   "quote": "Zabranjeno je paljenje vatre u šumi, na udaljenosti manjoj od 200 m od ruba šume te u trasama dalekovoda.",
+   "types": [
+    "other"
+   ],
+   "topic": "No fires within 200 m of forest edge"
+  },
+  {
+   "id": "hr-pr-cl31",
+   "doc": "hr-pravilnik-sume",
+   "section": "članak 31. stavak 2.",
+   "quote": "Tlo na kojem se loži vatra ili se spaljuje granje i otpaci mora biti očišćeno od trave i drugog gorivog materijala.",
+   "types": [
+    "other",
+    "grass"
+   ],
+   "topic": "Burn sites cleared of grass"
+  },
+  {
+   "id": "hr-zk-cl10",
+   "doc": "hr-zakon-pozar",
+   "section": "članak 10. stavak 1.",
+   "quote": "poduzimati mjere za smanjenje opasnosti od nastanka i širenja požara, kao i mjera za unapređenje stanja zaštite od požara na svom vlasništvu uzimajući u obzir ugroženost i stanje zaštite od požara",
+   "types": [
+    "general"
+   ],
+   "topic": "Owners must reduce fire hazard"
+  },
+  {
+   "id": "hr-zk-cl23-3",
+   "doc": "hr-zakon-pozar",
+   "section": "članak 23. stavak 3.",
+   "quote": "osiguranju pristupa i operativnih površina za vatrogasna vozila, - osiguranju dostatnih izvora vode za gašenje, uzimajući u obzir postojeća i nova naselja, građevine, postrojenja i prostore te njihova požarna opterećenja i zauzetost osobama.",
+   "types": [
+    "road",
+    "water"
+   ],
+   "topic": "Spatial plans: fire access and water"
+  },
+  {
+   "id": "hr-zk-cl37",
+   "doc": "hr-zakon-pozar",
+   "section": "članak 37.",
+   "quote": "Vlasnici, odnosno korisnici građevina, građevinskih dijelova i drugih nekretnina te prostora, odnosno upravitelji zgrada dužni su održavati slobodnima i propisno označenima evakuacijske putove, kao i pristupe vatrogasnim vozilima.",
+   "types": [
+    "road"
+   ],
+   "topic": "Keep fire-engine access free"
+  },
+  {
+   "id": "hr-zk-cl18-1",
+   "doc": "hr-zakon-pozar",
+   "section": "članak 18. stavak 1.",
+   "quote": "Svatko tko primijeti neposrednu opasnost od nastanka požara ili požar odmah će sukladno svojim psihofizičkim sposobnostima pristupiti otklanjanju opasnosti, odnosno gašenju požara",
+   "types": [
+    "general"
+   ],
+   "topic": "Duty to remove fire danger"
+  }
+ ]
+}

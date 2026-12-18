@@ -1,0 +1,66 @@
+{
+ "pending_user_decision": "quotes verified against a PyMuPDF-derived text of the official PDF (reversed ligatures in the PDF text layer)",
+ "docs": [
+  {
+   "id": "sa-veg-1442",
+   "title": "اللائحة التنفيذية لتنمية الغطاء النباتي ومكافحة التصحر لنظام البيئة الصادر بالمرسوم الملكي رقم (م/165) بتاريخ 1441/11/19هـ",
+   "short": "اللائحة التنفيذية لتنمية الغطاء النباتي ومكافحة التصحر",
+   "url": "https://www.mewa.gov.sa/ar/Ministry/AboutMinistry/RulesAndConditions/RulesLibrary/Documents/اللائحة التنفيذية لتنمية الغطاء النباتي ومكافحة التصحر لنظام البيئة لعام 1442هـ.pdf",
+   "file": "sources/sa/vegetation_reg_1442_text.txt",
+   "edition": "MEWA PDF, 1442H (PDF file dated May 2022), saved as sources/sa/vegetation_reg_1442.pdf on 2026-12-18. The PDF's own text layer stores Arabic ligatures in the wrong order, so quotes are checked against vegetation_reg_1442_text.txt (same PDF, ligature order corrected) and were compared with the page images.",
+   "secondary": false
+  }
+ ],
+ "cites": [
+  {
+   "id": "sa-veg-6-3",
+   "doc": "sa-veg-1442",
+   "section": "المادة (6) الفقرة (3)",
+   "quote": "يحظر ممارسة أي نشاط في أراضي الغابات التي تعرضت للاحتراق إلا بتصريح من المركز.",
+   "types": [
+    "general"
+   ],
+   "topic": "No activity in burned forest without permit"
+  },
+  {
+   "id": "sa-veg-8-1",
+   "doc": "sa-veg-1442",
+   "section": "المادة (8) الفقرة (1)",
+   "quote": "يحظر ممارسة أي نشاط في المتنزهات الوطنية إلا بتصريح أو ترخيص من المركز.",
+   "types": [
+    "general"
+   ],
+   "topic": "National parks: activities need permit"
+  },
+  {
+   "id": "sa-veg-10-1-w",
+   "doc": "sa-veg-1442",
+   "section": "المادة (10) أولاً الفقرة (1) البند (و)",
+   "quote": "الاستزراع، أو التشجير في أراضي الغطاء النباتي، أو الحدائق، أو الطرق داخل النطاق العمراني أو خارجه، والساحات الداخلية والخارجية للمنشآت المدنية والعسكرية.",
+   "types": [
+    "other"
+   ],
+   "topic": "Planting trees requires a license"
+  },
+  {
+   "id": "sa-veg-t1-16",
+   "doc": "sa-veg-1442",
+   "section": "جدول (1) المخالفات والعقوبات، المخالفة رقم 16",
+   "quote": "ترك النفايات أو رميها أو دفنها أو حرقها في غير الأماكن المخصصة لها في الغابات أو المتنزهات الوطنية.",
+   "types": [
+    "general"
+   ],
+   "topic": "Penalty: burning waste in forests"
+  },
+  {
+   "id": "sa-veg-t1-17",
+   "doc": "sa-veg-1442",
+   "section": "جدول (1) المخالفات والعقوبات، المخالفة رقم 17",
+   "quote": "اشعال النار في غير الأماكن المخصصة لها في الغابات أو المتنزهات الوطنية، أو بغير الوسائل المسموح بها من المركز.",
+   "types": [
+    "general"
+   ],
+   "topic": "Penalty: lighting fire outside designated places"
+  }
+ ]
+}

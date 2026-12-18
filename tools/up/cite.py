@@ -31,7 +31,7 @@ CSS=('.mf-cite{margin:8px 0 2px;padding:8px 12px;border-inline-start:3px solid v
  '.mf-cite-k{font-weight:800;color:var(--fire,#e4571b)}.mf-cite a{color:inherit;font-weight:700;text-decoration:underline;text-decoration-color:color-mix(in oklab,currentColor 35%,transparent);text-underline-offset:3px}'
  '.mf-cite q{display:block;margin-top:4px;font-style:italic;opacity:.88;quotes:"“" "”"}.mf-cite-o{display:block;margin-top:3px;font-size:11.5px;opacity:.65}'
  '.mf-cite-f{border-inline-start-color:var(--gold,#e9a817);background:color-mix(in oklab,var(--gold,#e9a817) 8%,transparent)}.mf-cite-f .mf-cite-k{color:var(--gold,#e9a817)}'
- '.mf-basis{margin:0 0 12px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;font-size:13px;line-height:1.55;color:var(--mut)}.mf-basis b{color:var(--ink)}.mf-basis a{color:var(--ink)}')
+ '.mf-basis{margin:0 0 14px;padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.025);font-size:13.5px;line-height:1.5;color:var(--mut)}.mf-basis b{display:block;color:var(--ink);font-size:14px;margin-bottom:6px}.mf-basis ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}.mf-basis li{padding-inline-start:22px;position:relative}.mf-basis li::before{content:'';position:absolute;inset-inline-start:2px;top:.35em;width:11px;height:13px;border:1.5px solid currentColor;border-radius:2px;opacity:.7}.mf-basis a{color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.2)}')
 _cache={}
 def lib(cc):
   if cc in _cache: return _cache[cc]

@@ -1,0 +1,150 @@
+{
+ "country": "ma",
+ "docs": [
+  {
+   "id": "ma-strategy",
+   "title": "Gestion intégrée des incendies de forêts au Maroc – Stratégie nationale intersectorielle & plan d’action 2020-2030 – Document global",
+   "short": "Stratégie nationale incendies de forêts 2020-2030",
+   "url": "https://faolex.fao.org/docs/pdf/mor209121.pdf",
+   "file": "sources/ma/strategy.pdf",
+   "edition": "2020-2030 strategy (PDF dated April 2022), FAOLEX record mor209121; downloaded 2026-12-18. Its summaries of the Dahir of 10 October 1917 and the Arrêté viziriel of 4 September 1918 are the strategy's own wording, not the dahir text.",
+   "secondary": false
+  }
+ ],
+ "cites": [
+  {
+   "id": "ma-str-2.2.1-dahir",
+   "doc": "ma-strategy",
+   "section": "2.2.1 (i) La loi forestière de 1917",
+   "quote": "Le principe de base du Dahir du 10 octobre 1917 pour ce qui concerne les feux de forêts, est celui de « l'interdiction de porter ou d'allumer du feu en dehors des habitations et des bâtiments d'exploitation, à l'intérieur et à la distance de 200 mètres des bois et forêts ».",
+   "types": [
+    "general"
+   ],
+   "topic": "Fire banned within 200 m of forests"
+  },
+  {
+   "id": "ma-str-2.2.1-season",
+   "doc": "ma-strategy",
+   "section": "2.2.1 (i) La loi forestière de 1917",
+   "quote": "Du 1er juillet au 31 octobre, cette interdiction est applicable même aux propriétaires des forêts, et s'étend à la distillation du goudron végétal, à l’extraction de la résine, et généralement à toutes les activités exigeant l'emploi du feu.",
+   "types": [
+    "general"
+   ],
+   "topic": "Fire season 1 July to 31 October"
+  },
+  {
+   "id": "ma-str-2.2.1-1918-period",
+   "doc": "ma-strategy",
+   "section": "2.2.1 (iv) Arrêté viziriel du 4 septembre 1918",
+   "quote": "L’institution d'une période d'interdiction de quatre mois, du 1er juillet au 31 octobre, durant laquelle certaines précautions doivent être prises pour l'emploi du feu dans les habitations, campements, chantiers en forêt ou dans la zone située à moins de 200 mètres en bordure des forêts.",
+   "types": [
+    "general",
+    "homeline"
+   ],
+   "topic": "Precautions for fire use within 200 m"
+  },
+  {
+   "id": "ma-str-2.2.1-1918-roads",
+   "doc": "ma-strategy",
+   "section": "2.2.1 (iv) Arrêté viziriel du 4 septembre 1918",
+   "quote": "Le débroussaillement des bords des routes et des voies ferrées et l’interdiction des incinérations de broussailles, herbes et chaumes.",
+   "types": [
+    "roadbuffer",
+    "general"
+   ],
+   "topic": "Brush clearing along roads and railways"
+  },
+  {
+   "id": "ma-str-2.2.2.4",
+   "doc": "ma-strategy",
+   "section": "2.2.2.4 Ministère de l’Equipement",
+   "quote": "Débroussaillement des abords des routes, des voies ferrées et des chemins classés traversant les massifs forestiers à risque ;",
+   "types": [
+    "roadbuffer"
+   ],
+   "topic": "Clearing road edges through risky forests"
+  },
+  {
+   "id": "ma-str-2.1.5.2",
+   "doc": "ma-strategy",
+   "section": "2.1.5.2 Répartition par région",
+   "quote": "Au Maroc, il n’est pas observé l’existence d’une relation de cause à effet, entre les éclosions des feux et les interfaces forêt-habitat et ce du fait du caractère domanial des forêts, où les constructions sont interdites et les activités sont réglementées.",
+   "types": [
+    "general"
+   ],
+   "topic": "State forests: construction prohibited"
+  },
+  {
+   "id": "ma-str-2.3.3.1",
+   "doc": "ma-strategy",
+   "section": "2.3.3.1 Prévention des incendies",
+   "quote": "la mise en œuvre de prescriptions pour limiter les feux, comme par exemple l’intervention auprès du Ministère de l’Équipement et du Transport, de l’ONCF et de l’ONE pour l’entretien et le débroussaillement des accotements des routes, des voies ferrées et des emprises de lignes de haute tension, traversant les massifs forestiers.",
+   "types": [
+    "roadbuffer"
+   ],
+   "topic": "Clearing roadsides, rail and power lines"
+  },
+  {
+   "id": "ma-str-2.3.3.2.2-dfci",
+   "doc": "ma-strategy",
+   "section": "2.3.3.2.2 Équipement du terrain, adapté aux moyens d’intervention",
+   "quote": "Les principaux équipements de la Défense des Forêts contre les Incendies (DFCI) sont : les voies d’accès, les points d’eau et les zones débroussaillées pouvant servir d’appui aux opérations de lutte.",
+   "types": [
+    "road",
+    "water"
+   ],
+   "topic": "DFCI: access roads, water points, cleared zones"
+  },
+  {
+   "id": "ma-str-2.3.3.2.2-impasse",
+   "doc": "ma-strategy",
+   "section": "2.3.3.2.2 Équipement du terrain, adapté aux moyens d’intervention",
+   "quote": "Pour des questions de sécurité, il est important que les pistes en impasse soient pourvues à leur extrémité d’une place de retournement des véhicules, de préférence débroussaillée.",
+   "types": [
+    "road"
+   ],
+   "topic": "Turnaround at end of dead-end tracks"
+  },
+  {
+   "id": "ma-str-2.3.3.2.2-water",
+   "doc": "ma-strategy",
+   "section": "2.3.3.2.2 Équipement du terrain, adapté aux moyens d’intervention",
+   "quote": "La majorité des points d’eau aménagés au Maroc sont en béton, fermés, semi-enterrés et d’une capacité de 30 à 50 m3.",
+   "types": [
+    "water"
+   ],
+   "topic": "Water points of 30-50 m3"
+  },
+  {
+   "id": "ma-str-2.3.3.2.2-tpf",
+   "doc": "ma-strategy",
+   "section": "2.3.3.2.2 Équipement du terrain, adapté aux moyens d’intervention",
+   "quote": "Les « coupures de combustibles » sont des zones forestières où la biomasse végétale, notamment arbustive, a été réduite au minimum possible, de manière à diminuer l’intensité d’un incendie arrivant à leur niveau.",
+   "types": [
+    "road"
+   ],
+   "topic": "Fuel breaks (tranchées pare-feu) defined"
+  },
+  {
+   "id": "ma-str-2.3.3.2.2-sylvi",
+   "doc": "ma-strategy",
+   "section": "2.3.3.2.2 Équipement du terrain, adapté aux moyens d’intervention",
+   "quote": "le DEF a engagé des actions de sylviculture préventive (élagages, dépressages, …) et d’entretien des plantations à risque",
+   "types": [
+    "pruning",
+    "thinning"
+   ],
+   "topic": "Preventive silviculture: pruning, thinning"
+  },
+  {
+   "id": "ma-str-4.7-interface",
+   "doc": "ma-strategy",
+   "section": "4.7 Axe stratégique 7. Gouvernance et adaptation du cadre juridique",
+   "quote": "zones d’interface forêt habitat (jusqu’à 200 mètres des forêts), l’urbanisation et fréquentation dans les zones sensibles",
+   "types": [
+    "homeline"
+   ],
+   "topic": "Planned rules for 200 m forest-home interface"
+  }
+ ]
+}

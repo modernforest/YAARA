@@ -1,0 +1,74 @@
+/* ===== MF DESIGN SYSTEM v2 – motion, type, touch, layout polish (last layer) ===== */
+:root{--ds-ease:cubic-bezier(.2,.8,.2,1);--ds-r:22px;--ds-sh:inset 0 1px 0 rgba(255,255,255,.06),0 24px 60px -30px rgba(0,0,0,.75),0 2px 6px -2px rgba(0,0,0,.35);
+ --ds-font:Inter,Heebo,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html[lang^=he]{--ds-font:Heebo,system-ui,sans-serif}
+html[lang^=ar]{--ds-font:Cairo,Heebo,system-ui,sans-serif}
+html[lang^=ja]{--ds-font:"Noto Sans JP","Hiragino Sans","Yu Gothic UI",system-ui,sans-serif}
+html[lang^=ko]{--ds-font:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
+html[lang^=ka]{--ds-font:"Noto Sans Georgian",Inter,system-ui,sans-serif}
+html{-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+html body{font-family:var(--ds-font)!important;font-feature-settings:"kern","calt";overscroll-behavior-y:none}
+html body :is(button,input,select,textarea){font-family:inherit}
+html[lang^=ja] body,html[lang^=ko] body{line-height:1.7;word-break:keep-all;line-break:strict}
+html[lang^=ja] body :is(h1,h2,h3,b),html[lang^=ko] body :is(h1,h2,h3,b){letter-spacing:.01em}
+html[lang^=ka] body{line-height:1.6}
+html body :is(h1,h2,h3){text-wrap:balance;letter-spacing:-.01em}
+html[lang^=he] body :is(h1,h2,h3),html[lang^=ar] body :is(h1,h2,h3),html[lang^=ja] body :is(h1,h2,h3),html[lang^=ko] body :is(h1,h2,h3),html[lang^=ka] body :is(h1,h2,h3){letter-spacing:0}
+html body p,html body .note{text-wrap:pretty}
+html body :is(.kpi,.score,.cost,.mfprog,.steps,input[type=number]){font-variant-numeric:tabular-nums}
+::selection{background:rgba(242,217,54,.35);color:inherit}
+
+/* surfaces */
+html body .card,html body .sheet{border-radius:var(--ds-r)!important;box-shadow:var(--ds-sh)!important}
+html body .sheet .hd{border-radius:var(--ds-r) var(--ds-r) 0 0}
+
+/* touch feedback: every tap answers at once */
+html body :is(.btn,nav button,.tile,.cbtn,.mfbar button,.lgsw,.pill[role=button],.cta){transition:transform .16s var(--ds-ease),filter .2s,background-color .2s,box-shadow .2s!important;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+html body :is(.btn,.tile,.cbtn,.mfbar button,.lgsw,.cta):active,html body .ds-press{transform:scale(.965)!important;filter:brightness(1.06)}
+html body nav button:active{transform:scale(.92)!important}
+html body .btn[disabled],html body .btn.ds-busy{opacity:.6;pointer-events:none}
+html body .btn.ds-busy::after{content:"";width:16px;height:16px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:dsSpin .7s linear infinite;margin-inline-start:8px}
+@keyframes dsSpin{to{transform:rotate(360deg)}}
+
+/* fields: big, calm, readable */
+html body :is(input:not([type=checkbox]):not([type=radio]):not([type=file]),select,textarea){min-height:50px;font-size:16px!important;border-radius:14px!important;transition:border-color .2s,box-shadow .2s}
+html body :is(input,select,textarea):focus{box-shadow:0 0 0 4px rgba(242,217,54,.16)!important;border-color:rgba(242,217,54,.7)!important;outline:none}
+
+/* step 2 (scale): two fields side by side, the main button full width below */
+html body #panel .pb{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:10px!important;align-items:end}
+html body #panel .pb label{min-width:0;flex:none}
+html body #panel .pb label input{width:100%;box-sizing:border-box}
+html body #panel .pb #next{grid-column:1/-1;width:100%;min-height:56px!important;font-size:17px!important}
+
+/* screens: soft entrance on every tab switch */
+@keyframes dsIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+body>.wrap{animation:dsIn .42s var(--ds-ease) both}
+#panel>.card{animation:dsIn .36s var(--ds-ease) both}
+/* results: items rise in one after another as they come into view */
+.ds-rv{opacity:0;transform:translateY(16px);transition:opacity .55s var(--ds-ease),transform .55s var(--ds-ease);transition-delay:var(--ds-d,0ms)}
+.ds-rv.ds-on{opacity:1;transform:none}
+
+/* bottom navigation: active tab gets a lit pill */
+html body nav button{position:relative;isolation:isolate}
+html body nav button>*{position:relative;z-index:1}
+html body nav button.on::before{content:"";position:absolute;inset:2px 10%;border-radius:12px;background:rgba(242,217,54,.14);z-index:0;animation:dsPill .3s var(--ds-ease)}
+@keyframes dsPill{from{transform:scale(.6);opacity:0}}
+
+/* source quote under each action: reads as a document excerpt */
+html body .mfcite{transition:background-color .2s}
+html body .mfcite:hover{background:rgba(255,255,255,.05)}
+
+/* loading: shimmer for placeholders */
+.ds-sk{position:relative;overflow:hidden;background:rgba(255,255,255,.06);border-radius:12px;min-height:14px}
+.ds-sk::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.09),transparent);animation:dsSh 1.3s infinite}
+@keyframes dsSh{to{transform:translateX(100%)}}
+
+/* scrollbars */
+*{scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.18) transparent}
+
+@media(prefers-reduced-motion:reduce){
+ body>.wrap,#panel>.card,html body nav button.on::before{animation:none}
+ .ds-rv{opacity:1;transform:none;transition:none}
+ html body :is(.btn,nav button,.tile,.cbtn,.cta){transition:none!important}
+}
+@media print{.ds-rv{opacity:1!important;transform:none!important}body>.wrap{animation:none}}

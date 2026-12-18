@@ -1,0 +1,178 @@
+{
+ "country": "es",
+ "docs": [
+  {
+   "id": "es-montes",
+   "title": "Ley 43/2003, de 21 de noviembre, de Montes",
+   "short": "Ley de Montes",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21339",
+   "file": "sources/es/ley43_2003.html",
+   "edition": "Texto consolidado BOE, última actualización publicada el 09/11/2024",
+   "secondary": false
+  },
+  {
+   "id": "es-dbpc-if-2026",
+   "title": "Directriz Básica de Planificación de Protección Civil ante el riesgo de incendios forestales (Acuerdo del Consejo de Ministros de 21 de abril de 2026, publicado por Resolución de 23 de abril de 2026)",
+   "short": "Directriz Básica incendios forestales 2026",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-9159",
+   "file": "sources/es/directriz_incendios_2026.html",
+   "edition": "BOE núm. 102, de 27/04/2026",
+   "secondary": false
+  },
+  {
+   "id": "es-nbpc",
+   "title": "Real Decreto 524/2023, de 20 de junio, por el que se aprueba la Norma Básica de Protección Civil",
+   "short": "Norma Básica de Protección Civil",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-14679",
+   "file": "sources/es/rd524_2023.html",
+   "edition": "Texto consolidado BOE (BOE núm. 147, de 21/06/2023)",
+   "secondary": false
+  }
+ ],
+ "cites": [
+  {
+   "id": "es-montes-art9g",
+   "doc": "es-montes",
+   "section": "art. 9 g)",
+   "quote": "A estos efectos, mantendrán actualizado un plano de delimitación de los diversos núcleos y urbanizaciones existentes en su término municipal, recogiendo entre sus características principales la proximidad al medio forestal, las vías de acceso y la localización de hidrantes y puntos de agua.",
+   "types": [
+    "water",
+    "road",
+    "general"
+   ],
+   "topic": "Municipal map of access and hydrants"
+  },
+  {
+   "id": "es-montes-art43",
+   "doc": "es-montes",
+   "section": "art. 43",
+   "quote": "A tal fin, deberán adoptar, de modo coordinado, medidas conducentes a la prevención, detección y extinción de los incendios forestales, cualquiera que sea la titularidad de los montes.",
+   "types": [
+    "general"
+   ],
+   "topic": "Prevention duty regardless of ownership"
+  },
+  {
+   "id": "es-montes-art44-3a",
+   "doc": "es-montes",
+   "section": "art. 44.3",
+   "quote": "Las comunidades autónomas regularán en montes y áreas colindantes el ejercicio de todas aquellas actividades que puedan dar lugar a riesgo de incendio, y establecerán normas de seguridad aplicables a edificaciones, obras, instalaciones eléctricas e infraestructuras de transporte en terrenos forestales y sus inmediaciones, que puedan implicar peligro de incendios o ser afectadas por estos.",
+   "types": [
+    "general",
+    "homeline"
+   ],
+   "topic": "Regions set building safety rules"
+  },
+  {
+   "id": "es-montes-art44-3b",
+   "doc": "es-montes",
+   "section": "art. 44.3",
+   "quote": "En particular, regularán de forma específica la prevención de incendios forestales y las medidas de seguridad en las zonas de interfase urbano-forestal.",
+   "types": [
+    "homeline",
+    "general"
+   ],
+   "topic": "Wildland-urban interface safety measures"
+  },
+  {
+   "id": "es-montes-art48-4e",
+   "doc": "es-montes",
+   "section": "art. 48.4 e)",
+   "quote": "Los trabajos de carácter preventivo a realizar a lo largo de todo el año, en particular los tratamientos selvícolas que procedan, áreas cortafuegos, vías de acceso y puntos de agua que deban realizar los propietarios de los montes de la zona, así como los plazos de ejecución.",
+   "types": [
+    "thinning",
+    "road",
+    "water",
+    "general"
+   ],
+   "topic": "Preventive silviculture, firebreaks, access, water"
+  },
+  {
+   "id": "es-montes-art48-5b",
+   "doc": "es-montes",
+   "section": "art. 48.5 b)",
+   "quote": "Los planes de prevención, vigilancia y extinción de incendios forestales señalarán las infraestructuras, existentes o de nueva creación, que tendrán una servidumbre de uso para su utilización por los servicios de prevención y extinción de incendios.",
+   "types": [
+    "road",
+    "water"
+   ],
+   "topic": "Infrastructure easements for firefighting"
+  },
+  {
+   "id": "es-montes-art48-6d",
+   "doc": "es-montes",
+   "section": "art. 48.6 d)",
+   "quote": "La utilización de maquinaria y equipos en los montes y en las áreas rurales situadas en una franja de 400 metros alrededor de aquellos, cuyo funcionamiento genere deflagración, chispas o descargas eléctricas,",
+   "types": [
+    "other"
+   ],
+   "topic": "Machinery restrictions within 400 m"
+  },
+  {
+   "id": "es-montes-art48-6b",
+   "doc": "es-montes",
+   "section": "art. 48.6 b)",
+   "quote": "La suspensión temporal, en tanto se mantenga el referido riesgo, de todas las autorizaciones concedidas de quema de rastrojos, de pastos permanentes, de restos de poda, y de restos selvícolas",
+   "types": [
+    "other",
+    "grass"
+   ],
+   "topic": "No burning of debris at extreme risk"
+  },
+  {
+   "id": "es-montes-art47-2",
+   "doc": "es-montes",
+   "section": "art. 47.2",
+   "quote": "Se considerará prioritaria la utilización por los servicios de extinción de las infraestructuras públicas, tales como carreteras, líneas telefónicas, aeropuertos, embalses, puertos de mar y todas aquellas necesarias para la comunicación y aprovisionamiento de dichos servicios,",
+   "types": [
+    "road",
+    "water"
+   ],
+   "topic": "Firefighters prioritized on public infrastructure"
+  },
+  {
+   "id": "es-dbif26-medidas",
+   "doc": "es-dbpc-if-2026",
+   "section": "Directrices para la elaboración del contenido mínimo de los planes – Medidas de protección a la población",
+   "quote": "Mantenimiento y mejora de infraestructuras de protección (rutas de acceso, puntos de agua, puntos de encuentro, etc.).",
+   "types": [
+    "road",
+    "water"
+   ],
+   "topic": "Maintain access routes and water points"
+  },
+  {
+   "id": "es-dbif26-igp",
+   "doc": "es-dbpc-if-2026",
+   "section": "Directrices para la elaboración del contenido mínimo de los planes – Índice de gravedad potencial de un incendio forestal",
+   "quote": "Infraestructuras preventivas existentes: cortafuegos, red viaria, puntos de agua y otras instalaciones de apoyo, etc.",
+   "types": [
+    "road",
+    "water",
+    "general"
+   ],
+   "topic": "Firebreaks, roads, water as preventive infrastructure"
+  },
+  {
+   "id": "es-dbif26-interfaz",
+   "doc": "es-dbpc-if-2026",
+   "section": "Anexo I – Definiciones (Incendio forestal)",
+   "quote": "A efectos de esta directriz, tendrán dicha consideración también, los que se produzcan en las áreas adyacentes al monte o de transición con otros espacios urbanos o agrícolas (interfaz urbano-forestal, agrícola-forestal, industrial-forestal).",
+   "types": [
+    "general",
+    "homeline"
+   ],
+   "topic": "Interface fires count as forest fires"
+  },
+  {
+   "id": "es-nbpc-derog",
+   "doc": "es-nbpc",
+   "section": "Disposición derogatoria única, apartado 3",
+   "quote": "Las Directrices Básicas de Planificación y los Planes Estatales de protección civil a las que se refiere el apartado anterior continuarán aplicándose hasta tanto sean aprobados, de conformidad con lo dispuesto, respectivamente, en los artículos 5 y 14.1 de la Norma Básica, los nuevos instrumentos de planificación que los sustituyan.",
+   "types": [
+    "general"
+   ],
+   "topic": "Old directives apply until replaced"
+  }
+ ]
+}
