@@ -47,7 +47,7 @@ def build(l):
     st = json.load(open(f'spec_st4_{l}.json', encoding='utf8'))
     seg = st['segs']
     cap = lambda i: seg[i]['cap'] or ['', '']
-    cjk = l in ('ja', 'ko')
+    cjk = l == 'ja'                             # Korean is spaced: wrap by words
     sp = {k: v for k, v in st.items() if k in ('rtl', 'font', 'font_index')}
     out = dict(lang=l, bpm=he['bpm'], **sp)
     if cjk: out['cjk'] = True

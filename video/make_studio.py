@@ -102,7 +102,14 @@ def split_words(s):
             if ch in '、。，,・：:！？!?」）)' or (len(cur) >= 4 and ch != ' ' and not ch.isascii()):
                 out.append(cur.strip()); cur = ''
         if cur.strip(): out.append(cur.strip())
-        return [w for w in out if w]
+        # kinsoku: closing punctuation / small kana never open a line
+        res = []
+        for w in out:
+            if not w: continue
+            while res and w and w[0] in '、。，,・：:！？!?」）)ーっゃゅょァィゥェォッャュョぁぃぅぇぉ':
+                res[-1] += w[0]; w = w[1:]
+            if w: res.append(w)
+        return res
     # a lone dash stays with the word before it, so it never opens a line (in RTL it would
     # also land on the wrong side)
     out = []
@@ -141,8 +148,12 @@ class Text:
         self.kwd = None
         kh = 0
         if kick:
-            kf = font(d.get('ksize', 27), 'SemiBold') if not FONT_LAT_ONLY(kick) else font(d.get('ksize', 26), 'Bold', FONT_LAT)
-            self.kwd = Word(kick.upper() if kick.isascii() else kick, kf, AMBER, pad=14, track=3 if kick.isascii() else 0)
+            ks = d.get('ksize', 27 if not FONT_LAT_ONLY(kick) else 26)
+            while True:   # a long kicker shrinks until it fits the frame
+                kf = font(ks, 'SemiBold') if not FONT_LAT_ONLY(kick) else font(ks, 'Bold', FONT_LAT)
+                self.kwd = Word(kick.upper() if kick.isascii() else kick, kf, AMBER, pad=14, track=3 if kick.isascii() else 0)
+                if self.kwd.w + 22 <= W - 60 or ks <= 15: break
+                ks -= 1
             kh = int(self.kwd.h + 18)
         tot = kh + lh * len(lines)
         y = self.yc - tot / 2
@@ -383,6 +394,11 @@ def gen_prices(sh, n):
         pw_ = d.textlength(pr, font=fp, direction=pdr)
         cy = 20 + ch_ / 2
         Lg = Image.new('L', L.size, 0); dg = ImageDraw.Draw(Lg)
+        fN = font(37, 'Bold')
+        if numeric:                                   # a price keeps its size: shrink the label first
+            ns = 37
+            while nw + pw_ + 34 * 2 + 30 > cw_ and ns > 27:
+                ns -= 1; fN = font(ns, 'Bold'); nw = d.textlength(nm, font=fN, direction=ndr)
         stack = nw + pw_ + 34 * 2 + 30 > cw_          # long label + long value: two lines in the card
         if stack:
             fp = font(30, 'ExtraBold'); pw_ = d.textlength(pr, font=fp, direction=pdr)

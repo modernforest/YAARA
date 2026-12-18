@@ -4,7 +4,6 @@
  "rtl": false,
  "font": "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc",
  "font_index": 1,
- "cjk": true,
  "shots": [
   {
    "k": "f",
@@ -220,7 +219,11 @@
      "lines": [
       "대비가 없었던 것이다."
      ],
-     "accent": [],
+     "accent": [
+      "대비가",
+      "없었던",
+      "것이다."
+     ],
      "size": 70,
      "y": 0.56,
      "atb": 3.2
@@ -533,7 +536,9 @@
      "lines": [
       "여러분이 대비되어 있느냐다."
      ],
-     "accent": [],
+     "accent": [
+      "있느냐다."
+     ],
      "size": 60,
      "y": 0.54,
      "atb": 2.6
