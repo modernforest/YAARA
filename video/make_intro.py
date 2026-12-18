@@ -311,6 +311,57 @@ def read_endcard(dur):
             k = 1 - (t - 0.3) / 0.15; f = cv2.addWeighted(f, 1, np.full_like(f, 255), 0.35 * k, 0)
         yield f
 
+
+def read_prices(s):
+    """animated price list: title, rows slide in one after another, optional closing line (e.g. works)"""
+    from PIL import ImageFilter
+    dur = s['dur']; rows = s['rows']; dr = 'rtl' if RTL else 'ltr'
+    yy, xx = np.mgrid[0:H, 0:W]
+    r = np.sqrt(((xx - W / 2) / W) ** 2 + ((yy - H * 0.42) / H) ** 2)
+    bg = (np.clip(1 - r * 1.7, 0, 1) ** 2)[..., None] * np.array([26, 52, 34], np.float32) + np.array([10, 14, 11], np.float32)
+    base = Image.fromarray(bg.astype(np.uint8)[..., ::-1]).convert('RGBA')
+    fT, fN, fP, fX = font(50, 'Condensed ExtraBold'), font(38, 'SemiBold'), font(44, 'Condensed ExtraBold'), font(36, 'Condensed Bold')
+    def layer(draw_fn):
+        L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); draw_fn(ImageDraw.Draw(L)); return L
+    def ctext(d, y, t, f, fill):
+        lines = wrap(d, t, f, W - 100); 
+        for ln in lines:
+            w_ = d.textlength(ln, font=f, direction=dr); d.text(((W - w_) / 2, y), ln, font=f, fill=fill, direction=dr); y += int(f.size * 1.25)
+        return y
+    title = layer(lambda d: ctext(d, 250, s['title'], fT, (255, 246, 226, 255)))
+    y0, rh, mx = 400, 118, 60
+    row_layers = []
+    for i, (nm, pr) in enumerate(rows):
+        def dfn(d, i=i, nm=nm, pr=pr):
+            y = y0 + i * rh
+            d.rounded_rectangle([mx, y, W - mx, y + rh - 18], radius=26, fill=(255, 255, 255, 18), outline=(255, 255, 255, 46), width=2)
+            if i == s.get('hi', 2): d.rounded_rectangle([mx, y, W - mx, y + rh - 18], radius=26, outline=(255, 170, 60, 255), width=3)
+            nw = d.textlength(nm, font=fN, direction=dr); pw = d.textlength(pr, font=fP, direction='ltr' if any(c.isdigit() for c in pr) else dr)
+            cy = y + (rh - 18) / 2
+            if RTL:
+                d.text((W - mx - 30 - nw, cy - 26), nm, font=fN, fill=(236, 240, 232, 255), direction=dr)
+                d.text((mx + 30, cy - 30), pr, font=fP, fill=(255, 196, 70, 255), direction='ltr' if any(c.isdigit() for c in pr) else dr)
+            else:
+                d.text((mx + 30, cy - 26), nm, font=fN, fill=(236, 240, 232, 255))
+                d.text((W - mx - 30 - pw, cy - 30), pr, font=fP, fill=(255, 196, 70, 255))
+        row_layers.append(layer(dfn))
+    extra = layer(lambda d: ctext(d, y0 + len(rows) * rh + 40, s['extra'], fX, (140, 230, 170, 255))) if s.get('extra') else None
+    n = int(round(dur * FPS))
+    def ease(u): u = max(0.0, min(1.0, u)); return 1 - (1 - u) ** 3
+    for i in range(n):
+        t = i / FPS; fr = base.copy()
+        a = ease(t / 0.5); tl = title.copy(); tl.putalpha(tl.getchannel('A').point(lambda v, a=a: int(v * a))); fr.alpha_composite(tl, (0, int(30 * (1 - a))))
+        for k, L in enumerate(row_layers):
+            u = ease((t - 0.45 - k * 0.28) / 0.5)
+            if u <= 0: continue
+            l2 = L.copy(); l2.putalpha(l2.getchannel('A').point(lambda v, u=u: int(v * u)))
+            dx = int((1 - u) * (-80 if RTL else 80)); fr.alpha_composite(l2, (dx if dx >= 0 else 0, 0)) if dx >= 0 else fr.alpha_composite(l2.crop((-dx, 0, W, H)), (0, 0))
+        if extra is not None:
+            u = ease((t - 0.6 - len(rows) * 0.28) / 0.6)
+            if u > 0:
+                e2 = extra.copy(); e2.putalpha(e2.getchannel('A').point(lambda v, u=u: int(v * u))); fr.alpha_composite(e2)
+        yield np.asarray(fr.convert('RGB'))[..., ::-1].copy()
+
 def segment_gen(s):
     k = s['k']
     if k == 'v': return read_video(s['src'], s['t0'], s['dur'], s['cx'], s.get('z0', 1.0), s.get('z1', 1.06))
@@ -320,6 +371,7 @@ def segment_gen(s):
     if k == 'img': return read_img(s['img'], s['dur'], s.get('z0', 1.0), s.get('z1', 1.08), s.get('fit', False), s.get('cy', 0.3))
     if k == 'logo': return read_logo(s['logo'], s['dur'], '', '')
     if k == 'endcard': return read_endcard(s['dur'])
+    if k == 'prices': return read_prices(s)
 
 def seg_dur(s):
     if s['k'] == 'f': return (s['i1'] - s['i0']) / FPS + int(round(s.get('hold', 0) * FPS)) / FPS
@@ -349,6 +401,21 @@ vig = 1 - 0.38 * np.clip((((xx - W / 2) / (W * 0.62)) ** 2 + ((yy - H * 0.5) / (
 vig = (vig[..., None] * 255).astype(np.uint8)
 vig3 = np.repeat(vig, 3, axis=2)
 
+# cinematic grade: filmic S-curve, teal shadows / warm highlights, fine grain
+_x = np.arange(256, dtype=np.float32) / 255
+_curve = np.clip(_x + 0.10 * np.sin((_x - 0.5) * np.pi) * (1 - np.abs(_x - 0.5) * 2) * 2.2, 0, 1)
+LUT = np.zeros((256, 1, 3), np.uint8)
+for ch, (sh_, hi_) in enumerate(((0.035, -0.03), (0.012, 0.0), (-0.025, 0.035))):  # B, G, R
+    LUT[:, 0, ch] = np.clip((_curve + sh_ * (1 - _x) ** 2 + hi_ * _x ** 2) * 255, 0, 255).astype(np.uint8)
+GRAIN = [(np.random.default_rng(100 + i).normal(0, 3.2, (H // 2, W // 2)).astype(np.float32)) for i in range(8)]
+GRAIN = [cv2.resize(g, (W, H), interpolation=cv2.INTER_LINEAR)[..., None] for g in GRAIN]
+_gi = [0]
+def grade(f):
+    if spec.get('no_grade'): return f
+    f = cv2.LUT(f, LUT)
+    _gi[0] = (_gi[0] + 1) % len(GRAIN)
+    return np.clip(f.astype(np.float32) + GRAIN[_gi[0]], 0, 255).astype(np.uint8)
+
 def post(f, s, tl):
     d = s['T1'] - s['T0']
     fi, fo = s.get('fi', 0.22), s.get('fo', 0.22)
@@ -356,13 +423,14 @@ def post(f, s, tl):
     if fi > 0: a = min(a, tl / fi)
     if fo > 0: a = min(a, (d - tl) / fo)
     a = max(0.0, min(1.0, a))
+    if s['k'] in ('v', 'f'): f = grade(f)
     f = cv2.multiply(f, vig3, scale=1 / 255)
     if a < 1: f = cv2.convertScaleAbs(f, alpha=a)
     return f
 
 if not STILL:
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '25', '-maxrate', '1800k', '-bufsize', '3600k', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', OUT + '.v.mp4'], stdin=subprocess.PIPE)
+                            '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-maxrate', '6000k', '-bufsize', '12000k', '-tune', 'film', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', OUT + '.v.mp4'], stdin=subprocess.PIPE)
 gi = 0
 for s in segs:
     if STILL and not any(s['T0'] <= x < s['T1'] for x in STILL):

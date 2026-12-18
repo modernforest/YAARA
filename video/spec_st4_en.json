@@ -309,6 +309,32 @@
    "_fb": 1
   },
   {
+   "k": "prices",
+   "dur": 4.6,
+   "title": "Pricing · one-time, per community",
+   "rows": [
+    [
+     "Summary",
+     "$10"
+    ],
+    [
+     "Full report",
+     "$15"
+    ],
+    [
+     "Expert report",
+     "$99"
+    ],
+    [
+     "On-site visit",
+     "Quote on request"
+    ]
+   ],
+   "fi": 0.3,
+   "fo": 0.3,
+   "snd": "rise"
+  },
+  {
    "k": "logo",
    "logo": "assets/logo/Sylvia_logo.png",
    "dur": 3.0,
