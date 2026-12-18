@@ -1,0 +1,651 @@
+{
+ "lang": "ja",
+ "rtl": false,
+ "bpm": 108,
+ "shots": [
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f1",
+   "i0": 20,
+   "i1": 150,
+   "beats": 8,
+   "mv": "push",
+   "amt": 0.1,
+   "act": "hook",
+   "amb": "fire_far",
+   "embers": 24,
+   "text": [
+    {
+     "t": "big",
+     "lines": [
+      "来年"
+     ],
+     "size": 104,
+     "y": 0.36,
+     "atb": 0.5,
+     "endb": 7.7,
+     "accent": []
+    },
+    {
+     "t": "line",
+     "kick": "英国気象庁",
+     "lines": [
+      "来年は観測史上最も暑い年になると予想されている――そしてこの先、状況は悪化する一方だ。"
+     ],
+     "atb": 2.5,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_clean.mp4",
+   "t0": 0.3,
+   "cx": 860,
+   "beats": 7,
+   "tr": "flash",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "story",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "私は8歳だった。森の奥の小さな家に住んでいた。四方を木に囲まれて。"
+     ],
+     "atb": 0.6,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/vz0",
+   "i0": 0,
+   "i1": 96,
+   "beats": 7,
+   "mv": "panL",
+   "amt": 0.08,
+   "act": "story",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "近くの森で火事が起きた。遠くはない。父は「心配いらない」と言った。"
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_a.mp4",
+   "t0": 0.4,
+   "cx": 960,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.09,
+   "act": "story",
+   "amb": "embers",
+   "embers": 46,
+   "text": [
+    {
+     "t": "line",
+     "kick": "そして火の粉がやってきた",
+     "lines": [
+      "火の粉は庭の地面に落ちた。そこの草は何年も刈られていなかった。"
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_lad",
+   "i0": 0,
+   "i1": 125,
+   "beats": 7,
+   "tr": "punch",
+   "mv": "tiltU",
+   "amt": 0.09,
+   "act": "story",
+   "amb": "fire",
+   "embers": 30,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "マツの枝は地面まで垂れていた。火はそれを伝って、てっぺんまで駆け上がった。"
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f2b",
+   "i0": 0,
+   "i1": 52,
+   "beats": 4,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.07,
+   "act": "story",
+   "amb": "fire",
+   "embers": 50,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "数分のうちに、私たちの家は燃えていた。"
+     ],
+     "accent": [
+      "__last__"
+     ],
+     "atb": 0.2,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_b.mp4",
+   "t0": 4.6,
+   "cx": 1000,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "snd": "hit",
+   "amb": "embers",
+   "embers": 20,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "母が庭で私を見つけた。私たちは助かった。家は助からなかった。"
+     ],
+     "accent": [
+      "__last__"
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_nob",
+   "i0": 0,
+   "i1": 120,
+   "beats": 8,
+   "tr": "blur",
+   "mv": "pull",
+   "amt": 0.08,
+   "act": "story",
+   "amb": "smoke",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "火そのものは集落の手前で止まった。でも私たちの家と数軒の家は全焼した――庭が一度も手入れされていなかったから。"
+     ],
+     "atb": 0.3,
+     "size": 46,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 8,
+   "tr": "dip",
+   "act": "break",
+   "text": [
+    {
+     "t": "mid",
+     "kick": "何年もたって、わかった:",
+     "lines": [
+      "家を燃やしたのは火ではない。"
+     ],
+     "size": 52,
+     "y": 0.44,
+     "atb": 0.4,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "備えがなかったことだ。"
+     ],
+     "accent": [
+      "__last__"
+     ],
+     "size": 70,
+     "y": 0.56,
+     "atb": 3.2
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/field_eu.jpg",
+   "beats": 7,
+   "tr": "leak",
+   "mv": "push",
+   "amt": 0.08,
+   "act": "turn",
+   "snd": "rise",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "今の私はシルビア。火が来るのを待ったりしない。"
+     ],
+     "accent": [
+      "__last__"
+     ],
+     "atb": 0.5,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my1",
+   "i0": 0,
+   "i1": 120,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.08,
+   "act": "turn",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "今は私も森の中に住んでいる。でも、こんな家に。"
+     ],
+     "accent": [
+      "__last__"
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my2",
+   "i0": 0,
+   "i1": 72,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "panR",
+   "amt": 0.08,
+   "act": "turn",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "屋根の散水装置、きれいな庭、枝打ちした木、そして防火帯。"
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my3",
+   "i0": 0,
+   "i1": 90,
+   "beats": 8,
+   "mv": "pull",
+   "amt": 0.07,
+   "act": "turn",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "防火帯で延焼が遅くなり、火を制御できる。私は自分の家を守った。"
+     ],
+     "accent": [
+      "__last__"
+     ],
+     "atb": 0.3,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/ops_clean.mp4",
+   "t0": 2.0,
+   "cx": 880,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "turn",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "今は、あなたの家の守り方を教えている。"
+     ],
+     "accent": [
+      "__last__"
+     ],
+     "atb": 0.3,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/ja_3map.jpg",
+   "crop": [
+    0.02,
+    0.112,
+    0.98,
+    0.525
+   ],
+   "pw": 0.86,
+   "cy": 0.38,
+   "beats": 6,
+   "tr": "punch",
+   "act": "product",
+   "a0": -8,
+   "a1": 6,
+   "text": [
+    {
+     "t": "line",
+     "kick": "01",
+     "lines": [
+      "住宅線、防護ゾーン、そして最も危険な側を示す"
+     ],
+     "y": 0.76,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/ja_5sim.jpg",
+   "crop": [
+    0,
+    0.165,
+    1,
+    0.66
+   ],
+   "pw": 0.84,
+   "cy": 0.4,
+   "beats": 6,
+   "tr": "whip",
+   "act": "product",
+   "a0": 6,
+   "a1": -6,
+   "text": [
+    {
+     "t": "line",
+     "kick": "02",
+     "lines": [
+      "火がどう住宅に迫るかを見せる"
+     ],
+     "y": 0.83,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz1m",
+   "i0": 0,
+   "i1": 150,
+   "beats": 6,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "product",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "kick": "ゾーン1 · ゾーン2",
+     "lines": [
+      "防火帯で延焼が遅くなる"
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz2m",
+   "i0": 0,
+   "i1": 150,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "そして火を制御できるようになる"
+     ],
+     "accent": [
+      "__last__"
+     ],
+     "atb": 0.2,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bsp",
+   "i0": 0,
+   "i1": 120,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "tiltD",
+   "amt": 0.07,
+   "act": "product",
+   "amb": "embers",
+   "embers": 22,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "火の粉はきれいな地面に落ちて消える――燃やすものがないから。"
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/cap/ops_fire.jpg",
+   "beats": 6,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.09,
+   "act": "product",
+   "text": [
+    {
+     "t": "line",
+     "kick": "03",
+     "lines": [
+      "優先順位付きの作業計画、報告書、そして行政あての文書"
+     ],
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/desk_clean.mp4",
+   "t0": 0.3,
+   "cx": 960,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "product",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "私に起きたことが、あなたに起きないように。"
+     ],
+     "accent": [
+      "__last__"
+     ],
+     "atb": 0.3,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 7,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "問題は火事が来るかどうかではない。"
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.3,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "あなたが備えているかどうかだ。"
+     ],
+     "accent": [
+      "__last__"
+     ],
+     "size": 60,
+     "y": 0.54,
+     "atb": 2.6
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "black",
+   "beats": 7,
+   "tr": "dip",
+   "act": "close",
+   "glow": [
+    10,
+    30,
+    18
+   ],
+   "text": [
+    {
+     "t": "mid",
+     "kick": "忘れないで",
+     "lines": [
+      "防火帯は火災を防ぐものではない。延焼を遅らせ、火を制御できるようにするものだ。"
+     ],
+     "size": 46,
+     "y": 0.47,
+     "atb": 0.3
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "prices",
+   "beats": 9,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "1回払い · 地域ごと",
+   "title": "評価の方法をお選びください",
+   "rows": [
+    [
+     "要約版",
+     "$10"
+    ],
+    [
+     "完全版レポート",
+     "$15"
+    ],
+    [
+     "専門家レポート",
+     "$99"
+    ],
+    [
+     "現地訪問",
+     "お見積もり"
+    ]
+   ],
+   "hi": 2,
+   "badge": "EXPERT",
+   "card_t0": 1.2
+  },
+  {
+   "k": "logo",
+   "logo": "assets/logo/Sylvia_logo.png",
+   "beats": 5,
+   "tr": "dip",
+   "act": "end",
+   "snd": "end",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "シルビア · 林野火災防護計画"
+     ],
+     "size": 40,
+     "y": 0.64,
+     "atb": 0.6,
+     "w": "Bold",
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "endcard",
+   "beats": 6,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9,
+   "text": []
+  }
+ ],
+ "font": "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
+ "font_index": 0,
+ "cjk": true
+}

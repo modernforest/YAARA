@@ -1,0 +1,651 @@
+{
+ "lang": "ru",
+ "rtl": false,
+ "bpm": 108,
+ "shots": [
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f1",
+   "i0": 20,
+   "i1": 150,
+   "beats": 8,
+   "mv": "push",
+   "amt": 0.1,
+   "act": "hook",
+   "amb": "fire_far",
+   "embers": 24,
+   "text": [
+    {
+     "t": "big",
+     "lines": [
+      "Следующий год"
+     ],
+     "size": 104,
+     "y": 0.36,
+     "atb": 0.5,
+     "endb": 7.7,
+     "accent": []
+    },
+    {
+     "t": "line",
+     "kick": "Метеобюро Великобритании",
+     "lines": [
+      "по прогнозу станет самым жарким за всю историю наблюдений – и дальше будет только хуже."
+     ],
+     "atb": 2.5,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_clean.mp4",
+   "t0": 0.3,
+   "cx": 860,
+   "beats": 7,
+   "tr": "flash",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "story",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Мне было 8. Мы жили в маленьком доме в глубине леса, со всех сторон окружённом деревьями."
+     ],
+     "atb": 0.6,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/vz0",
+   "i0": 0,
+   "i1": 96,
+   "beats": 7,
+   "mv": "panL",
+   "amt": 0.08,
+   "act": "story",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Пожар начался в соседнем лесу, недалеко от нас. Папа сказал, что волноваться не о чем."
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_a.mp4",
+   "t0": 0.4,
+   "cx": 960,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.09,
+   "act": "story",
+   "amb": "embers",
+   "embers": 46,
+   "text": [
+    {
+     "t": "line",
+     "kick": "А потом пришли вторичные очаги (искры)",
+     "lines": [
+      "Они упали на землю в нашем дворе. Траву там не убирали годами."
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_lad",
+   "i0": 0,
+   "i1": 125,
+   "beats": 7,
+   "tr": "punch",
+   "mv": "tiltU",
+   "amt": 0.09,
+   "act": "story",
+   "amb": "fire",
+   "embers": 30,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "У сосен ветви спускались до самой земли. Огонь поднялся по ним до крон."
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f2b",
+   "i0": 0,
+   "i1": 52,
+   "beats": 4,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.07,
+   "act": "story",
+   "amb": "fire",
+   "embers": 50,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "За несколько минут наш дом загорелся."
+     ],
+     "accent": [
+      "загорелся."
+     ],
+     "atb": 0.2,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_b.mp4",
+   "t0": 4.6,
+   "cx": 1000,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "snd": "hit",
+   "amb": "embers",
+   "embers": 20,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Мама нашла меня во дворе. Мы спаслись. Дом — нет."
+     ],
+     "accent": [
+      "нет."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_nob",
+   "i0": 0,
+   "i1": 120,
+   "beats": 8,
+   "tr": "blur",
+   "mv": "pull",
+   "amt": 0.08,
+   "act": "story",
+   "amb": "smoke",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Сам пожар остановился перед посёлком. Но наш дом и ещё несколько сгорели дотла – их дворы никто не расчищал."
+     ],
+     "atb": 0.3,
+     "size": 46,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 8,
+   "tr": "dip",
+   "act": "break",
+   "text": [
+    {
+     "t": "mid",
+     "kick": "Спустя годы я поняла:",
+     "lines": [
+      "Наш дом сжёг не огонь."
+     ],
+     "size": 52,
+     "y": 0.44,
+     "atb": 0.4,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "Его сожгла неподготовленность."
+     ],
+     "accent": [
+      "неподготовленность."
+     ],
+     "size": 70,
+     "y": 0.56,
+     "atb": 3.2
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/field_il_clean.mp4",
+   "t0": 0.8,
+   "cx": 1060,
+   "beats": 7,
+   "tr": "leak",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "turn",
+   "snd": "rise",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Сегодня я Сильвия. Я не жду, пока придёт огонь."
+     ],
+     "accent": [
+      "огонь."
+     ],
+     "atb": 0.5,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my1",
+   "i0": 0,
+   "i1": 120,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.08,
+   "act": "turn",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Сегодня я тоже живу в лесу. Но в таком доме."
+     ],
+     "accent": [
+      "доме."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my2",
+   "i0": 0,
+   "i1": 72,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "panR",
+   "amt": 0.08,
+   "act": "turn",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Дождеватель на крыше, чистый двор, поднятые кроны и противопожарные полосы."
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my3",
+   "i0": 0,
+   "i1": 90,
+   "beats": 8,
+   "mv": "pull",
+   "amt": 0.07,
+   "act": "turn",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "У защитной полосы огонь распространяется медленнее, и его можно взять под контроль. Свой дом я спасла."
+     ],
+     "accent": [
+      "спасла."
+     ],
+     "atb": 0.3,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/ops_clean.mp4",
+   "t0": 2.0,
+   "cx": 880,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "turn",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Сегодня я учу вас спасать ваш дом."
+     ],
+     "accent": [
+      "дом."
+     ],
+     "atb": 0.3,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/ru_3map.jpg",
+   "crop": [
+    0.02,
+    0.112,
+    0.98,
+    0.525
+   ],
+   "pw": 0.86,
+   "cy": 0.38,
+   "beats": 6,
+   "tr": "punch",
+   "act": "product",
+   "a0": -8,
+   "a1": 6,
+   "text": [
+    {
+     "t": "line",
+     "kick": "01",
+     "lines": [
+      "Я отмечаю линию домов, защитные полосы и открытую сторону"
+     ],
+     "y": 0.76,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/ru_5sim.jpg",
+   "crop": [
+    0,
+    0.165,
+    1,
+    0.66
+   ],
+   "pw": 0.84,
+   "cy": 0.4,
+   "beats": 6,
+   "tr": "whip",
+   "act": "product",
+   "a0": 6,
+   "a1": -6,
+   "text": [
+    {
+     "t": "line",
+     "kick": "02",
+     "lines": [
+      "И показываю, как огонь дойдёт до домов"
+     ],
+     "y": 0.83,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz1m",
+   "i0": 0,
+   "i1": 150,
+   "beats": 6,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "product",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "kick": "Зона 1 · Зона 2",
+     "lines": [
+      "У защитной полосы огонь распространяется медленнее"
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz2m",
+   "i0": 0,
+   "i1": 150,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "и его можно взять под контроль"
+     ],
+     "accent": [
+      "контроль"
+     ],
+     "atb": 0.2,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bsp",
+   "i0": 0,
+   "i1": 120,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "tiltD",
+   "amt": 0.07,
+   "act": "product",
+   "amb": "embers",
+   "embers": 22,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Вторичные очаги (искры) падают на чистую землю и гаснут – им нечего поджечь."
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/cap/ops_fire.jpg",
+   "beats": 6,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.09,
+   "act": "product",
+   "text": [
+    {
+     "t": "line",
+     "kick": "03",
+     "lines": [
+      "План работ по приоритетам, отчёт и письма в ведомства"
+     ],
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/desk_clean.mp4",
+   "t0": 0.3,
+   "cx": 960,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "product",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Сегодня я делаю всё, чтобы с вами этого не случилось."
+     ],
+     "accent": [
+      "случилось."
+     ],
+     "atb": 0.3,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 7,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Вопрос не в том, будет ли пожар."
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.3,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "А в том, будете ли вы готовы."
+     ],
+     "accent": [
+      "готовы."
+     ],
+     "size": 60,
+     "y": 0.54,
+     "atb": 2.6
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "black",
+   "beats": 7,
+   "tr": "dip",
+   "act": "close",
+   "glow": [
+    10,
+    30,
+    18
+   ],
+   "text": [
+    {
+     "t": "mid",
+     "kick": "Помните",
+     "lines": [
+      "Противопожарные полосы не предотвращают пожар. Они замедляют его – и позволяют взять огонь под контроль."
+     ],
+     "size": 46,
+     "y": 0.47,
+     "atb": 0.3
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "prices",
+   "beats": 9,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "Один платёж · за посёлок",
+   "title": "Какую оценку вы хотите?",
+   "rows": [
+    [
+     "Краткий отчёт",
+     "$10"
+    ],
+    [
+     "Полный отчёт",
+     "$15"
+    ],
+    [
+     "Экспертный отчёт",
+     "$99"
+    ],
+    [
+     "Выезд на участок",
+     "Цена по запросу"
+    ]
+   ],
+   "hi": 2,
+   "badge": "EXPERT",
+   "extra": "Modern Forest выполняет и сами работы",
+   "card_t0": 1.2
+  },
+  {
+   "k": "logo",
+   "logo": "assets/logo/Sylvia_logo.png",
+   "beats": 5,
+   "tr": "dip",
+   "act": "end",
+   "snd": "end",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Сильвия · План защиты от пожаров"
+     ],
+     "size": 40,
+     "y": 0.64,
+     "atb": 0.6,
+     "w": "Bold",
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "endcard",
+   "beats": 6,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9,
+   "text": []
+  }
+ ]
+}

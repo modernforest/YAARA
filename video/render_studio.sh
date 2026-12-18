@@ -11,7 +11,7 @@ I=$(echo "$m"|python3 -c "import json,sys;d=json.load(sys.stdin);print(d['input_
 set -- $I
 ffmpeg -v error -y -i $o.wav -af loudnorm=I=-16:TP=-1.5:LRA=11:measured_I=$1:measured_TP=$2:measured_LRA=$3:measured_thresh=$4:offset=$5:linear=true,aresample=48000 -c:a aac -b:a 128k $o.m4a
 dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $o.mp4.v.mp4)
-vb=$(python3 -c "print(int(($cap*0.965*8*1024*1024/$dur - 132000)/1000))")
+vb=$(python3 -c "print(int(($cap*0.975*8e6/$dur - 132000)/1000))")
 echo "duration $dur  video ${vb}k"
 ffmpeg -v error -y -i $o.mp4.v.mp4 -c:v libx264 -preset veryslow -tune film -b:v ${vb}k -maxrate $((vb*2))k -bufsize $((vb*3))k -profile:v high -level 4.0 -pix_fmt yuv420p -g 60 -x264-params aq-mode=3:aq-strength=0.9:psy-rd=1.0,0.15 -pass 1 -passlogfile /tmp/x264_$l -an -f mp4 /dev/null
 ffmpeg -v error -y -i $o.mp4.v.mp4 -i $o.m4a -c:v libx264 -preset veryslow -tune film -b:v ${vb}k -maxrate $((vb*2))k -bufsize $((vb*3))k -profile:v high -level 4.0 -pix_fmt yuv420p -g 60 -x264-params aq-mode=3:aq-strength=0.9:psy-rd=1.0,0.15 -pass 2 -passlogfile /tmp/x264_$l -c:a copy -shortest -movflags +faststart studio/intro_${l}_studio.mp4

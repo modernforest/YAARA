@@ -1,0 +1,311 @@
+{
+ "en": {
+  "kick": "One-time · per community",
+  "title": "How would you like your assessment?",
+  "rows": [
+   [
+    "Summary",
+    "$10"
+   ],
+   [
+    "Full report",
+    "$15"
+   ],
+   [
+    "Expert report",
+    "$99"
+   ],
+   [
+    "On-site visit",
+    "Quote on request"
+   ]
+  ]
+ },
+ "ar": {
+  "kick": "دفعة واحدة · لكل بلدة",
+  "title": "كيف تريدون التقييم؟",
+  "rows": [
+   [
+    "ملخّص",
+    "$10"
+   ],
+   [
+    "التقرير الكامل",
+    "$15"
+   ],
+   [
+    "تقرير الخبير",
+    "$99"
+   ],
+   [
+    "زيارة ميدانية",
+    "عرض سعر حسب الطلب"
+   ]
+  ]
+ },
+ "es": {
+  "kick": "Pago único · por población",
+  "title": "¿Cómo quiere su evaluación?",
+  "rows": [
+   [
+    "Resumen",
+    "10 €"
+   ],
+   [
+    "Informe completo",
+    "15 €"
+   ],
+   [
+    "Informe del experto",
+    "99 €"
+   ],
+   [
+    "Visita in situ",
+    "Presupuesto a medida"
+   ]
+  ]
+ },
+ "pt": {
+  "kick": "Pagamento único · por localidade",
+  "title": "Como quer a sua avaliação?",
+  "rows": [
+   [
+    "Resumo",
+    "10 €"
+   ],
+   [
+    "Relatório completo",
+    "15 €"
+   ],
+   [
+    "Relatório do especialista",
+    "99 €"
+   ],
+   [
+    "Visita ao local",
+    "Orçamento por pedido"
+   ]
+  ]
+ },
+ "ka": {
+  "kick": "Ერთჯერადი გადახდა · თითო დასახლებაზე",
+  "title": "როგორი შეფასება გსურთ?",
+  "rows": [
+   [
+    "მოკლე ანგარიში",
+    "$10"
+   ],
+   [
+    "სრული ანგარიში",
+    "$15"
+   ],
+   [
+    "ექსპერტის ანგარიში",
+    "$99"
+   ],
+   [
+    "ვიზიტი ადგილზე",
+    "ფასი მოთხოვნით"
+   ]
+  ]
+ },
+ "ru": {
+  "kick": "Один платёж · за посёлок",
+  "title": "Какую оценку вы хотите?",
+  "rows": [
+   [
+    "Краткий отчёт",
+    "$10"
+   ],
+   [
+    "Полный отчёт",
+    "$15"
+   ],
+   [
+    "Экспертный отчёт",
+    "$99"
+   ],
+   [
+    "Выезд на участок",
+    "Цена по запросу"
+   ]
+  ],
+  "extra": "Modern Forest выполняет и сами работы"
+ },
+ "ja": {
+  "kick": "1回払い · 地域ごと",
+  "title": "評価の方法をお選びください",
+  "rows": [
+   [
+    "要約版",
+    "$10"
+   ],
+   [
+    "完全版レポート",
+    "$15"
+   ],
+   [
+    "専門家レポート",
+    "$99"
+   ],
+   [
+    "現地訪問",
+    "お見積もり"
+   ]
+  ]
+ },
+ "el": {
+  "kick": "Εφάπαξ · ανά οικισμό",
+  "title": "Πώς θέλετε την αξιολόγησή σας;",
+  "rows": [
+   [
+    "Σύνοψη",
+    "10 €"
+   ],
+   [
+    "Πλήρης αναφορά",
+    "15 €"
+   ],
+   [
+    "Έκθεση ειδικού",
+    "99 €"
+   ],
+   [
+    "Επίσκεψη στον χώρο",
+    "Κατόπιν προσφοράς"
+   ]
+  ]
+ },
+ "it": {
+  "kick": "Una tantum · per centro abitato",
+  "title": "Come volete la vostra valutazione?",
+  "rows": [
+   [
+    "Sintesi",
+    "10 €"
+   ],
+   [
+    "Report completo",
+    "15 €"
+   ],
+   [
+    "Report dell’esperto",
+    "99 €"
+   ],
+   [
+    "Sopralluogo",
+    "Preventivo su richiesta"
+   ]
+  ]
+ },
+ "de": {
+  "kick": "Einmalig · pro Ort",
+  "title": "Wie möchten Sie Ihre Einschätzung?",
+  "rows": [
+   [
+    "Kurzfassung",
+    "10 €"
+   ],
+   [
+    "Vollständiger Bericht",
+    "15 €"
+   ],
+   [
+    "Expertenbericht",
+    "99 €"
+   ],
+   [
+    "Besuch vor Ort",
+    "Angebot auf Anfrage"
+   ]
+  ]
+ },
+ "tr": {
+  "kick": "Tek seferlik · yerleşim başına",
+  "title": "Değerlendirmenizi nasıl istersiniz?",
+  "rows": [
+   [
+    "Özet",
+    "$10"
+   ],
+   [
+    "Tam rapor",
+    "$15"
+   ],
+   [
+    "Uzman raporu",
+    "$99"
+   ],
+   [
+    "Yerinde ziyaret",
+    "Teklif üzerine"
+   ]
+  ]
+ },
+ "fr": {
+  "kick": "Paiement unique · par commune",
+  "title": "Comment souhaitez-vous votre évaluation ?",
+  "rows": [
+   [
+    "Résumé",
+    "10 €"
+   ],
+   [
+    "Rapport complet",
+    "15 €"
+   ],
+   [
+    "Rapport d’expert",
+    "99 €"
+   ],
+   [
+    "Visite sur place",
+    "Sur devis"
+   ]
+  ]
+ },
+ "ko": {
+  "kick": "1회 결제 · 마을당",
+  "title": "어떤 평가를 원하시나요?",
+  "rows": [
+   [
+    "요약",
+    "$10"
+   ],
+   [
+    "전체 보고서",
+    "$15"
+   ],
+   [
+    "전문가 보고서",
+    "$99"
+   ],
+   [
+    "현장 방문",
+    "견적 문의"
+   ]
+  ]
+ },
+ "hr": {
+  "kick": "Jednokratno · po naselju",
+  "title": "Kakvu procjenu želite?",
+  "rows": [
+   [
+    "Sažetak",
+    "10 €"
+   ],
+   [
+    "Potpuno izvješće",
+    "15 €"
+   ],
+   [
+    "Stručno izvješće",
+    "99 €"
+   ],
+   [
+    "Obilazak na terenu",
+    "Ponuda na upit"
+   ]
+  ]
+ }
+}

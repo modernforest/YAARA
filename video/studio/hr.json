@@ -1,0 +1,648 @@
+{
+ "lang": "hr",
+ "rtl": false,
+ "bpm": 108,
+ "shots": [
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f1",
+   "i0": 20,
+   "i1": 150,
+   "beats": 8,
+   "mv": "push",
+   "amt": 0.1,
+   "act": "hook",
+   "amb": "fire_far",
+   "embers": 24,
+   "text": [
+    {
+     "t": "big",
+     "lines": [
+      "Iduća godina"
+     ],
+     "size": 104,
+     "y": 0.36,
+     "atb": 0.5,
+     "endb": 7.7,
+     "accent": []
+    },
+    {
+     "t": "line",
+     "kick": "Britanska meteorološka služba (Met Office)",
+     "lines": [
+      "bit će najtoplija otkad postoje mjerenja – a idućih godina bit će samo gore."
+     ],
+     "atb": 2.5,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_clean.mp4",
+   "t0": 0.3,
+   "cx": 860,
+   "beats": 7,
+   "tr": "flash",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "story",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Imala sam 8 godina. Živjeli smo u maloj kući duboko u šumi, okruženi drvećem sa svih strana."
+     ],
+     "atb": 0.6,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/vz0",
+   "i0": 0,
+   "i1": 96,
+   "beats": 7,
+   "mv": "panL",
+   "amt": 0.08,
+   "act": "story",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Požar je izbio u obližnjoj šumi, nedaleko od nas. Tata je rekao da nema razloga za brigu."
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_a.mp4",
+   "t0": 0.4,
+   "cx": 960,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.09,
+   "act": "story",
+   "amb": "embers",
+   "embers": 46,
+   "text": [
+    {
+     "t": "line",
+     "kick": "A onda su stigle iskre",
+     "lines": [
+      "Pale su na tlo u našem dvorištu. Trava ondje godinama nije bila pokošena."
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_lad",
+   "i0": 0,
+   "i1": 125,
+   "beats": 7,
+   "tr": "punch",
+   "mv": "tiltU",
+   "amt": 0.09,
+   "act": "story",
+   "amb": "fire",
+   "embers": 30,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Borovi su imali grane do zemlje. Vatra se po njima popela sve do krošanja."
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f2b",
+   "i0": 0,
+   "i1": 52,
+   "beats": 4,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.07,
+   "act": "story",
+   "amb": "fire",
+   "embers": 50,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Za nekoliko minuta naša je kuća gorjela."
+     ],
+     "accent": [
+      "gorjela."
+     ],
+     "atb": 0.2,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_b.mp4",
+   "t0": 4.6,
+   "cx": 1000,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "snd": "hit",
+   "amb": "embers",
+   "embers": 20,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Mama me pronašla u dvorištu. Mi smo se spasili. Naša kuća nije."
+     ],
+     "accent": [
+      "nije."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_nob",
+   "i0": 0,
+   "i1": 120,
+   "beats": 8,
+   "tr": "blur",
+   "mv": "pull",
+   "amt": 0.08,
+   "act": "story",
+   "amb": "smoke",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Sama se vatra zaustavila prije sela. Ali naša kuća i još nekoliko njih izgorjele su do temelja – njihova dvorišta nikad nisu bila očišćena."
+     ],
+     "atb": 0.3,
+     "size": 46,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 8,
+   "tr": "dip",
+   "act": "break",
+   "text": [
+    {
+     "t": "mid",
+     "kick": "Godinama kasnije shvatila sam:",
+     "lines": [
+      "Nije vatra spalila našu kuću."
+     ],
+     "size": 52,
+     "y": 0.44,
+     "atb": 0.4,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "Spalio ju je nedostatak pripreme."
+     ],
+     "accent": [
+      "pripreme."
+     ],
+     "size": 70,
+     "y": 0.56,
+     "atb": 3.2
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/field_eu.jpg",
+   "beats": 7,
+   "tr": "leak",
+   "mv": "push",
+   "amt": 0.08,
+   "act": "turn",
+   "snd": "rise",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Danas sam Silvija. Ne čekam da vatra dođe."
+     ],
+     "accent": [
+      "dođe."
+     ],
+     "atb": 0.5,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my1",
+   "i0": 0,
+   "i1": 120,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.08,
+   "act": "turn",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Danas i ja živim u šumi. Ali u ovakvoj kući."
+     ],
+     "accent": [
+      "kući."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my2",
+   "i0": 0,
+   "i1": 72,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "panR",
+   "amt": 0.08,
+   "act": "turn",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Prskalica na krovu, čisto dvorište, podignute krošnje i zaštitni pojasevi."
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my3",
+   "i0": 0,
+   "i1": 90,
+   "beats": 8,
+   "mv": "pull",
+   "amt": 0.07,
+   "act": "turn",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Na protupožarnom pojasu vatra se širi sporije i može se staviti pod kontrolu. Spasila sam svoj dom."
+     ],
+     "accent": [
+      "dom."
+     ],
+     "atb": 0.3,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/ops_clean.mp4",
+   "t0": 2.0,
+   "cx": 880,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "turn",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Danas vas učim kako spasiti vaš."
+     ],
+     "accent": [
+      "vaš."
+     ],
+     "atb": 0.3,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/hr_3map.jpg",
+   "crop": [
+    0.02,
+    0.112,
+    0.98,
+    0.525
+   ],
+   "pw": 0.86,
+   "cy": 0.38,
+   "beats": 6,
+   "tr": "punch",
+   "act": "product",
+   "a0": -8,
+   "a1": 6,
+   "text": [
+    {
+     "t": "line",
+     "kick": "01",
+     "lines": [
+      "Označavam liniju kuća, zaštitne pojaseve i izloženu stranu"
+     ],
+     "y": 0.76,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/hr_5sim.jpg",
+   "crop": [
+    0,
+    0.165,
+    1,
+    0.66
+   ],
+   "pw": 0.84,
+   "cy": 0.4,
+   "beats": 6,
+   "tr": "whip",
+   "act": "product",
+   "a0": 6,
+   "a1": -6,
+   "text": [
+    {
+     "t": "line",
+     "kick": "02",
+     "lines": [
+      "I pokazujem kako bi vatra stigla do kuća"
+     ],
+     "y": 0.83,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz1m",
+   "i0": 0,
+   "i1": 150,
+   "beats": 6,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "product",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "kick": "Zona 1 · Zona 2",
+     "lines": [
+      "Na protupožarnom pojasu vatra se širi sporije"
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz2m",
+   "i0": 0,
+   "i1": 150,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "i može se staviti pod kontrolu"
+     ],
+     "accent": [
+      "kontrolu"
+     ],
+     "atb": 0.2,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bsp",
+   "i0": 0,
+   "i1": 120,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "tiltD",
+   "amt": 0.07,
+   "act": "product",
+   "amb": "embers",
+   "embers": 22,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Iskre padaju na čisto tlo i gase se – nemaju što zapaliti."
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/cap/ops_fire.jpg",
+   "beats": 6,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.09,
+   "act": "product",
+   "text": [
+    {
+     "t": "line",
+     "kick": "03",
+     "lines": [
+      "Plan radova po prioritetima, izvješće i dopisi institucijama"
+     ],
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/desk_clean.mp4",
+   "t0": 0.3,
+   "cx": 960,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "product",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Danas se brinem da se to ne dogodi vama."
+     ],
+     "accent": [
+      "vama."
+     ],
+     "atb": 0.3,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 7,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Pitanje nije hoće li doći požar."
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.3,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "Pitanje je hoćete li biti spremni."
+     ],
+     "accent": [
+      "spremni."
+     ],
+     "size": 60,
+     "y": 0.54,
+     "atb": 2.6
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "black",
+   "beats": 7,
+   "tr": "dip",
+   "act": "close",
+   "glow": [
+    10,
+    30,
+    18
+   ],
+   "text": [
+    {
+     "t": "mid",
+     "kick": "Zapamtite",
+     "lines": [
+      "Protupožarni pojasevi ne sprječavaju požare. Usporavaju širenje – kako bi se vatra mogla staviti pod kontrolu."
+     ],
+     "size": 46,
+     "y": 0.47,
+     "atb": 0.3
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "prices",
+   "beats": 9,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "Jednokratno · po naselju",
+   "title": "Kakvu procjenu želite?",
+   "rows": [
+    [
+     "Sažetak",
+     "10 €"
+    ],
+    [
+     "Potpuno izvješće",
+     "15 €"
+    ],
+    [
+     "Stručno izvješće",
+     "99 €"
+    ],
+    [
+     "Obilazak na terenu",
+     "Ponuda na upit"
+    ]
+   ],
+   "hi": 2,
+   "badge": "EXPERT",
+   "card_t0": 1.2
+  },
+  {
+   "k": "logo",
+   "logo": "assets/logo/Sylvia_logo.png",
+   "beats": 5,
+   "tr": "dip",
+   "act": "end",
+   "snd": "end",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Silvija · Plan zaštite od požara"
+     ],
+     "size": 40,
+     "y": 0.64,
+     "atb": 0.6,
+     "w": "Bold",
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "endcard",
+   "beats": 6,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9,
+   "text": []
+  }
+ ]
+}

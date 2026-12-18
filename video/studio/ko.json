@@ -1,0 +1,630 @@
+{
+ "lang": "ko",
+ "rtl": false,
+ "bpm": 108,
+ "shots": [
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f1",
+   "i0": 20,
+   "i1": 150,
+   "beats": 8,
+   "mv": "push",
+   "amt": 0.1,
+   "act": "hook",
+   "amb": "fire_far",
+   "embers": 24,
+   "text": [
+    {
+     "t": "big",
+     "lines": [
+      "내년"
+     ],
+     "size": 104,
+     "y": 0.36,
+     "atb": 0.5,
+     "endb": 7.7,
+     "accent": []
+    },
+    {
+     "t": "line",
+     "kick": "영국 기상청",
+     "lines": [
+      "관측 이래 가장 더운 해가 될 것으로 예상된다 – 그리고 앞으로는 더 나빠질 뿐이다."
+     ],
+     "atb": 2.5,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_clean.mp4",
+   "t0": 0.3,
+   "cx": 860,
+   "beats": 7,
+   "tr": "flash",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "story",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "나는 여덟 살이었다. 우리는 숲속 깊은 곳, 사방이 나무로 둘러싸인 작은 집에 살았다."
+     ],
+     "atb": 0.6,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/vz0",
+   "i0": 0,
+   "i1": 96,
+   "beats": 7,
+   "mv": "panL",
+   "amt": 0.08,
+   "act": "story",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "가까운 숲에서 불이 났다. 우리와 멀지 않았다. 아빠는 걱정할 것 없다고 했다."
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_a.mp4",
+   "t0": 0.4,
+   "cx": 960,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.09,
+   "act": "story",
+   "amb": "embers",
+   "embers": 46,
+   "text": [
+    {
+     "t": "line",
+     "kick": "그리고 불티가 날아왔다",
+     "lines": [
+      "불티는 우리 마당에 떨어졌다. 그곳의 풀은 몇 년 동안 베지 않은 채였다."
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_lad",
+   "i0": 0,
+   "i1": 125,
+   "beats": 7,
+   "tr": "punch",
+   "mv": "tiltU",
+   "amt": 0.09,
+   "act": "story",
+   "amb": "fire",
+   "embers": 30,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "소나무 가지는 땅까지 늘어져 있었다. 불은 그 가지를 타고 꼭대기까지 올라갔다."
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f2b",
+   "i0": 0,
+   "i1": 52,
+   "beats": 4,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.07,
+   "act": "story",
+   "amb": "fire",
+   "embers": 50,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "몇 분 만에 우리 집이 타고 있었다."
+     ],
+     "accent": [
+      "있었다."
+     ],
+     "atb": 0.2,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_b.mp4",
+   "t0": 4.6,
+   "cx": 1000,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "snd": "hit",
+   "amb": "embers",
+   "embers": 20,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "엄마가 마당에서 나를 찾았다. 우리는 살았다. 우리 집은 아니었다."
+     ],
+     "accent": [
+      "아니었다."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_nob",
+   "i0": 0,
+   "i1": 120,
+   "beats": 8,
+   "tr": "blur",
+   "mv": "pull",
+   "amt": 0.08,
+   "act": "story",
+   "amb": "smoke",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "불 자체는 마을 앞에서 멈췄다. 하지만 우리 집과 몇몇 집은 모두 타 버렸다 – 마당을 한 번도 정리하지 않았던 집들이었다."
+     ],
+     "atb": 0.3,
+     "size": 46,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 8,
+   "tr": "dip",
+   "act": "break",
+   "text": [
+    {
+     "t": "mid",
+     "kick": "몇 년이 지나서야 알았다:",
+     "lines": [
+      "우리 집을 태운 것은 불이 아니었다. 대비가 없었던 것이다."
+     ],
+     "size": 52,
+     "y": 0.44,
+     "atb": 0.4,
+     "accent": [
+      "것이다."
+     ]
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/field_eu.jpg",
+   "beats": 7,
+   "tr": "leak",
+   "mv": "push",
+   "amt": 0.08,
+   "act": "turn",
+   "snd": "rise",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "지금 나는 실비아다. 불이 오기를 기다리지 않는다."
+     ],
+     "accent": [
+      "않는다."
+     ],
+     "atb": 0.5,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my1",
+   "i0": 0,
+   "i1": 120,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.08,
+   "act": "turn",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "지금 나도 숲에 산다. 하지만 이런 집에서."
+     ],
+     "accent": [
+      "집에서."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my2",
+   "i0": 0,
+   "i1": 72,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "panR",
+   "amt": 0.08,
+   "act": "turn",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "지붕 살수 장치, 깨끗한 마당, 가지를 친 나무, 그리고 방화대."
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my3",
+   "i0": 0,
+   "i1": 90,
+   "beats": 8,
+   "mv": "pull",
+   "amt": 0.07,
+   "act": "turn",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "방화대에서 불의 확산이 느려지고, 불을 통제할 수 있다. 나는 우리 집을 지켰다."
+     ],
+     "accent": [
+      "지켰다."
+     ],
+     "atb": 0.3,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/ops_clean.mp4",
+   "t0": 2.0,
+   "cx": 880,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "turn",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "지금 나는 여러분의 집을 지키는 법을 가르친다."
+     ],
+     "accent": [
+      "가르친다."
+     ],
+     "atb": 0.3,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/ko_3map.jpg",
+   "crop": [
+    0.02,
+    0.112,
+    0.98,
+    0.525
+   ],
+   "pw": 0.86,
+   "cy": 0.38,
+   "beats": 6,
+   "tr": "punch",
+   "act": "product",
+   "a0": -8,
+   "a1": 6,
+   "text": [
+    {
+     "t": "line",
+     "kick": "01",
+     "lines": [
+      "주택선, 방호 구역, 가장 위험한 쪽을 표시한다"
+     ],
+     "y": 0.76,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/ko_5sim.jpg",
+   "crop": [
+    0,
+    0.165,
+    1,
+    0.66
+   ],
+   "pw": 0.84,
+   "cy": 0.4,
+   "beats": 6,
+   "tr": "whip",
+   "act": "product",
+   "a0": 6,
+   "a1": -6,
+   "text": [
+    {
+     "t": "line",
+     "kick": "02",
+     "lines": [
+      "그리고 불이 어떻게 집에 닿는지 보여 준다"
+     ],
+     "y": 0.83,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz1m",
+   "i0": 0,
+   "i1": 150,
+   "beats": 6,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "product",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "kick": "구역 1 · 구역 2",
+     "lines": [
+      "방화대에서 불의 확산이 느려진다"
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz2m",
+   "i0": 0,
+   "i1": 150,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "그리고 불을 통제할 수 있게 된다"
+     ],
+     "accent": [
+      "된다"
+     ],
+     "atb": 0.2,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bsp",
+   "i0": 0,
+   "i1": 120,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "tiltD",
+   "amt": 0.07,
+   "act": "product",
+   "amb": "embers",
+   "embers": 22,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "불티는 깨끗한 땅에 떨어져 꺼진다 – 태울 것이 없기 때문이다."
+     ],
+     "atb": 0.3,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/cap/ops_fire.jpg",
+   "beats": 6,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.09,
+   "act": "product",
+   "text": [
+    {
+     "t": "line",
+     "kick": "03",
+     "lines": [
+      "우선순위별 작업 계획, 보고서, 그리고 기관에 보낼 공문"
+     ],
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/desk_clean.mp4",
+   "t0": 0.3,
+   "cx": 960,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "product",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "지금 나는 그 일이 여러분에게 일어나지 않게 한다."
+     ],
+     "accent": [
+      "한다."
+     ],
+     "atb": 0.3,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 7,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "문제는 불이 오느냐가 아니다. 여러분이 대비되어 있느냐다."
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.3,
+     "accent": [
+      "있느냐다."
+     ]
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "black",
+   "beats": 7,
+   "tr": "dip",
+   "act": "close",
+   "glow": [
+    10,
+    30,
+    18
+   ],
+   "text": [
+    {
+     "t": "mid",
+     "kick": "기억하세요",
+     "lines": [
+      "방화대는 산불을 막지 못한다. 확산을 늦춰 – 불을 통제할 수 있게 한다."
+     ],
+     "size": 46,
+     "y": 0.47,
+     "atb": 0.3
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "prices",
+   "beats": 9,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "1회 결제 · 마을당",
+   "title": "어떤 평가를 원하시나요?",
+   "rows": [
+    [
+     "요약",
+     "$10"
+    ],
+    [
+     "전체 보고서",
+     "$15"
+    ],
+    [
+     "전문가 보고서",
+     "$99"
+    ],
+    [
+     "현장 방문",
+     "견적 문의"
+    ]
+   ],
+   "hi": 2,
+   "badge": "EXPERT",
+   "card_t0": 1.2
+  },
+  {
+   "k": "logo",
+   "logo": "assets/logo/Sylvia_logo.png",
+   "beats": 5,
+   "tr": "dip",
+   "act": "end",
+   "snd": "end",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "실비아 · 산불 방호 계획"
+     ],
+     "size": 40,
+     "y": 0.64,
+     "atb": 0.6,
+     "w": "Bold",
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "endcard",
+   "beats": 6,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9,
+   "text": []
+  }
+ ],
+ "font": "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
+ "font_index": 1
+}

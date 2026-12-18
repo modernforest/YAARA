@@ -29,7 +29,7 @@ def font(sz, w='ExtraBold', path=None, idx=None):
     if p.endswith('].ttf'):
         try: f.set_variation_by_name(w)
         except Exception: pass
-    _fc[key] = f; return f
+    f.path = p; _fc[key] = f; return f
 
 def is_rtl_word(s): return any('\u0590' <= c <= '\u08ff' for c in s)
 def ease_out(u): u = min(1.0, max(0.0, u)); return 1 - (1 - u) ** 3
@@ -41,15 +41,39 @@ WHITE = [(255, 250, 240), (244, 236, 222)]
 GREEN = [(140, 236, 172), (88, 210, 140)]
 
 # ------------------------------------------------------------------ type
+OPENSANS = '/usr/share/fonts/truetype/google-fonts/ofl/opensans/OpenSans[wdth,wght].ttf'
+_cov = {}
+def covers(path, ch):
+    if path not in _cov:
+        from fontTools.ttLib import TTFont
+        _cov[path] = set(TTFont(path, fontNumber=FIDX if path == FONT else 0).getBestCmap().keys())
+    return ord(ch) in _cov[path] or ch == ' '
+
+def runs_of(txt, f):
+    """split txt into runs the font covers / runs drawn with the Open Sans fallback"""
+    p = getattr(f, 'path', None)
+    if not p or p == OPENSANS or p.endswith('.ttc') or p == FONT_LAT:
+        return [(txt, f)]
+    fb = font(f.size, 'ExtraBold', OPENSANS)
+    out = []
+    for ch in txt:
+        ff = f if covers(p, ch) else fb
+        if out and out[-1][1] is ff: out[-1][0] += ch
+        else: out.append([ch, ff])
+    return [(a, b) for a, b in out]
+
 class Word:
     """one word, pre-rendered: colour (BGR float), alpha, soft shadow alpha"""
     def __init__(self, txt, f, grad, pad=22, track=0):
         self.txt = txt
         dr = 'rtl' if is_rtl_word(txt) else 'ltr'
+        rs = runs_of(txt, f) if not track else [(txt, f)]
+        if dr == 'rtl': rs = rs[::-1]
         if track:
             w = int(sum(f.getlength(c) for c in txt) + track * (len(txt) - 1))
         else:
-            w = int(math.ceil(f.getlength(txt, direction=dr)))
+            ws = [ff.getlength(t, direction='rtl' if is_rtl_word(t) else 'ltr') for t, ff in rs]
+            w = int(math.ceil(sum(ws)))
         asc, desc = f.getmetrics()
         h = asc + desc
         im = Image.new('L', (w + 2 * pad, h + 2 * pad), 0); d = ImageDraw.Draw(im)
@@ -57,7 +81,9 @@ class Word:
             x = pad
             for c in txt: d.text((x, pad), c, font=f, fill=255); x += f.getlength(c) + track
         else:
-            d.text((pad, pad), txt, font=f, fill=255, direction=dr)
+            x = pad
+            for (t, ff), wi in zip(rs, ws):
+                d.text((x, pad + (asc - ff.getmetrics()[0])), t, font=ff, fill=255, direction='rtl' if is_rtl_word(t) else 'ltr'); x += wi
         a = np.asarray(im).astype(np.float32) / 255.0
         self.a = a; self.w = w; self.h = h; self.pad = pad
         self.sh = cv2.GaussianBlur(a, (0, 0), max(3, f.size / 9)) * 0.85
@@ -94,7 +120,7 @@ def split_words(s):
         out, cur = [], ''
         for ch in s:
             cur += ch
-            if ch in '、。，,・：:！？!?」）)' or (len(cur) >= 4 and ch != ' ' and not ch.isascii()):
+            if ch in '、。，,・：:！？!?」）)' or (len(cur) >= 2 and ch in 'はがをにでのともへやか' and not (cur[-2:] in ('では', 'には', 'とは', 'でも', 'のに'))) or len(cur) >= 9:
                 out.append(cur.strip()); cur = ''
         if cur.strip(): out.append(cur.strip())
         return [w for w in out if w]
@@ -114,11 +140,18 @@ class Text:
         self.slam = self.kind == 'big'
         maxw = W - 2 * d.get('mx', 54)
         f = font(size, wt)
+        # a single word wider than the line: shrink the whole block until it fits
+        while size > 24:
+            widest = max([Word(w_, f, WHITE, pad=0).w for ln in d.get('lines', []) for w_ in split_words(ln)] or [0])
+            if widest <= maxw: break
+            size = int(size * maxw / widest) - 1; f = font(size, wt)
         sp = f.getlength(' ') if not CJK else 0
         lines = []
         for ln in d.get('lines', []):
             row, cw = [], 0
-            for wtxt in split_words(ln):
+            _ws = split_words(ln)
+            if '__last__' in accent and _ws: accent = accent | {_ws[-1]}
+            for wtxt in _ws:
                 g = AMBER if (wtxt in accent or wtxt.strip('.,:;!?') in accent) else GREEN if wtxt in green else WHITE
                 wd = Word(wtxt, f, g)
                 if row and cw + sp + wd.w > maxw:
@@ -194,6 +227,11 @@ class Text:
                 e = ease_out_x(u)
                 dy = (1 - e) * (lb - lt0) * 0.95
                 blit(frame, wd, x, y + dy - (1 - fo) * 10, min(1.0, u * 1.6) * fo, clip=(lt0, lb + 26))
+
+    def shift(self, dy):
+        self.items = [(wd, x, y + dy, a + dy, b + dy, k) for wd, x, y, a, b, k in self.items]
+        if self.kpos: self.kpos = (self.kpos[0], self.kpos[1] + dy)
+        self.box = (self.box[0] + dy, self.box[1] + dy)
 
     def word_times(self):
         return [self.t0 + k * self.stag for k in range(self.n)]
@@ -358,17 +396,32 @@ def gen_prices(sh, n):
         numeric = any(c.isdigit() for c in pr)
         pdr = 'ltr' if numeric else ('rtl' if RTL else 'ltr')
         ndr = 'rtl' if RTL else 'ltr'
-        nw = d.textlength(nm, font=fN, direction=ndr)
-        fp = fP if numeric else font(34, 'ExtraBold')
-        pw_ = d.textlength(pr, font=fp, direction=pdr)
+        fn_ = fN; psz = 54 if numeric else 34
+        fp = font(psz, 'ExtraBold', OPENSANS) if numeric else font(psz, 'ExtraBold')
+        nw = d.textlength(nm, font=fn_, direction=ndr); pw_ = d.textlength(pr, font=fp, direction=pdr)
+        stack = (not numeric) and nw + d.textlength(pr, font=font(30, 'ExtraBold'), direction=pdr) + 44 > cw_ - 68
+        if stack: psz = 30; fp = font(30, 'ExtraBold'); pw_ = d.textlength(pr, font=fp, direction=pdr)
+        while not stack and nw + pw_ + 44 > cw_ - 68 and psz > 22:
+            psz -= 2; fp = font(psz, 'ExtraBold', OPENSANS) if numeric else font(psz, 'ExtraBold'); pw_ = d.textlength(pr, font=fp, direction=pdr)
+        nsz = 37
+        while not stack and nw + pw_ + 44 > cw_ - 68 and nsz > 24:
+            nsz -= 2; fn_ = font(nsz, 'Bold'); nw = d.textlength(nm, font=fn_, direction=ndr)
         cy = 20 + ch_ / 2
         Lg = Image.new('L', L.size, 0); dg = ImageDraw.Draw(Lg)
-        if RTL:
-            d.text((20 + cw_ - 34 - nw, cy - 27), nm, font=fN, fill=(240, 244, 236, 255), direction=ndr)
-            dg.text((20 + 34, cy - (40 if numeric else 26)), pr, font=fp, fill=255, direction=pdr)
+        if stack:
+            ny, py = cy - 44, cy + 6
+            if RTL:
+                d.text((20 + cw_ - 34 - nw, ny), nm, font=fn_, fill=(240, 244, 236, 255), direction=ndr)
+                dg.text((20 + cw_ - 34 - pw_, py), pr, font=fp, fill=255, direction=pdr)
+            else:
+                d.text((54, ny), nm, font=fn_, fill=(240, 244, 236, 255))
+                dg.text((54, py), pr, font=fp, fill=255, direction=pdr)
+        elif RTL:
+            d.text((20 + cw_ - 34 - nw, cy - fn_.size * 0.74), nm, font=fn_, fill=(240, 244, 236, 255), direction=ndr)
+            dg.text((20 + 34, cy - fp.size * 0.74), pr, font=fp, fill=255, direction=pdr)
         else:
-            d.text((54, cy - 27), nm, font=fN, fill=(240, 244, 236, 255))
-            dg.text((20 + cw_ - 34 - pw_, cy - (40 if numeric else 26)), pr, font=fp, fill=255, direction=pdr)
+            d.text((54, cy - fn_.size * 0.74), nm, font=fn_, fill=(240, 244, 236, 255))
+            dg.text((20 + cw_ - 34 - pw_, cy - fp.size * 0.74), pr, font=fp, fill=255, direction=pdr)
         gr = Image.linear_gradient('L').resize(L.size)
         amber = Image.merge('RGB', [Image.new('L', L.size, 255), gr.point(lambda v: int(214 - v * 0.33)), gr.point(lambda v: int(110 - v * 0.2))])
         L.paste(amber, (0, 0), Lg)
@@ -522,6 +575,10 @@ for s in shots:
         if 'dur_b' in d: e = a + d['dur_b'] * BEAT
         if 'endb' in d: e = s['T0'] + d['endb'] * BEAT
         tx = Text(d, a, e); tx.shot = s
+        prev = [p for p in texts if p.shot is s and p.kind == 'mid' and p.items]
+        if tx.kind == 'mid' and prev and tx.items:
+            p = prev[-1]
+            if tx.box[0] < p.box[1] + 14: tx.shift(p.box[1] + 14 - tx.box[0])
         texts.append(tx)
 print(f'total {TOTAL:.2f}s  shots {len(shots)}  beats {TOTAL / BEAT:.1f}', file=sys.stderr)
 
