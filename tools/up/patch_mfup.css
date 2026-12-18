@@ -1,0 +1,32 @@
+/* ===== MF UPGRADE LAYER v1 ===== */
+nav .in{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:6px!important}
+nav button{font-size:12.5px!important}
+@media(min-width:520px){nav button{font-size:14px!important}}
+.ych span,.sp-src,.id .nm span,.live,.doc span,.lt span,.pw-st span,.tile span,.cbtn span,.chipl,.lgsw,.steps div span,.sp-stats span,.kpi span,.dh span{font-size:13px!important}
+.note{font-size:14px}
+.mfbar{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.mfbar button{font:inherit;font-size:13px;font-weight:700;color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:4px 12px;min-height:32px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.mfbar svg{width:16px;height:16px}
+.id .nm .lgsw{margin-top:0}
+.mfdone{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--mut);cursor:pointer;margin-top:6px;min-height:36px;grid-column:2}
+.mfdone input{width:22px;height:22px;min-height:0;accent-color:#3ee08a;margin:0}
+.acts li.mfok{opacity:.55}.acts li.mfok .mfdone{color:var(--ok)}
+.mfprog{display:grid;gap:6px;margin:0 0 10px;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:var(--soft)}
+.mfprog b{font-size:15px}.mfprog div{height:10px;border-radius:99px;background:rgba(127,127,127,.25);overflow:hidden}
+.mfprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff6a2b,#ffc23d,#3ee08a);transition:width .4s}
+/* day mode: inverts the app's night theme for bright sunlight; overlays and pictures stay true */
+html.mfday body{background:#eef1ec!important;background-image:none!important}
+html.mfday body>.top,html.mfday body>.stripe,html.mfday body>nav,html.mfday body>.wrap,html.mfday body>footer{filter:invert(1) hue-rotate(180deg)}
+html.mfday body>:is(.top,.stripe,nav,.wrap,footer) :is(img,video,canvas,.plate,.lk,.sp-av,.ya-av,.radar,.mt,.zi img,.shot img){filter:invert(1) hue-rotate(180deg)}
+html.mfday body>:is(.top,.wrap,footer) :is(.plate,.lk,.ya-av,.radar) img{filter:none}
+html.mfday .card,html.mfday .sheet,html.mfday .kpi{box-shadow:none!important}
+@media print{
+ html,body{background:#fff!important;color:#000!important;filter:none!important}
+ .top,.stripe,nav,.splash,.fwa,.contact,footer,#panel,.tools,.zooms,.mfbar,.pw,.yaara,.docs,.steps,.lbox,.closing,.slogan{display:none!important}
+ .wrap{padding:0!important;max-width:none}
+ .card,.sheet,.kpi,.phase,.acts li{background:#fff!important;border-color:#bbb!important;box-shadow:none!important;backdrop-filter:none!important;break-inside:avoid}
+ *{color:#000!important;-webkit-text-fill-color:#000!important;text-shadow:none!important}
+ .sheet .hd{background:#fff!important;border-bottom:2px solid #000!important}
+ .pill{border:1px solid #000}
+}
+@media(prefers-reduced-motion:reduce){.mfprog i{transition:none}}

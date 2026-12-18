@@ -25,10 +25,18 @@ PVAL='\ntry{window.__MFS=S}catch(_){}\n'+open('/home/claude/up/patch_value.js',e
 HTS=json.load(open('/home/claude/up/hook_t.json',encoding='utf8'))
 SKEY={'en':'en','il':'ar','ma':'ar','sa':'ar','es':'es','pt':'pt','ka':'ka','ru':'ru','he':'he','ja':'ja','hr':'hr','ko':'ko','fr':'fr','tr':'tr','de':'de','it':'it','el':'el'}
 import sys as _s;_s.path.insert(0,'/home/claude/up/prem');from gen import prem as PREM
+import os
+_UPD=os.path.dirname(os.path.abspath(__file__))
 def inject(h,v):
   if 'Modern Forest upgrade pack' in h: h=re.sub(r'/\* ===== Modern Forest upgrade pack v1 =====.*?/\* ===== end upgrade pack ===== \*/\n','',h,flags=re.S)
   if 'first-run hook' in h: h=re.sub(r'/\* ===== Modern Forest first-run hook v1 =====.*?/\* ===== end first-run hook ===== \*/\n','',h,flags=re.S)
   h=fix_1812.fix(h,v)
+  # MF upgrade layer v1 (day mode, action tracker, nav one row, readability) - from session 18.12 (8sR7)
+  h=re.sub(r'<style id="mfup">.*?</style>','',h,flags=re.S);h=re.sub(r'<script id="mfupjs">.*?</script>','',h,flags=re.S)
+  h=h.replace("s.style.display=''},5000)","s.style.display=''},1500)")
+  _c=open(os.path.join(_UPD,'patch_mfup.css'),encoding='utf8').read();_j=open(os.path.join(_UPD,'patch_mfup.js'),encoding='utf8').read()
+  assert h.count('</head>')>=1;h=h.replace('</head>','<style id="mfup">'+_c+'</style></head>',1)
+  _k=h.rindex('</body>');h=h[:_k]+'<script id="mfupjs">'+_j+'</script>'+h[_k:]
   pk=PATCH.replace('/* ===== end upgrade pack ===== */',P3D+PTH+PH2+PUI+PVAL+PVIS+PTD+(PYA+PREM(v) if v=='he' else PBR.replace('@V@',v)+PREM(v))+PLV2+PKEEP+'\n/* ===== end upgrade pack ===== */')
   code=pk.replace('__STR__',json.dumps(STR[SKEY[v]],ensure_ascii=False)).replace("'__V__'",json.dumps(v))
   i=h.index('const S={');j=h.index('\n}\n</script>',i)

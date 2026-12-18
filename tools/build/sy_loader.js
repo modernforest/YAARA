@@ -1,6 +1,6 @@
 (function(){var M=window.__MF;
 function has(k){return M.K.indexOf(k)>-1||k==='pick'}
-function write(h){h=h.replace(/@@DATA(\d)@@/g,function(_,i){return M.I[+i]});document.open();document.write(h);document.close()}
+function write(h){h=h.replace(/@@DATA(\d)@@/g,function(_,i){return M.I[+i]});document.open();document.write(h);document.close();try{window.scrollTo(0,0)}catch(e){}}
 function wait(k,err){var b=document.body||document.documentElement;var c='position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#08130e;color:#eef6f0;font:600 17px system-ui,sans-serif;text-align:center;padding:24px;z-index:2147483647';
  var d=document.getElementById('mfLoad');if(!d){d=document.createElement('div');d.id='mfLoad';b.appendChild(d)}d.style.cssText=c;
  d.innerHTML=err?'<div style="font-size:40px">📶</div><div>Connection problem · בעיית חיבור · مشكلة اتصال</div><button style="padding:14px 26px;border:0;border-radius:14px;background:#ffc23d;color:#111;font:800 17px system-ui">↻</button>':'<div style="width:44px;height:44px;border-radius:50%;border:4px solid rgba(255,255,255,.15);border-top-color:#3ee08a;animation:mfsp .8s linear infinite"></div><style>@keyframes mfsp{to{transform:rotate(360deg)}}</style><div style="opacity:.7;letter-spacing:2px;font-size:12px">MODERN FOREST</div>';
