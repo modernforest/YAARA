@@ -1,0 +1,124 @@
+{
+"rtl": false,
+"segs": [
+{
+"k": "f",
+"dir": "assets/intro/fr_f1",
+"i0": 20,
+"i1": 150,
+"fi": 0.6,
+"cap": [
+"UK Met Office · 12.2026",
+"Expected to be the hottest year since records began"
+],
+"cap_y": 1060,
+"snd": "boom"
+},
+{
+"k": "f",
+"dir": "assets/intro/vz0",
+"i0": 0,
+"i1": 96,
+"cap": [
+"",
+"Is your community ready?"
+],
+"cap_y": 1060,
+"snd": "fire"
+},
+{
+"k": "img",
+"img": "assets/intro/cap/en_3map.jpg",
+"dur": 3.4,
+"z0": 1.0,
+"z1": 1.12,
+"cy": 0.3,
+"cap": [
+"Sylvia marks",
+"exactly what's needed – and where"
+],
+"cap_y": 1120,
+"snd": "rise"
+},
+{
+"k": "f",
+"dir": "assets/intro/vz1",
+"i0": 0,
+"i1": 96,
+"cap": [
+"",
+"Fuel breaks, roads and hydrants – on your own photo"
+],
+"cap_y": 1080
+},
+{
+"k": "img",
+"img": "assets/intro/cap/en_4res.jpg",
+"dur": 3.4,
+"z0": 1.0,
+"z1": 1.08,
+"cy": 0.25,
+"cap": [
+"",
+"What comes first, what it costs, who owns each area – even with no budget"
+],
+"cap_y": 1120
+},
+{
+"k": "f",
+"dir": "assets/intro/fr_bz2",
+"i0": 0,
+"i1": 96,
+"cap": [
+"",
+"At the fuel break the fire spreads more slowly – and can be brought under control"
+],
+"cap_y": 1060
+},
+{
+"k": "img",
+"img": "assets/intro/cap/en_pdf-1.jpg",
+"dur": 3.2,
+"z0": 1.0,
+"z1": 1.08,
+"fit": true,
+"cy": 0.4,
+"cap": [
+"",
+"Letters to every authority – ready to send"
+],
+"cap_y": 1160
+},
+{
+"k": "black",
+"dur": 3.0,
+"cap": [
+"",
+"The facts in your hands. In front of every authority."
+],
+"cap_y": 640
+},
+{
+"k": "logo",
+"logo": "assets/logo/Sylvia_logo.png",
+"dur": 3.6,
+"fo": 0.6,
+"cap": [
+"MODERN FOREST · CONTROLLING NATURE",
+"Sylvia · your wildfire advisor – now on your phone"
+],
+"cap_y": 1000,
+"snd": "end"
+}
+],
+"extra_caps": [
+{
+"k": "",
+"t": "2027",
+"t0": 0.4,
+"t1": 4.6,
+"y": 560,
+"size": 190
+}
+]
+}

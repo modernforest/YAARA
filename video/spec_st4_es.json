@@ -1,0 +1,340 @@
+{
+ "rtl": false,
+ "segs": [
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f1",
+   "i0": 20,
+   "i1": 150,
+   "fi": 0.6,
+   "cap": [
+    "Met Office (Reino Unido)",
+    "será previsiblemente el más cálido desde que hay registros, y en los años siguientes solo irá a peor."
+   ],
+   "cap_y": 1060,
+   "snd": "boom",
+   "fo": 0.5
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_clean.mp4",
+   "t0": 0.3,
+   "dur": 4.0,
+   "cx": 860,
+   "fi": 0.5,
+   "cap": [
+    "",
+    "Tenía 8 años. Vivíamos en una casa pequeña en lo profundo del bosque, rodeada de árboles por todos lados."
+   ],
+   "snd": "calm"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/vz0",
+   "i0": 0,
+   "i1": 96,
+   "z0": 1.0,
+   "z1": 1.05,
+   "cap": [
+    "",
+    "El incendio se declaró en un bosque cercano, no lejos de nosotros. Papá dijo que no había de qué preocuparse."
+   ],
+   "snd": "fire"
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_a.mp4",
+   "t0": 0.4,
+   "dur": 4.8,
+   "cx": 960,
+   "cap": [
+    "Entonces llegaron los focos secundarios (pavesas)",
+    "Cayeron al suelo de nuestro patio. Hacía años que nadie limpiaba la hierba."
+   ],
+   "snd": "embers"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_lad",
+   "i0": 0,
+   "i1": 125,
+   "cap": [
+    "",
+    "Los pinos tenían ramas hasta el suelo. El fuego trepó por ellas hasta las copas."
+   ],
+   "snd": "fire",
+   "fi": 0.2,
+   "fo": 0.2
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f2",
+   "i0": 0,
+   "i1": 44,
+   "fo": 0,
+   "z0": 1.0,
+   "z1": 1.03,
+   "snd": "fire"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f2b",
+   "i0": 0,
+   "i1": 52,
+   "fi": 0,
+   "z0": 1.0,
+   "z1": 1.05,
+   "cap": [
+    "",
+    "En pocos minutos, nuestra casa ardía."
+   ],
+   "cap_d": -1.2
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_a.mp4",
+   "t0": 6.3,
+   "dur": 2.2,
+   "cx": 900,
+   "fo": 0
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_b.mp4",
+   "t0": 4.6,
+   "dur": 3.4,
+   "cx": 1000,
+   "fi": 0,
+   "fo": 0.6,
+   "cap": [
+    "",
+    "Mamá me encontró en el patio. Nosotros nos salvamos. La casa, no."
+   ],
+   "snd": "hit"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_nob",
+   "i0": 0,
+   "i1": 120,
+   "cap": [
+    "",
+    "El fuego se detuvo antes del pueblo. Pero nuestra casa y algunas más ardieron por completo: sus patios nunca se habían limpiado."
+   ],
+   "fi": 0.2,
+   "fo": 0.3
+  },
+  {
+   "k": "black",
+   "dur": 3.6,
+   "cap": [
+    "Años después lo entendí:",
+    "No fue el fuego lo que quemó nuestra casa. Fue la falta de preparación."
+   ],
+   "fi": 0.3,
+   "fo": 0.3,
+   "cap_y": 640
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/field_eu.jpg",
+   "dur": 3.8,
+   "z0": 1.0,
+   "z1": 1.08,
+   "fi": 0.5,
+   "cap": [
+    "",
+    "Hoy soy Sylvia. No espero a que llegue el fuego."
+   ],
+   "snd": "rise"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my1",
+   "i0": 0,
+   "i1": 120,
+   "fi": 0.3,
+   "z0": 1.0,
+   "z1": 1.06,
+   "cap": [
+    "",
+    "Hoy yo también vivo dentro del bosque. Pero en una casa así."
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my2",
+   "i0": 0,
+   "i1": 72,
+   "hold": 0.9,
+   "z0": 1.0,
+   "z1": 1.05,
+   "cap": [
+    "",
+    "Aspersor en el tejado, jardín limpio, copas elevadas y franjas cortafuegos."
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my3",
+   "i0": 0,
+   "i1": 90,
+   "fo": 0.3,
+   "z0": 1.0,
+   "z1": 1.04,
+   "cap": [
+    "",
+    "En la franja el fuego se propaga más despacio y se puede controlar. Salvé mi casa."
+   ],
+   "hold": 1.6
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/ops_clean.mp4",
+   "t0": 2.0,
+   "dur": 3.5,
+   "cx": 880,
+   "cap": [
+    "",
+    "Hoy les enseño a salvar la suya."
+   ]
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/cap/es_3map.jpg",
+   "dur": 4.0,
+   "z0": 1.0,
+   "z1": 1.1,
+   "cy": 0.3,
+   "cap": [
+    "1",
+    "Marco la línea de casas, las franjas de protección y el lado expuesto"
+   ],
+   "cap_y": 1110
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/cap/es_5sim.jpg",
+   "dur": 3.8,
+   "z0": 1.0,
+   "z1": 1.12,
+   "cy": 0.32,
+   "cap": [
+    "2",
+    "Y muestro cómo llegaría el fuego a las casas"
+   ],
+   "cap_y": 1110
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz1m",
+   "i0": 0,
+   "i1": 150,
+   "fo": 0,
+   "cap": [
+    "Zona 1 · Zona 2",
+    "En la franja el fuego se propaga más despacio"
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz2m",
+   "i0": 0,
+   "i1": 150,
+   "fi": 0,
+   "cap": [
+    "",
+    "y se puede controlar"
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bsp",
+   "i0": 0,
+   "i1": 120,
+   "cap": [
+    "",
+    "Los focos secundarios (pavesas) caen en suelo limpio y se apagan: no tienen nada que encender."
+   ],
+   "fi": 0.2,
+   "fo": 0.2
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/cap/ops_fire.jpg",
+   "dur": 3.6,
+   "z0": 1.0,
+   "z1": 1.08,
+   "fit": false,
+   "cy": 0.4,
+   "cap": [
+    "3",
+    "Un plan de trabajo por prioridades, un informe y cartas a las autoridades"
+   ],
+   "cap_y": 1150
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/desk_clean.mp4",
+   "t0": 0.3,
+   "dur": 3.8,
+   "cx": 960,
+   "cap": [
+    "",
+    "Hoy me aseguro de que no les pase a ustedes."
+   ]
+  },
+  {
+   "k": "black",
+   "dur": 3.4,
+   "fi": 0.3,
+   "fo": 0.3,
+   "cap": [
+    "",
+    "La pregunta no es si llegará un incendio, sino si estarán preparados."
+   ],
+   "cap_y": 640,
+   "snd": "hit"
+  },
+  {
+   "k": "black",
+   "dur": 5.2,
+   "fi": 0.3,
+   "fo": 0.3,
+   "cap": [
+    "Recuerde",
+    "Las franjas cortafuegos no evitan el incendio. Frenan su avance para que se pueda controlar."
+   ],
+   "cap_y": 640,
+   "_fb": 1
+  },
+  {
+   "k": "logo",
+   "logo": "assets/logo/Sylvia_logo.png",
+   "dur": 3.0,
+   "fo": 0.4,
+   "cap": [
+    "",
+    "Sylvia · Plan de protección contra incendios"
+   ],
+   "cap_y": 1000,
+   "snd": "end"
+  },
+  {
+   "k": "endcard",
+   "dur": 3.6,
+   "fo": 0.8,
+   "snd": "stamp"
+  }
+ ],
+ "extra_caps": [
+  {
+   "k": "",
+   "t": "El próximo año",
+   "t0": 0.4,
+   "t1": 4.6,
+   "y": 560,
+   "size": 89
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "rtl": false,
+ "segs": [
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f1",
+   "i0": 20,
+   "i1": 150,
+   "fi": 0.6,
+   "cap": [
+    "Met Office (Reino Unido)",
+    "deverá ser o mais quente desde que há registos – e nos anos seguintes só vai piorar."
+   ],
+   "cap_y": 1060,
+   "snd": "boom",
+   "fo": 0.5
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_clean.mp4",
+   "t0": 0.3,
+   "dur": 4.0,
+   "cx": 860,
+   "fi": 0.5,
+   "cap": [
+    "",
+    "Eu tinha 8 anos. Vivíamos numa casa pequena no meio da floresta, rodeada de árvores por todos os lados."
+   ],
+   "snd": "calm"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/vz0",
+   "i0": 0,
+   "i1": 96,
+   "z0": 1.0,
+   "z1": 1.05,
+   "cap": [
+    "",
+    "O incêndio começou numa floresta próxima, não muito longe de nós. O pai disse que não havia motivo para preocupação."
+   ],
+   "snd": "fire"
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_a.mp4",
+   "t0": 0.4,
+   "dur": 4.8,
+   "cx": 960,
+   "cap": [
+    "Depois chegaram os focos secundários (projeções)",
+    "Caíram no chão do nosso quintal. Há anos que ninguém limpava o mato."
+   ],
+   "snd": "embers"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_lad",
+   "i0": 0,
+   "i1": 125,
+   "cap": [
+    "",
+    "Os pinheiros tinham ramos até ao chão. O fogo subiu por eles até às copas."
+   ],
+   "snd": "fire",
+   "fi": 0.2,
+   "fo": 0.2
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f2",
+   "i0": 0,
+   "i1": 44,
+   "fo": 0,
+   "z0": 1.0,
+   "z1": 1.03,
+   "snd": "fire"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f2b",
+   "i0": 0,
+   "i1": 52,
+   "fi": 0,
+   "z0": 1.0,
+   "z1": 1.05,
+   "cap": [
+    "",
+    "Em poucos minutos, a nossa casa estava a arder."
+   ],
+   "cap_d": -1.2
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_a.mp4",
+   "t0": 6.3,
+   "dur": 2.2,
+   "cx": 900,
+   "fo": 0
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_b.mp4",
+   "t0": 4.6,
+   "dur": 3.4,
+   "cx": 1000,
+   "fi": 0,
+   "fo": 0.6,
+   "cap": [
+    "",
+    "A mãe encontrou-me no quintal. Salvámo-nos. A casa, não."
+   ],
+   "snd": "hit"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_nob",
+   "i0": 0,
+   "i1": 120,
+   "cap": [
+    "",
+    "O fogo parou antes da aldeia. Mas a nossa casa e mais algumas arderam por completo – os quintais nunca tinham sido limpos."
+   ],
+   "fi": 0.2,
+   "fo": 0.3
+  },
+  {
+   "k": "black",
+   "dur": 3.6,
+   "cap": [
+    "Anos depois percebi:",
+    "Não foi o fogo que queimou a nossa casa. Foi a falta de preparação."
+   ],
+   "fi": 0.3,
+   "fo": 0.3,
+   "cap_y": 640
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/field_eu.jpg",
+   "dur": 3.8,
+   "z0": 1.0,
+   "z1": 1.08,
+   "fi": 0.5,
+   "cap": [
+    "",
+    "Hoje sou a Sylvia. Não espero que o fogo chegue."
+   ],
+   "snd": "rise"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my1",
+   "i0": 0,
+   "i1": 120,
+   "fi": 0.3,
+   "z0": 1.0,
+   "z1": 1.06,
+   "cap": [
+    "",
+    "Hoje também vivo dentro da floresta. Mas numa casa assim."
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my2",
+   "i0": 0,
+   "i1": 72,
+   "hold": 0.9,
+   "z0": 1.0,
+   "z1": 1.05,
+   "cap": [
+    "",
+    "Aspersor no telhado, quintal limpo, copas elevadas e faixas de gestão de combustível."
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my3",
+   "i0": 0,
+   "i1": 90,
+   "fo": 0.3,
+   "z0": 1.0,
+   "z1": 1.04,
+   "cap": [
+    "",
+    "Na faixa o fogo propaga-se mais devagar e pode ser controlado. Salvei a minha casa."
+   ],
+   "hold": 1.6
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/ops_clean.mp4",
+   "t0": 2.0,
+   "dur": 3.5,
+   "cx": 880,
+   "cap": [
+    "",
+    "Hoje ensino-vos a salvar a vossa."
+   ]
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/cap/pt_3map.jpg",
+   "dur": 4.0,
+   "z0": 1.0,
+   "z1": 1.1,
+   "cy": 0.3,
+   "cap": [
+    "1",
+    "Marco a linha de casas, as faixas de proteção e o lado exposto"
+   ],
+   "cap_y": 1110
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/cap/pt_5sim.jpg",
+   "dur": 3.8,
+   "z0": 1.0,
+   "z1": 1.12,
+   "cy": 0.32,
+   "cap": [
+    "2",
+    "E mostro como o fogo chegaria às casas"
+   ],
+   "cap_y": 1110
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz1m",
+   "i0": 0,
+   "i1": 150,
+   "fo": 0,
+   "cap": [
+    "Zona 1 · Zona 2",
+    "Na faixa o fogo propaga-se mais devagar"
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz2m",
+   "i0": 0,
+   "i1": 150,
+   "fi": 0,
+   "cap": [
+    "",
+    "e pode ser controlado"
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bsp",
+   "i0": 0,
+   "i1": 120,
+   "cap": [
+    "",
+    "Os focos secundários (projeções) caem em chão limpo e apagam-se – não têm o que incendiar."
+   ],
+   "fi": 0.2,
+   "fo": 0.2
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/cap/ops_fire.jpg",
+   "dur": 3.6,
+   "z0": 1.0,
+   "z1": 1.08,
+   "fit": false,
+   "cy": 0.4,
+   "cap": [
+    "3",
+    "Um plano de trabalho por prioridades, um relatório e cartas às autoridades"
+   ],
+   "cap_y": 1150
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/desk_clean.mp4",
+   "t0": 0.3,
+   "dur": 3.8,
+   "cx": 960,
+   "cap": [
+    "",
+    "Hoje garanto que isto não vos acontece."
+   ]
+  },
+  {
+   "k": "black",
+   "dur": 3.4,
+   "fi": 0.3,
+   "fo": 0.3,
+   "cap": [
+    "",
+    "A questão não é se vai haver um incêndio. É se vão estar preparados."
+   ],
+   "cap_y": 640,
+   "snd": "hit"
+  },
+  {
+   "k": "black",
+   "dur": 5.2,
+   "fi": 0.3,
+   "fo": 0.3,
+   "cap": [
+    "Lembre-se",
+    "As faixas de gestão de combustível não evitam o incêndio. Abrandam a propagação para que possa ser controlado."
+   ],
+   "cap_y": 640,
+   "_fb": 1
+  },
+  {
+   "k": "logo",
+   "logo": "assets/logo/Sylvia_logo.png",
+   "dur": 3.0,
+   "fo": 0.4,
+   "cap": [
+    "",
+    "Sylvia · Plano de proteção contra incêndios"
+   ],
+   "cap_y": 1000,
+   "snd": "end"
+  },
+  {
+   "k": "endcard",
+   "dur": 3.6,
+   "fo": 0.8,
+   "snd": "stamp"
+  }
+ ],
+ "extra_caps": [
+  {
+   "k": "",
+   "t": "O próximo ano",
+   "t0": 0.4,
+   "t1": 4.6,
+   "y": 560,
+   "size": 96
+  }
+ ]
+}
