@@ -1,0 +1,698 @@
+{
+ "lang": "he",
+ "rtl": true,
+ "bpm": 108,
+ "shots": [
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f1",
+   "i0": 20,
+   "i1": 150,
+   "beats": 8,
+   "mv": "push",
+   "amt": 0.1,
+   "act": "hook",
+   "amb": "fire_far",
+   "embers": 24,
+   "text": [
+    {
+     "t": "big",
+     "lines": [
+      "השנה הקרובה"
+     ],
+     "size": 104,
+     "y": 0.36,
+     "atb": 0.5,
+     "endb": 7.7
+    },
+    {
+     "t": "line",
+     "kick": "השירות המטאורולוגי הבריטי",
+     "lines": [
+      "צפויה להיות החמה ביותר מאז החלו המדידות – ובשנים הבאות זה רק יחמיר."
+     ],
+     "atb": 2.5,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "count",
+   "from": 7,
+   "to": 30,
+   "beats": 8,
+   "tr": "flash",
+   "c0": 1.0,
+   "c1": 2.6,
+   "y": 0.33,
+   "act": "hook",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "ימי קיצון בשנה בישראל"
+     ],
+     "size": 46,
+     "y": 0.48,
+     "atb": 0.4
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "לפני חמש–שש שנים – 7. היום – 30."
+     ],
+     "size": 34,
+     "w": "SemiBold",
+     "y": 0.545,
+     "atb": 1.2
+    },
+    {
+     "t": "big",
+     "lines": [
+      "פי 4"
+     ],
+     "accent": [
+      "פי",
+      "4"
+     ],
+     "size": 150,
+     "y": 0.7,
+     "atb": 4.6
+    },
+    {
+     "t": "mid",
+     "kick": "סגן נציב כבאות והצלה · ועדת הכנסת · מאי 2025",
+     "lines": [],
+     "y": 0.86,
+     "atb": 1.6,
+     "ksize": 24
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_clean.mp4",
+   "t0": 0.3,
+   "cx": 860,
+   "beats": 7,
+   "tr": "dip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "story",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "הייתי בת 8. גרנו בבית קטן בעומק היער, מוקף עצים מכל הצדדים."
+     ],
+     "atb": 0.6
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/vz0",
+   "i0": 0,
+   "i1": 96,
+   "beats": 7,
+   "mv": "panL",
+   "amt": 0.08,
+   "act": "story",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "השריפה פרצה ביער סמוך, לא הרחק מאיתנו. אבא אמר שאין מה לדאוג."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_a.mp4",
+   "t0": 0.4,
+   "cx": 960,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.09,
+   "act": "story",
+   "amb": "embers",
+   "embers": 46,
+   "text": [
+    {
+     "t": "line",
+     "kick": "ואז הגיעו הספוטים (גיצים)",
+     "lines": [
+      "הם נחתו על הקרקע בחצר. העשבייה שם לא טופלה שנים."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_lad",
+   "i0": 0,
+   "i1": 125,
+   "beats": 7,
+   "tr": "punch",
+   "mv": "tiltU",
+   "amt": 0.09,
+   "act": "story",
+   "amb": "fire",
+   "embers": 30,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "לאורנים היו ענפים עד הקרקע. האש טיפסה בהם עד הצמרות."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f2b",
+   "i0": 0,
+   "i1": 52,
+   "beats": 4,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.07,
+   "act": "story",
+   "amb": "fire",
+   "embers": 50,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "תוך דקות הבית שלנו בער."
+     ],
+     "accent": [
+      "בער."
+     ],
+     "atb": 0.2,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_b.mp4",
+   "t0": 4.6,
+   "cx": 1000,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "snd": "hit",
+   "amb": "embers",
+   "embers": 20,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "אמא מצאה אותי בחצר. ניצלנו. הבית – לא."
+     ],
+     "accent": [
+      "לא."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_nob",
+   "i0": 0,
+   "i1": 120,
+   "beats": 8,
+   "tr": "blur",
+   "mv": "pull",
+   "amt": 0.08,
+   "act": "story",
+   "amb": "smoke",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "האש עצמה נעצרה לפני היישוב. אבל הבית שלנו ועוד כמה בתים נשרפו כליל – החצרות שלהם לא טופלו."
+     ],
+     "atb": 0.3,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 8,
+   "tr": "dip",
+   "act": "break",
+   "text": [
+    {
+     "t": "mid",
+     "kick": "שנים אחר כך הבנתי",
+     "lines": [
+      "לא האש שרפה לנו את הבית."
+     ],
+     "size": 52,
+     "y": 0.44,
+     "atb": 0.4
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "חוסר ההיערכות."
+     ],
+     "accent": [
+      "ההיערכות.",
+      "חוסר"
+     ],
+     "size": 70,
+     "y": 0.56,
+     "atb": 3.2
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/field_il_clean.mp4",
+   "t0": 0.8,
+   "cx": 1060,
+   "beats": 7,
+   "tr": "leak",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "turn",
+   "snd": "rise",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "היום אני יערה. ואני לא מחכה שהאש תגיע."
+     ],
+     "accent": [
+      "יערה."
+     ],
+     "atb": 0.5,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my1",
+   "i0": 0,
+   "i1": 120,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.08,
+   "act": "turn",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "היום גם אני גרה בתוך היער. אבל בבית כזה."
+     ],
+     "accent": [
+      "כזה."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my2",
+   "i0": 0,
+   "i1": 72,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "panR",
+   "amt": 0.08,
+   "act": "turn",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "ממטרה על הגג, גינה נקייה, הרמת נוף ורצועות חיץ."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my3",
+   "i0": 0,
+   "i1": 90,
+   "beats": 8,
+   "mv": "pull",
+   "amt": 0.07,
+   "act": "turn",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "האש מגיעה לקו החיץ, קצב התפשטותה יורד וניתן להשתלט עליה. את הבית שלי הצלתי."
+     ],
+     "accent": [
+      "הצלתי."
+     ],
+     "atb": 0.3,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/ops_clean.mp4",
+   "t0": 2.0,
+   "cx": 880,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "turn",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "היום אני מלמדת אתכם להציל את הבית שלכם."
+     ],
+     "accent": [
+      "שלכם."
+     ],
+     "atb": 0.3,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/he_3map.jpg",
+   "crop": [
+    0.02,
+    0.035,
+    0.98,
+    0.565
+   ],
+   "pw": 0.86,
+   "cy": 0.38,
+   "beats": 6,
+   "tr": "punch",
+   "act": "product",
+   "a0": -8,
+   "a1": 6,
+   "text": [
+    {
+     "t": "line",
+     "kick": "01",
+     "lines": [
+      "על תצלום האוויר: קו הבתים, אזורי החיץ והצד החשוף"
+     ],
+     "y": 0.76,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/he_5sim.jpg",
+   "crop": [
+    0,
+    0.06,
+    1,
+    0.78
+   ],
+   "pw": 0.7,
+   "cy": 0.39,
+   "beats": 6,
+   "tr": "whip",
+   "act": "product",
+   "a0": 6,
+   "a1": -6,
+   "text": [
+    {
+     "t": "line",
+     "kick": "02",
+     "lines": [
+      "הדמיה: איך האש תתקדם אל הבתים"
+     ],
+     "y": 0.83,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz1m",
+   "i0": 0,
+   "i1": 150,
+   "beats": 6,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "product",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "kick": "עם קו חיץ",
+     "lines": [
+      "האש מגיעה לקו החיץ, קצב התפשטותה יורד"
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz2m",
+   "i0": 0,
+   "i1": 150,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "וניתן להשתלט עליה"
+     ],
+     "accent": [
+      "להשתלט"
+     ],
+     "atb": 0.2,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bsp",
+   "i0": 0,
+   "i1": 120,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "tiltD",
+   "amt": 0.07,
+   "act": "product",
+   "amb": "embers",
+   "embers": 22,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "ספוטים (גיצים) נוחתים על קרקע נקייה ונכבים – אין להם מה להדליק."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/he_pdf-1.jpg",
+   "pw": 0.7,
+   "cy": 0.39,
+   "beats": 6,
+   "tr": "punch",
+   "act": "product",
+   "a0": -6,
+   "a1": 5,
+   "text": [
+    {
+     "t": "line",
+     "kick": "03",
+     "lines": [
+      "תוכנית לפי סדר עדיפויות, ומכתבים לכל רשות"
+     ],
+     "y": 0.84,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/desk_clean.mp4",
+   "t0": 0.3,
+   "cx": 960,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "product",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "מה שקרה לי – אני דואגת שלא יקרה לכם."
+     ],
+     "accent": [
+      "לכם."
+     ],
+     "atb": 0.3,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 7,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "השאלה היא לא אם תהיה שריפה."
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.3
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "השאלה היא אם תהיו ערוכים."
+     ],
+     "accent": [
+      "ערוכים."
+     ],
+     "size": 60,
+     "y": 0.54,
+     "atb": 2.6
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "black",
+   "beats": 7,
+   "tr": "dip",
+   "act": "close",
+   "glow": [
+    10,
+    30,
+    18
+   ],
+   "text": [
+    {
+     "t": "mid",
+     "kick": "קק\"ל · מדיניות למניעת שריפות יער · 2025",
+     "lines": [
+      "קווי חיץ לא מונעים שריפה. הם מאטים את התפשטותה – ומאפשרים להשתלט עליה."
+     ],
+     "size": 46,
+     "y": 0.47,
+     "atb": 0.3
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "prices",
+   "beats": 9,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "המחירון",
+   "title": "תשלום חד־פעמי ליישוב",
+   "rows": [
+    [
+     "תקציר",
+     "₪29"
+    ],
+    [
+     "דוח מלא",
+     "₪49"
+    ],
+    [
+     "דוח מומחה",
+     "₪99"
+    ],
+    [
+     "סיור שטח",
+     "הצעת מחיר"
+    ]
+   ],
+   "hi": 2,
+   "badge": "EXPERT",
+   "extra": "Modern Forest מבצעת גם את העבודות",
+   "card_t0": 1.2
+  },
+  {
+   "k": "logo",
+   "logo": "assets/logo/Yaara_logo.png",
+   "beats": 5,
+   "tr": "dip",
+   "act": "end",
+   "snd": "end",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "יערה · תוכנית הגנה מאש ליישוב"
+     ],
+     "size": 40,
+     "y": 0.64,
+     "atb": 0.6,
+     "w": "Bold"
+    }
+   ]
+  },
+  {
+   "k": "endcard",
+   "beats": 6,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9
+  }
+ ]
+}
