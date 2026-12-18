@@ -1,0 +1,124 @@
+{
+"rtl": false,
+"segs": [
+{
+"k": "f",
+"dir": "assets/intro/fr_f1",
+"i0": 20,
+"i1": 150,
+"fi": 0.6,
+"cap": [
+"Met Office (Reino Unido) · 12.2026",
+"Deverá ser o ano mais quente desde que há registos"
+],
+"cap_y": 1060,
+"snd": "boom"
+},
+{
+"k": "f",
+"dir": "assets/intro/vz0",
+"i0": 0,
+"i1": 96,
+"cap": [
+"",
+"A sua comunidade está preparada?"
+],
+"cap_y": 1060,
+"snd": "fire"
+},
+{
+"k": "img",
+"img": "assets/intro/cap/pt_3map.jpg",
+"dur": 3.4,
+"z0": 1.0,
+"z1": 1.12,
+"cy": 0.3,
+"cap": [
+"A Flora marca",
+"exatamente o que é preciso e onde"
+],
+"cap_y": 1120,
+"snd": "rise"
+},
+{
+"k": "f",
+"dir": "assets/intro/vz1",
+"i0": 0,
+"i1": 96,
+"cap": [
+"",
+"Faixas de proteção, caminhos e hidrantes, na sua própria foto"
+],
+"cap_y": 1080
+},
+{
+"k": "img",
+"img": "assets/intro/cap/pt_4res.jpg",
+"dur": 3.4,
+"z0": 1.0,
+"z1": 1.08,
+"cy": 0.25,
+"cap": [
+"",
+"O que vem primeiro, quanto custa e de quem é cada área, mesmo sem orçamento"
+],
+"cap_y": 1120
+},
+{
+"k": "f",
+"dir": "assets/intro/fr_bz2",
+"i0": 0,
+"i1": 96,
+"cap": [
+"",
+"Na faixa o fogo avança mais devagar e pode ser controlado"
+],
+"cap_y": 1060
+},
+{
+"k": "img",
+"img": "assets/intro/cap/pt_pdf-1.jpg",
+"dur": 3.2,
+"z0": 1.0,
+"z1": 1.08,
+"fit": true,
+"cy": 0.4,
+"cap": [
+"",
+"Cartas para cada entidade, prontas a enviar"
+],
+"cap_y": 1160
+},
+{
+"k": "black",
+"dur": 3.0,
+"cap": [
+"",
+"Os dados nas suas mãos. Perante cada entidade."
+],
+"cap_y": 640
+},
+{
+"k": "logo",
+"logo": "assets/logo/Sylvia_logo.png",
+"dur": 3.6,
+"fo": 0.6,
+"cap": [
+"MODERN FOREST · CONTROLLING NATURE",
+"Flora · a sua consultora contra incêndios, agora no seu telemóvel"
+],
+"cap_y": 1000,
+"snd": "end"
+}
+],
+"extra_caps": [
+{
+"k": "",
+"t": "2027",
+"t0": 0.4,
+"t1": 4.6,
+"y": 560,
+"size": 190
+}
+]
+}

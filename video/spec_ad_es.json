@@ -1,0 +1,124 @@
+{
+"rtl": false,
+"segs": [
+{
+"k": "f",
+"dir": "assets/intro/fr_f1",
+"i0": 20,
+"i1": 150,
+"fi": 0.6,
+"cap": [
+"Met Office (Reino Unido) · 12.2026",
+"Se prevé que sea el año más cálido desde que hay registros"
+],
+"cap_y": 1060,
+"snd": "boom"
+},
+{
+"k": "f",
+"dir": "assets/intro/vz0",
+"i0": 0,
+"i1": 96,
+"cap": [
+"",
+"¿Está preparada su comunidad?"
+],
+"cap_y": 1060,
+"snd": "fire"
+},
+{
+"k": "img",
+"img": "assets/intro/cap/es_3map.jpg",
+"dur": 3.4,
+"z0": 1.0,
+"z1": 1.12,
+"cy": 0.3,
+"cap": [
+"Encina marca",
+"exactamente qué hace falta y dónde"
+],
+"cap_y": 1120,
+"snd": "rise"
+},
+{
+"k": "f",
+"dir": "assets/intro/vz1",
+"i0": 0,
+"i1": 96,
+"cap": [
+"",
+"Franjas cortafuegos, caminos e hidrantes, sobre su propia foto"
+],
+"cap_y": 1080
+},
+{
+"k": "img",
+"img": "assets/intro/cap/es_4res.jpg",
+"dur": 3.4,
+"z0": 1.0,
+"z1": 1.08,
+"cy": 0.25,
+"cap": [
+"",
+"Qué va primero, cuánto cuesta y de quién es cada zona, incluso sin presupuesto"
+],
+"cap_y": 1120
+},
+{
+"k": "f",
+"dir": "assets/intro/fr_bz2",
+"i0": 0,
+"i1": 96,
+"cap": [
+"",
+"En la franja el fuego avanza más despacio y se puede controlar"
+],
+"cap_y": 1060
+},
+{
+"k": "img",
+"img": "assets/intro/cap/es_pdf-1.jpg",
+"dur": 3.2,
+"z0": 1.0,
+"z1": 1.08,
+"fit": true,
+"cy": 0.4,
+"cap": [
+"",
+"Cartas para cada autoridad, listas para enviar"
+],
+"cap_y": 1160
+},
+{
+"k": "black",
+"dur": 3.0,
+"cap": [
+"",
+"Los datos en sus manos. Ante cada autoridad."
+],
+"cap_y": 640
+},
+{
+"k": "logo",
+"logo": "assets/logo/Sylvia_logo.png",
+"dur": 3.6,
+"fo": 0.6,
+"cap": [
+"MODERN FOREST · CONTROLLING NATURE",
+"Encina · su asesora contra incendios, ahora en su teléfono"
+],
+"cap_y": 1000,
+"snd": "end"
+}
+],
+"extra_caps": [
+{
+"k": "",
+"t": "2027",
+"t0": 0.4,
+"t1": 4.6,
+"y": 560,
+"size": 190
+}
+]
+}

@@ -1,0 +1,340 @@
+{
+ "rtl": false,
+ "segs": [
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f1",
+   "i0": 20,
+   "i1": 150,
+   "fi": 0.6,
+   "cap": [
+    "UK Met Office",
+    "expected to be the hottest since records began – and in the years ahead it will only get worse."
+   ],
+   "cap_y": 1060,
+   "snd": "boom",
+   "fo": 0.5
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_clean.mp4",
+   "t0": 0.3,
+   "dur": 4.0,
+   "cx": 860,
+   "fi": 0.5,
+   "cap": [
+    "",
+    "I was 8. We lived in a small house deep in the forest, surrounded by trees on every side."
+   ],
+   "snd": "calm"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/vz0",
+   "i0": 0,
+   "i1": 96,
+   "z0": 1.0,
+   "z1": 1.05,
+   "cap": [
+    "",
+    "The fire broke out in a nearby forest, not far from us. Dad said there was nothing to worry about."
+   ],
+   "snd": "fire"
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_a.mp4",
+   "t0": 0.4,
+   "dur": 4.8,
+   "cx": 960,
+   "cap": [
+    "Then the spot fires came (embers)",
+    "They landed on the ground in our yard. The grass there hadn't been cleared in years."
+   ],
+   "snd": "embers"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_lad",
+   "i0": 0,
+   "i1": 125,
+   "cap": [
+    "",
+    "The pines had branches down to the ground. The fire climbed them all the way to the crowns."
+   ],
+   "snd": "fire",
+   "fi": 0.2,
+   "fo": 0.2
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f2",
+   "i0": 0,
+   "i1": 44,
+   "fo": 0,
+   "z0": 1.0,
+   "z1": 1.03,
+   "snd": "fire"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f2b",
+   "i0": 0,
+   "i1": 52,
+   "fi": 0,
+   "z0": 1.0,
+   "z1": 1.05,
+   "cap": [
+    "",
+    "Within minutes, our house was burning."
+   ],
+   "cap_d": -1.2
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_a.mp4",
+   "t0": 6.3,
+   "dur": 2.2,
+   "cx": 900,
+   "fo": 0
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_b.mp4",
+   "t0": 4.6,
+   "dur": 3.4,
+   "cx": 1000,
+   "fi": 0,
+   "fo": 0.6,
+   "cap": [
+    "",
+    "Mom found me in the yard. We made it. Our house didn't."
+   ],
+   "snd": "hit"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_nob",
+   "i0": 0,
+   "i1": 120,
+   "cap": [
+    "",
+    "The fire itself stopped before the village. But our house and a few others burned to the ground – their yards had never been cleared."
+   ],
+   "fi": 0.2,
+   "fo": 0.3
+  },
+  {
+   "k": "black",
+   "dur": 3.6,
+   "cap": [
+    "Years later I understood:",
+    "It wasn't the fire that burned our house. It was the lack of preparation."
+   ],
+   "fi": 0.3,
+   "fo": 0.3,
+   "cap_y": 640
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/field_eu.jpg",
+   "dur": 3.8,
+   "z0": 1.0,
+   "z1": 1.08,
+   "fi": 0.5,
+   "cap": [
+    "",
+    "Today I'm Sylvia. I don't wait for the fire to come."
+   ],
+   "snd": "rise"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my1",
+   "i0": 0,
+   "i1": 120,
+   "fi": 0.3,
+   "z0": 1.0,
+   "z1": 1.06,
+   "cap": [
+    "",
+    "Today I live in the forest too. But in a house like this."
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my2",
+   "i0": 0,
+   "i1": 72,
+   "hold": 0.9,
+   "z0": 1.0,
+   "z1": 1.05,
+   "cap": [
+    "",
+    "A roof sprinkler, a clean yard, raised canopies and buffer strips."
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my3",
+   "i0": 0,
+   "i1": 90,
+   "fo": 0.3,
+   "z0": 1.0,
+   "z1": 1.04,
+   "cap": [
+    "",
+    "At the fuel break the fire spreads more slowly and can be brought under control. I saved my home."
+   ],
+   "hold": 1.6
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/ops_clean.mp4",
+   "t0": 2.0,
+   "dur": 3.5,
+   "cx": 880,
+   "cap": [
+    "",
+    "Today I teach you how to save yours."
+   ]
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/cap/en_3map.jpg",
+   "dur": 4.0,
+   "z0": 1.0,
+   "z1": 1.1,
+   "cy": 0.3,
+   "cap": [
+    "1",
+    "I mark the home line, the buffer zones and the exposed side"
+   ],
+   "cap_y": 1110
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/cap/en_5sim.jpg",
+   "dur": 3.8,
+   "z0": 1.0,
+   "z1": 1.12,
+   "cy": 0.32,
+   "cap": [
+    "2",
+    "And show how the fire would reach the homes"
+   ],
+   "cap_y": 1110
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz1m",
+   "i0": 0,
+   "i1": 150,
+   "fo": 0,
+   "cap": [
+    "Zone 1 · Zone 2",
+    "At the fuel break the fire spreads more slowly"
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz2m",
+   "i0": 0,
+   "i1": 150,
+   "fi": 0,
+   "cap": [
+    "",
+    "and can be brought under control"
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bsp",
+   "i0": 0,
+   "i1": 120,
+   "cap": [
+    "",
+    "Spot fires (embers) land on clean ground and die out – there's nothing for them to ignite."
+   ],
+   "fi": 0.2,
+   "fo": 0.2
+  },
+  {
+   "k": "img",
+   "img": "assets/intro/cap/en_pdf-1.jpg",
+   "dur": 3.6,
+   "z0": 1.0,
+   "z1": 1.08,
+   "fit": true,
+   "cy": 0.4,
+   "cap": [
+    "3",
+    "A prioritized work plan, a report and letters to the authorities"
+   ],
+   "cap_y": 1150
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/desk_clean.mp4",
+   "t0": 0.3,
+   "dur": 3.8,
+   "cx": 960,
+   "cap": [
+    "",
+    "Today I make sure it doesn't happen to you."
+   ]
+  },
+  {
+   "k": "black",
+   "dur": 3.4,
+   "fi": 0.3,
+   "fo": 0.3,
+   "cap": [
+    "",
+    "The question is not whether a fire will come. It is whether you will be ready."
+   ],
+   "cap_y": 640,
+   "snd": "hit"
+  },
+  {
+   "k": "black",
+   "dur": 5.2,
+   "fi": 0.3,
+   "fo": 0.3,
+   "cap": [
+    "Remember",
+    "Fuel breaks don’t prevent fires. They slow the spread – so the fire can be brought under control."
+   ],
+   "cap_y": 640,
+   "_fb": 1
+  },
+  {
+   "k": "logo",
+   "logo": "assets/logo/Sylvia_logo.png",
+   "dur": 3.0,
+   "fo": 0.4,
+   "cap": [
+    "",
+    "Sylvia · Wildfire protection plan"
+   ],
+   "cap_y": 1000,
+   "snd": "end"
+  },
+  {
+   "k": "endcard",
+   "dur": 3.6,
+   "fo": 0.8,
+   "snd": "stamp"
+  }
+ ],
+ "extra_caps": [
+  {
+   "k": "",
+   "t": "Next year",
+   "t0": 0.4,
+   "t1": 4.6,
+   "y": 560,
+   "size": 138
+  }
+ ]
+}
