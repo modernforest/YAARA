@@ -1,6 +1,6 @@
 # תוכנית הפקה: שני סרטוני אולפן (9:16)
 
-סטטוס: טיוטה הושלמה. שוט בדיקה 1-02 בייצור.
+סטטוס: טיוטה הושלמה. שוט בדיקה 1-02 ב־720p נבדק (5 יחידות). ממתין לאישור המייסד.
 מחליף את התוכנית הקודמת (95 שניות, 36 שוטים).
 
 ## החלטות במאי
@@ -13,12 +13,21 @@
 - **קריינות = כתוביות** בגוף ראשון של יערה, בטיפוגרפיה מונפשת כמו ב־Studio cut. הסרטון עובד גם בלי קול. אם תגיע הקלטה של קול נשי, אשלב אותה.
 - **מוזיקה:** פסקול מקורי שנבנה בכלי האודיו שלנו (make_studio_audio.py), בקצב 80 BPM. הסאונד הטבעי של Kling מוסר, ובמקומו בונים סאונד משלנו: רוח, ציפורים, צרצרים, פצפוץ אש ודלתות מכונית.
 - **טכני:** 720×1280, H.264, ‎-16 LUFS, עד 20MB (יעד: 15MB). שוטי 1080p מוקטנים, וכולם מקבלים גרייד אחיד.
-- **סיום קבוע:** מחירון, אחריו לוגו יערה, ואחריו Modern Forest עם CONTROLLING NATURE.
+- **המסרים עוברים בתוך הסרט ולא רק בסוף:** היערכות מצילה את הבית. ספוטים (גיצים) נוחתים על שטח לא מטופל. קו חיץ מאט את האש. Modern Forest יודעת לעשות את זה (נאמר בכתובית של יערה הבוגרת: "היום, ב־Modern Forest...").
 
-**מחירון (גרפיקה על רקע מטושטש של השוט האחרון):**
-המחירון · תשלום חד־פעמי
-תקציר ₪29 · דוח מלא ₪49 · דוח מומחה ₪99 · סיור שטח – בהצעת מחיר
-Modern Forest מבצעת גם את העבודות.
+## סיום (חובה בכל סרטון)
+
+1. **מחירון** (6 שניות, גרפיקה על רקע מטושטש של השוט האחרון):
+   המחירון · תשלום חד־פעמי
+   תקציר ₪29 · דוח מלא ₪49 · דוח מומחה ₪99 · סיור שטח – בהצעת מחיר
+2. **כרטיס סיום** (5 שניות). מלמעלה למטה:
+   - לוגו Modern Forest (הספר עם העצים והאש) + CONTROLLING NATURE
+   - ישראל: "ייעוץ ותכנון להגנה מאש לנכסים גובלי יער ולשטחים מיוערים"
+   - "Modern Forest מבצעת גם את העבודות" (בישראל: שורה בולטת, בצבע המותג)
+   - modernforest.global@gmail.com (בלי טלפון)
+   - שורה שמורה לאייקונים של הרשתות (‎@modernforest.global): המקום נשמר בפריסה, ובינתיים היא ריקה. היא תוצג רק כשהמייסד יודיע שהדפים פתוחים.
+   - שורה קטנה בתחתית. ישראל: "Modern Forest מבית א.א.י.נ.ך מסחר בע״מ · ח.פ. 516402872". בינלאומי: "Modern Forest" בלבד.
+   - גרסה טורקית: בלי אזכור של ישראל.
 
 ## Kling: הגדרות קבועות [אומת בתיעוד הרשמי, 18.12.2026]
 
@@ -60,18 +69,18 @@ Modern Forest מבצעת גם את העבודות.
 | 1-06 | 0:16.5 | אמא חוטפת אותה ורצה | – | שיא, דופק מהיר |
 | 1-07 | 0:21 | מהחלון האחורי: הבית בוער ומתרחק | ניצלנו. הבית – לא. | חיתוך לשקט. מנוע מרחוק, תו פסנתר אחד |
 | כרטיס | 0:26 | מסך שחור | לא האש שרפה לנו את הבית. **חוסר ההיערכות.** | שקט, ואז "היט" |
-| 1-09 | 0:29 | יערה הבוגרת בקו חיץ, בזריחה | היום אני מלמדת איך להציל את הבית. | המוטיב חוזר במלואו, כלי מיתר |
+| 1-09 | 0:29 | יערה הבוגרת בקו חיץ, בזריחה | היום, ב־Modern Forest, אני מלמדת איך להציל את הבית. | המוטיב חוזר במלואו, כלי מיתר |
 | S1 | 0:33 | ספוטים (גיצים) נכבים על קרקע נקייה | ספוטים (גיצים) שנוחתים על קרקע נקייה – נכבים. | פעימה |
 | S2 | 0:36 | האש מגיעה לקו החיץ ונחלשת | קו חיץ, חצר נקייה והרמת נוף מאטים את האש – וניתן להשתלט עליה. | פעימה, אקורד פתוח |
 | מחירון | 0:40 | גרפיקה | (מחירון) | "רייז" |
-| לוגו | 0:46 | יערה ← Modern Forest · CONTROLLING NATURE | – | חותמת סיום |
+| סיום | 0:46 | כרטיס סיום (ראו "סיום") | – | חותמת סיום |
 
 ## שוטים
 
 ### 1-02 · הנדנדה · 5 שניות (בשימוש 4.5) · דולי איטי פנימה · `@yaara` · **שוט הבדיקה**
 ```
 @yaara is the girl: keep her face, dark curly hair in a high ponytail with black sunglasses resting on top of her head, tanned skin, brown eyes, olive-green t-shirt and olive-green shorts exactly as in @yaara. The small stone house with the red clay tile roof and stone chimney from @yaara is her house.
-Golden hour deep in a pine forest. The yard around the stone house is neglected: knee-high dry yellow grass, a thick carpet of dry pine needles, a tall pile of firewood stacked directly against the stone wall, low pine branches hanging over the red tile roof. The girl sits on an old wooden swing hanging by ropes from a pine branch, swinging gently, smiling softly, her ponytail moving with the swing. Warm sunlight backlights her through the trunks, dust and pollen float in the light.
+Golden hour deep in a pine forest. The yard around the stone house is neglected: knee-high dry yellow grass, a thick carpet of dry pine needles, a tall pile of firewood stacked directly against the stone wall, low pine branches hanging over the red tile roof. The girl sits on an old wooden swing hanging by ropes from a pine branch, swinging gently. She never looks at the camera: she looks off to the side toward the forest, lost in her own world, with a small private smile, her ponytail moving with the swing. Warm sunlight backlights her through the trunks, dust and pollen float in the light.
 Camera: slow steady dolly-in from a medium-wide shot to a medium shot.
 [STYLE] [AVOID]
 ```
@@ -168,9 +177,9 @@ Camera: slow crane-up revealing the strip and the village behind it.
 | 2-09 | 0:26.5 | יערה בחלון, מהבהבת אל מגרש ריק | הם עברו לעיר רחוקה. כל לילה הבהבתי. אף אחד לא ענה. | שני תווים... ושקט |
 | כרטיס | 0:30.5 | מסך שחור | לא האש שרפה לה את הבית. **חוסר ההיערכות.** | "היט" |
 | S2 | 0:33.5 | האש נחלשת בקו החיץ | קו חיץ, חצר נקייה והרמת נוף מאטים את האש – וניתן להשתלט עליה. | מיתרים עולים |
-| 2-10 | 0:37 | יערה הבוגרת מהבהבת, וילדה בחלון עונה | היום אני עוברת מבית לבית. ובכל בית מוגן – מישהו עונה. | שני תווים, והתשובה: המוטיב נפתח במלואו |
+| 2-10 | 0:37 | יערה הבוגרת מהבהבת, וילדה בחלון עונה | היום, ב־Modern Forest, אני עוברת מבית לבית. ובכל בית מוגן – מישהו עונה. | שני תווים, והתשובה: המוטיב נפתח במלואו |
 | מחירון | 0:42 | גרפיקה | (מחירון) | "רייז" |
-| לוגו | 0:48 | יערה ← Modern Forest · CONTROLLING NATURE | – | חותמת סיום |
+| סיום | 0:48 | כרטיס סיום (ראו "סיום") | – | חותמת סיום |
 
 ההבהובים בפנס: Kling מייצר פנס דולק ויציב, ואת ההבהובים אני מייצר בעריכה, מסונכרנים לתווים.
 
