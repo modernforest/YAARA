@@ -375,21 +375,16 @@
    ]
   },
   {
-   "k": "phone",
-   "img": "assets/intro/cap/tr_5sim.jpg",
-   "crop": [
-    0,
-    0.06,
-    1,
-    0.78
-   ],
-   "pw": 0.7,
-   "cy": 0.39,
+   "k": "f",
+   "dir": "assets/intro/vz1",
+   "i0": 0,
+   "i1": 96,
    "beats": 6,
    "tr": "whip",
+   "mv": "push",
+   "amt": 0.07,
    "act": "product",
-   "a0": 6,
-   "a1": -6,
+   "amb": "fire_far",
    "text": [
     {
      "t": "line",
@@ -397,9 +392,7 @@
      "lines": [
       "Ve ateşin evlere nasıl ulaşacağını gösteriyorum"
      ],
-     "y": 0.83,
-     "atb": 0.4,
-     "size": 44
+     "atb": 0.4
     }
    ]
   },

@@ -103,7 +103,13 @@ def split_words(s):
                 out.append(cur.strip()); cur = ''
         if cur.strip(): out.append(cur.strip())
         return [w for w in out if w]
-    return s.split()
+    # a lone dash stays with the word before it, so it never opens a line (in RTL it would
+    # also land on the wrong side)
+    out = []
+    for w in s.split():
+        if w in ('–', '-', '—') and out: out[-1] += ' ' + w
+        else: out.append(w)
+    return out
 
 class Text:
     """kinetic text block. kind: 'line' (lower third), 'big' (slam), 'mid' (centre statement), 'kick' only"""
@@ -169,6 +175,11 @@ class Text:
             y += lh
         self.n = k
         self.box = (self.yc - tot / 2, self.yc + tot / 2)
+
+    def shift(self, dy):
+        if self.kpos: self.kpos = (self.kpos[0], self.kpos[1] + dy)
+        self.items = [(wd, x, y + dy, a + dy, b + dy, k) for wd, x, y, a, b, k in self.items]
+        self.box = (self.box[0] + dy, self.box[1] + dy); self.yc += dy
 
     def draw(self, frame, t):
         if t < self.t0 or t > self.t1: return
@@ -569,6 +580,17 @@ for s in shots:
         if 'endb' in d: e = s['T0'] + d['endb'] * BEAT
         tx = Text(d, a, e); tx.shot = s
         texts.append(tx)
+    # statements stacked in one shot: when a long translation wraps to more lines, push the
+    # next block down so they never overlap, then re-centre the group
+    mids = [tx for tx in texts if tx.shot is s and tx.kind == 'mid']
+    pushed = 0
+    for i in range(1, len(mids)):
+        need = mids[i - 1].box[1] + 22 - mids[i].box[0]
+        if need > 0:
+            for m in mids[i:]: m.shift(need)
+            pushed += need
+    if pushed:
+        for m in mids: m.shift(-pushed / 2)
 print(f'total {TOTAL:.2f}s  shots {len(shots)}  beats {TOTAL / BEAT:.1f}', file=sys.stderr)
 
 events = []

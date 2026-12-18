@@ -10,6 +10,7 @@ import json, sys, copy, subprocess
 
 LANGS = ['en', 'ar', 'de', 'el', 'es', 'fr', 'hr', 'it', 'ja', 'ka', 'ko', 'pt', 'ru', 'tr']
 EURO = {'es', 'pt', 'el', 'it', 'de', 'fr', 'hr'}
+SIM_EN = {'de', 'el', 'fr', 'hr', 'it', 'ko', 'tr'}
 WORKS = {'ru': 'Modern Forest выполняет и сами работы'}
 KICK = dict(en='Pricing', ar='الأسعار', de='Preise', el='Τιμές', es='Precios', fr='Tarifs', hr='Cijene',
             it='Prezzi', ja='料金', ka='ფასები', ko='요금', pt='Preços', ru='Цены', tr='Fiyatlar')
@@ -83,6 +84,13 @@ def build(l):
     for si, gi, n in ((14, 16, '01'), (15, 17, '02'), (19, 21, '03')):
         sh[si]['img'] = seg[gi]['img']
         T(sh[si])[0]['lines'] = [cap(gi)[1]]
+    # the app's fire-simulation screen is still English in these versions: show the 3D simulation
+    # footage instead of an English screenshot
+    if l in SIM_EN:
+        txt = T(sh[15])[0]; txt.pop('y', None); txt.pop('size', None)
+        sh[15] = {'k': 'f', 'dir': 'assets/intro/vz1', 'i0': 0, 'i1': 96, 'beats': sh[15]['beats'],
+                  'tr': sh[15].get('tr', 'whip'), 'mv': 'push', 'amt': 0.07, 'act': 'product',
+                  'amb': 'fire_far', 'text': [txt]}
     # 21 question card, 22 remember card
     a, b = split2(cap(23)[1])
     T(sh[21])[0]['lines'] = [a]; T(sh[21])[1]['lines'] = [b]
