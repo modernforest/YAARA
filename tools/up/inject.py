@@ -21,11 +21,11 @@ PVIS='\n'+open('/home/claude/up/patch_visit.js',encoding='utf8').read()
 PVAL='\ntry{window.__MFS=S}catch(_){}\n'+open('/home/claude/up/patch_value.js',encoding='utf8').read()
 HTS=json.load(open('/home/claude/up/hook_t.json',encoding='utf8'))
 SKEY={'en':'en','il':'ar','ma':'ar','sa':'ar','es':'es','pt':'pt','ka':'ka','ru':'ru','he':'he','ja':'ja','hr':'hr','ko':'ko','fr':'fr','tr':'tr','de':'de','it':'it','el':'el'}
-import sys as _s;_s.path.insert(0,'/home/claude/up/prem');from gen import prem as PREM
+import sys as _s;_s.path.insert(0,'/home/claude/up/prem');from gen import prem as PREM,pdf_hook as PDFHOOK
 def inject(h,v):
   if 'Modern Forest upgrade pack' in h: h=re.sub(r'/\* ===== Modern Forest upgrade pack v1 =====.*?/\* ===== end upgrade pack ===== \*/\n','',h,flags=re.S)
   if 'first-run hook' in h: h=re.sub(r'/\* ===== Modern Forest first-run hook v1 =====.*?/\* ===== end first-run hook ===== \*/\n','',h,flags=re.S)
-  pk=PATCH.replace('/* ===== end upgrade pack ===== */',P3D+PTH+PH2+PUI+PVAL+PVIS+PTD+(PYA if v=='he' else PBR.replace('@V@',v)+PREM(v))+'\n/* ===== end upgrade pack ===== */')
+  pk=PATCH.replace('/* ===== end upgrade pack ===== */',P3D+PTH+PH2+PUI+PVAL+PVIS+PTD+(PYA if v=='he' else PBR.replace('@V@',v))+PREM(v,h)+'\n/* ===== end upgrade pack ===== */')
   code=pk.replace('__STR__',json.dumps(STR[SKEY[v]],ensure_ascii=False)).replace("'__V__'",json.dumps(v))
   i=h.index('const S={');j=h.index('\n}\n</script>',i)
   code+=HOOK.replace('__HT__',json.dumps(HTS[SKEY[v]],ensure_ascii=False))
@@ -57,6 +57,7 @@ def inject(h,v):
   if 'mfxAlt' not in h and '/*mfxSup*/' in h:
     h=h.replace('/*mfxSup*/',"/*mfxAlt*/{const cs=mfxCons();if(cs.length){h(MFX.alt_t);[...new Set(cs.map(q=>q.kind))].forEach(k=>{y=wrapText(x,'• '+MFX['k_'+k]+': '+(mfxOpen()?MFX['s_'+k]:MFX.alt_teaser),R,y,w,32)});y+=10}}/*mfxSup*/",1)
   h=h.replace('c.height=3200;','c.height=6400;')
+  h=PDFHOOK(h,v)  # works block at the end of the PDF (he/il/ru)
   if v=='he':
     h=re.sub(r'<!--mfx3d-src-->.*?<!--/mfx3d-src-->','',h,flags=re.S)
     Y='/home/claude/yaara_real/'
