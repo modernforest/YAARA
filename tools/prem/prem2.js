@@ -10,7 +10,8 @@ const LS={get(k){try{return localStorage.getItem(k)||''}catch(_){return (window.
 const okMail=v=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(String(v||'').trim());
 const mailto=(s,b)=>'mailto:'+M+'?subject='+encodeURIComponent(s)+(b?'&body='+encodeURIComponent(b):'');
 function go(u){try{const w=window.open(u,'_blank');if(!w)location.href=u}catch(_){location.href=u}}
-const paid2=()=>LS.get('mf_paid2');
+const paid2=()=>LS.get('mf_paid2');const has2=k=>paid2().split(/[ ,]+/).includes(k);
+const PLAYM=(()=>{try{return typeof PLAY!=='undefined'&&!!PLAY}catch(_){return false}})();
 /* ---------- style ---------- */
 function css(){if($$('mf2css'))return;const s=el('style');s.id='mf2css';s.textContent=`
 .mf2{font-family:inherit;color:#eef6f0}.mf2 *{box-sizing:border-box}
@@ -79,10 +80,11 @@ function list(t,items,cls){const b=box(cls);if(t)b.appendChild(el('b','mf2-t',t)
 /* ---------- after payment ---------- */
 function afterPay(kind){const d=el('div','mf2-done mf2');d.dir=DIR;d.appendChild(el('div','mf2-h','✓ '+V.okh));d.appendChild(el('p','mf2-p',V.okl));
   const g=el('div','');g.style.cssText='display:grid;gap:8px;margin:10px 0';
-  if(kind==='visit')g.appendChild(list('📋 '+V.prep_h,V.sv_prep));
-  else{g.appendChild(el('div','mf2-p','📋 '+V.prep_h+':'));g.lastChild.style.fontWeight='900';E.S.forEach(s=>g.appendChild(list(s[0],s[1])));g.appendChild(box('mf2-gold','🚁 '+E.drone))}
+  const ks=String(kind).split(/[ ,]+/);
+  if(ks.includes('visit'))g.appendChild(list('📋 '+V.prep_h,V.sv_prep));
+  if(ks.includes('expert')||!ks.includes('visit')){g.appendChild(el('div','mf2-p','📋 '+V.prep_h+':'));g.lastChild.style.fontWeight='900';E.S.forEach(s=>g.appendChild(list(s[0],s[1])));g.appendChild(box('mf2-gold','🚁 '+E.drone))}
   d.appendChild(g);
-  if(WAU){const a=el('a','mf2-btn wa','💬 '+V.wa);a.href=WAU+'?text='+encodeURIComponent(APP+' · '+(kind==='visit'?X.vname:X.ename)+(S&&S.town?' · '+S.town:''));a.target='_blank';a.rel='noopener';d.appendChild(a)}
+  if(WAU){const a=el('a','mf2-btn wa','💬 '+V.wa);a.href=WAU+'?text='+encodeURIComponent(APP+' · '+ks.map(k=>k==='visit'?X.vname:X.ename).join(' + ')+(S&&S.town?' · '+S.town:''));a.target='_blank';a.rel='noopener';d.appendChild(a)}
   else d.appendChild(el('p','mf2-p',V.wasoon));
   return d}
 /* code entry: tiers = list of tiers this box can unlock */
@@ -92,11 +94,11 @@ function codeBox(tiers,onOk){const b=el('div','mf2-box mf2-code');b.appendChild(
   bt.onclick=async()=>{er.textContent='';m.classList.remove('bad');const mv=m.value.trim();if(!okMail(mv)){m.classList.add('bad');m.focus();return}
     const code=c.value.toUpperCase().replace(/[^A-F0-9]/g,'');let ok='';for(const t of tiers){if(code===(await pwCodeFor(mv,t)).replace('-','')){ok=t;break}}
     if(!ok){er.textContent=V.badcode;return}LS.set('mf_mail',mv);unlock(ok);onOk&&onOk(ok)};return b}
-function unlock(t){if(t==='expert'||t==='visit'){LS.set('mf_paid2',t);LS.set('mf_tier','full')}else LS.set('mf_tier',t);
+function unlock(t){if(t==='expert'||t==='visit'){const cur=paid2().split(/[ ,]+/).filter(Boolean);if(!cur.includes(t))cur.push(t);LS.set('mf_paid2',cur.join(' '));LS.set('mf_tier','full')}else LS.set('mf_tier',t);
   try{if(!$$('results').hidden&&S.ai)showResults(true)}catch(_){}try{refresh()}catch(_){}}
 /* ---------- expert report ---------- */
 function expert(){const {w}=modal('mfPremM','MODERN FOREST · '+X.ename.toUpperCase());
-  if(paid2()==='expert'){w.appendChild(afterPay('expert'));return}
+  if(has2('expert')){w.appendChild(afterPay('expert'));return}
   w.appendChild(el('h2','mf2-h',E.t));
   const pr=el('div','mf2-box mf2-gold');pr.appendChild(el('div','mf2-price',E.p));pr.appendChild(el('p','mf2-p','🎥 '+V.vid));const bg=el('p','mf2-note',V.big);bg.style.marginTop='6px';pr.appendChild(bg);w.appendChild(pr);
   w.appendChild(el('p','mf2-p',E.d));
@@ -109,7 +111,7 @@ function expert(){const {w}=modal('mfPremM','MODERN FOREST · '+X.ename.toUpperC
   w.appendChild(codeBox(['expert'],()=>expert()));w.appendChild(el('p','mf2-note',E.disc))}
 /* ---------- site visit form ---------- */
 function visit(){const {w}=modal('mfVisitM','MODERN FOREST · '+X.vname.toUpperCase());
-  if(paid2()==='visit'){w.appendChild(afterPay('visit'));return}
+  if(has2('visit')){w.appendChild(afterPay('visit'));return}
   w.appendChild(el('h2','mf2-h',V.sv_h));w.appendChild(el('p','mf2-p',V.sv_d));
   const pay=el('p','mf2-p','💳 '+E.pay);pay.style.cssText='font-weight:800;color:#3ee08a';w.appendChild(pay);
   const f=el('form','mf2-f');f.noValidate=true;w.appendChild(f);const F={};
@@ -141,6 +143,7 @@ function works(id,open){const W=C.W;if(!W)return null;const c=el('section','mf2-
   const a=el('a','mf2-btn','✉️ '+W.b);a.href=mailto(W.subj+(S&&S.town?' – '+S.town:''),W.body);a.dataset.mft='1';c.appendChild(a);return c}
 /* ---------- opening screen: 4 offers ---------- */
 function chooser(){const y=document.querySelector('#vMap > .yaara');const st=$$('steps');if(!y&&!st)return;if($$('mfChoose'))return;css();
+  if(PLAYM){if(!$$('mfWorksS')){const wk=works('mfWorksS',false);if(wk)(y?y.insertAdjacentElement('afterend',wk):st.insertAdjacentElement('beforebegin',wk))}return}
   const c=el('div','mf2-ch mf2');c.id='mfChoose';c.dir=DIR;
   const pd=paid2();if(pd)c.appendChild(afterPay(pd));
   c.appendChild(el('h2','',C.ST[0]));const g=el('div','mf2-g');c.appendChild(g);
@@ -154,6 +157,8 @@ function chooser(){const y=document.querySelector('#vMap > .yaara');const st=$$(
   const wk=works('mfWorksS',false);if(wk)c.insertAdjacentElement('afterend',wk)}
 /* ---------- paywall: fixed prices ---------- */
 function fixPw(R){const card=R&&R.querySelector('.pw');if(!card||card.dataset.mf2)return;card.dataset.mf2='1';css();const tier=pwTier();
+  /* Play: no prices and no buying; only the code box stays (all four tiers accepted) */
+  if(!PLAYM){
   const pi=card.querySelector('.pw-i');if(pi)pi.textContent=V.intro;
   if(tier==='basic'){const h=card.querySelector('h3');if(h)h.textContent=V.up}
   const old=card.querySelector('.pw-tiers');const fu=old&&old.querySelector('ul');const fname=(old&&old.querySelector('.pw-tn')||{}).textContent||X.fname;const fbtn=(old&&old.querySelector('[data-buy]')||{}).textContent||X.fname;
@@ -165,12 +170,13 @@ function fixPw(R){const card=R&&R.querySelector('.pw');if(!card||card.dataset.mf
   if(old)old.replaceWith(tw);else card.appendChild(tw);
   function buy(t,name){const mi=$$('pwMail');const m=mi&&mi.value.trim();if(!okMail(m)){if(mi){mi.style.outline='2px solid #ff6a6a';mi.focus();mi.scrollIntoView({block:'center'})}return}mi.style.outline='';LS.set('mf_mail',m);
     go(mailto(APP+' – '+name+' – '+P[t],name+' · '+P[t]+'\n'+V.f_town+': '+(S.town||'')+'\n'+V.f_mail+': '+m+'\n'))}
+  }
   const ok=$$('pwOk');if(ok)ok.onclick=async()=>{const mi=$$('pwMail'),m=mi&&mi.value.trim(),msg=$$('pwMsg');if(!okMail(m)){mi&&mi.focus();return}
     const c=($$('pwCode').value||'').toUpperCase().replace(/[^A-F0-9]/g,'');let got='';for(const t of ['full','basic','expert','visit'])if(c===(await pwCodeFor(m,t)).replace('-','')){got=t;break}
     if(got){LS.set('mf_mail',m);unlock(got)}else if(msg)msg.textContent=V.badcode}}
 /* ---------- results: expert + visit + works ---------- */
 function resultsCards(){const R=$$('results');const bd=R&&!R.hidden&&R.querySelector('.sheet .bd');if(!bd)return;
-  if(!$$('mfPrem')){const c=el('div','mf2-card mf2');c.id='mfPrem';c.dir=DIR;const pd=paid2();
+  if(!$$('mfPrem')&&!(PLAYM&&!paid2())){const c=el('div','mf2-card mf2');c.id='mfPrem';c.dir=DIR;const pd=paid2();
     if(pd)c.appendChild(afterPay(pd));
     else{c.appendChild(el('div','mf2-tag','✦ MODERN FOREST · EXPERT ✦'));const h=el('div','mf2-h',E.t);h.style.cssText='font-size:19px;margin:6px 0 2px';c.appendChild(h);
       c.appendChild(el('div','mf2-price',E.p));c.appendChild(el('p','mf2-p','🎥 '+V.vid));const d=el('p','mf2-p',E.d);d.style.cssText='opacity:.9;margin-top:6px';c.appendChild(d);
@@ -184,8 +190,8 @@ function refresh(){['mfChoose','mfWorksS','mfPrem','mfWorksR'].forEach(i=>{const
 try{if(typeof paywall==='function'){const PW0=paywall;paywall=function(R){const r=PW0.apply(this,arguments);try{fixPw(R)}catch(e){console.warn(e)}return r}}}catch(e){console.warn(e)}
 /* PDF: summary tier = no budget phases; Israel = works block at the end */
 try{if(typeof mfxCapture==='function'){const CAP=mfxCapture;mfxCapture=async function(){const a=S.ai,basic=pwTier()==='basic';let c;
-  if(basic&&a){S.ai=Object.assign({},a,{milestones:[],totalCost:''})}
-  try{c=await CAP.apply(this,arguments)}finally{S.ai=a}
+  if(basic&&a){S.ai=Object.assign({},a,{milestones:[],totalCost:''})}window.__mfSumH=basic?V.bname:'';
+  try{c=await CAP.apply(this,arguments)}finally{S.ai=a;window.__mfSumH=''}
   if(!c||!C.W)return c;return pdfWorks(c)}}}catch(e){console.warn(e)}
 function pdfWorks(c){const W=c.width,L=C.W,pad=50,w=W-2*pad,R=C.rtl?W-pad:pad;const t=document.createElement('canvas').getContext('2d');
   const font=(wt,sz)=>wt+' '+sz+'px Heebo,Arial,sans-serif';

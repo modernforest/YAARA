@@ -1,0 +1,73 @@
+# Water principle on screen and in the PDF (18.12.2026, decision of the founder):
+# water matters, but it is a question of priorities. A perimeter water network is very expensive, so it comes after
+# fuel breaks, thinning, felling and canopy raising. The remaining budget decides where a hydrant or a filling pad is
+# most urgent (functional continuity). Fire engines bring their own water: with all other preparation done the fire
+# spreads slowly, they refill less often and fast refilling is not needed.
+# Called from inject.py after prompt_q: h = water_fix.apply(h, v). Idempotent (old sentences are replaced once).
+EN1='Firefighting water matters, but it is a question of priorities: a perimeter water network is very expensive, so it comes after the fuel breaks, thinning, felling and canopy raising. With the budget that is left, decide where a hydrant or a fire-engine filling pad is most urgent, to keep functional continuity. Fire engines bring their own water: when all the preparation except the water network is done, the fire spreads slowly, they refill less often and fast refilling is not needed'
+EN2='Firefighting water comes after the fuel breaks, thinning, felling and canopy raising; a perimeter water network is very expensive, so with the remaining budget a hydrant or filling pad goes where it is most urgent'
+D={
+'en':[('Firefighting water is very urgent and most important: without functional continuity of the water supply there is no firefighting capability',EN1),
+      ('Firefighting water is very urgent and comes right after the fuel breaks; a water network is expensive, so it is the last milestone',EN2)],
+'he':[('מים לכיבוי הם דחופים מאוד וחשובים ביותר: בלי רציפות תפקודית של אספקת המים אין יכולת כיבוי',
+       'מים לכיבוי חשובים, אבל זו שאלה של סדר עדיפויות: רשת מים היקפית יקרה מאוד, ולכן היא באה אחרי קווי החיץ, הדילול, הכריתה והרמת הנוף. לפי התקציב שנשאר מחליטים איפה הכי דחוף להציב ברז כיבוי או רחבת כיבוי, כדי לשמור על רצף תפקודי. הכבאיות מגיעות עם מים משלהן: כשבוצעו כל ההכנות חוץ מרשת המים, האש מתפשטת לאט, צריך למלא מים פחות פעמים, ואין צורך במילוי מהיר'),
+      ('מים לכיבוי – דחופים מאוד, ונכנסים אחרי קווי החיץ; רשת מים יקרה, ולכן היא אבן הדרך האחרונה',
+       'מים לכיבוי – אחרי קווי החיץ, הדילול, הכריתה והרמת הנוף; רשת מים היקפית יקרה מאוד, ולכן לפי התקציב שנשאר מציבים ברז כיבוי או רחבת כיבוי היכן שהכי דחוף'),
+      ('מים לכיבוי דחופים מאוד, אבל הם לא ראשונים: הם נכנסים אחרי קווי החיץ.',
+       'מים לכיבוי חשובים, אבל זו שאלה של סדר עדיפויות: רשת מים היקפית יקרה מאוד, ולכן היא באה אחרי קווי החיץ, הדילול, הכריתה והרמת הנוף, ולפי התקציב שנשאר מציבים ברז כיבוי או רחבת כיבוי היכן שהכי דחוף.')],
+'ar':[('مياه الإطفاء عاجلة جدًا والأهم على الإطلاق: بدون استمرارية وظيفية لإمدادات المياه لا توجد قدرة على الإطفاء',
+       'مياه الإطفاء مهمة، لكنها مسألة أولويات: شبكة المياه المحيطية مكلفة جدًا، لذلك تأتي بعد خطوط العزل والتخفيف والقطع ورفع التاج. وبحسب الميزانية المتبقية يُقرَّر أين يكون وضع حنفية إطفاء أو ساحة تعبئة لسيارات الإطفاء أكثر إلحاحًا، للحفاظ على الاستمرارية الوظيفية. سيارات الإطفاء تصل ومعها مياهها: إذا نُفِّذت كل التحضيرات ما عدا شبكة المياه، تنتشر النار ببطء، وتحتاج إلى التعبئة مرات أقل، ولا حاجة إلى تعبئة سريعة'),
+      ('مياه الإطفاء عاجلة جدًا وتأتي مباشرة بعد خطوط العزل؛ شبكة المياه مكلفة، لذلك هي المرحلة الأخيرة',
+       'مياه الإطفاء تأتي بعد خطوط العزل والتخفيف والقطع ورفع التاج؛ شبكة المياه المحيطية مكلفة جدًا، لذلك تُوضع بالميزانية المتبقية حنفية أو ساحة تعبئة حيث الحاجة أكثر إلحاحًا')],
+'es':[('El agua para la extinción es muy urgente y lo más importante: sin continuidad funcional del suministro de agua no hay capacidad de extinción',
+       'El agua para la extinción es importante, pero es una cuestión de prioridades: una red perimetral de agua es muy cara, por eso va después de las franjas, el aclareo, la tala y la poda en altura. Con el presupuesto que quede se decide dónde es más urgente un hidrante o una plataforma de carga para los camiones, para mantener la continuidad funcional. Los camiones de bomberos llegan con su propia agua: si se ha hecho toda la preparación salvo la red de agua, el fuego avanza despacio, hay que recargar menos veces y no hace falta una recarga rápida'),
+      ('El agua para extinción es muy urgente y va justo después de las franjas; la red de agua es cara, por eso es el último hito',
+       'El agua para extinción va después de las franjas, el aclareo, la tala y la poda en altura; la red perimetral es muy cara, así que con el presupuesto restante se coloca un hidrante o una plataforma de carga donde sea más urgente')],
+'pt':[('A água para o combate é muito urgente e o mais importante: sem continuidade funcional do abastecimento de água não há capacidade de combate',
+       'A água para o combate é importante, mas é uma questão de prioridades: uma rede de água perimetral é muito cara, por isso vem depois das faixas, do desbaste, do abate e da desramação. Com o orçamento que sobrar decide-se onde é mais urgente colocar um marco de água ou uma plataforma de abastecimento, para manter a continuidade funcional. Os veículos de bombeiros chegam com a sua própria água: se toda a preparação, exceto a rede de água, estiver feita, o fogo propaga-se devagar, é preciso reabastecer menos vezes e não é necessário um abastecimento rápido'),
+      ('A água para combate é muito urgente e vem logo a seguir às faixas; a rede de água é cara, por isso é o último marco',
+       'A água para combate vem depois das faixas, do desbaste, do abate e da desramação; a rede perimetral é muito cara, por isso, com o orçamento restante, coloca-se um marco de água ou uma plataforma de abastecimento onde for mais urgente')],
+'ka':[('ხანძრის ჩასაქრობი წყალი ძალიან გადაუდებელი და უმნიშვნელოვანესია: წყალმომარაგების ფუნქციური უწყვეტობის გარეშე ხანძრის ჩაქრობა შეუძლებელია',
+       'ხანძრის ჩასაქრობი წყალი მნიშვნელოვანია, მაგრამ ეს პრიორიტეტების საკითხია: პერიმეტრული წყალსადენი ქსელი ძალიან ძვირია, ამიტომ ის სახანძრო ზოლების, გამოხშირვის, მოჭრისა და ვარჯის აწევის შემდეგ მოდის. დარჩენილი ბიუჯეტით წყვეტენ, სად არის ყველაზე გადაუდებელი სახანძრო ჰიდრანტის ან სახანძრო მანქანების შევსების მოედნის მოწყობა, ფუნქციური უწყვეტობის შესანარჩუნებლად. სახანძრო მანქანებს საკუთარი წყალი მოაქვთ: თუ წყალსადენის გარდა ყველა მომზადება შესრულებულია, ცეცხლი ნელა ვრცელდება, შევსება უფრო იშვიათად სჭირდებათ და სწრაფი შევსება საჭირო არ არის')],
+'ru':[('Вода для пожаротушения – очень срочно и важнее всего: без функциональной непрерывности водоснабжения тушить пожар невозможно',
+       'Вода для пожаротушения важна, но это вопрос приоритетов: периметральная водопроводная сеть очень дорогая, поэтому она идёт после противопожарных разрывов, прореживания, вырубки и подъёма кроны. С оставшимся бюджетом решают, где срочнее всего поставить пожарный гидрант или площадку для заправки пожарных машин, чтобы сохранить функциональную непрерывность. Пожарные машины приезжают со своей водой: если выполнена вся подготовка, кроме водопроводной сети, огонь распространяется медленно, заправляться приходится реже и быстрая заправка не нужна'),
+      ('Вода для пожаротушения очень срочна и идёт сразу после разрывов; водопроводная сеть дорогая, поэтому это последний этап',
+       'Вода для пожаротушения идёт после разрывов, прореживания, вырубки и подъёма кроны; периметральная сеть очень дорогая, поэтому на оставшийся бюджет гидрант или площадку для заправки ставят там, где это срочнее всего')],
+'ja':[('消防水利は非常に緊急で最も重要です。給水が途切れずに機能しなければ、消火活動はできません。',
+       '消防水利は大切ですが、優先順位の問題です。外周の水道網は非常に高額なため、防火帯・間伐・伐採・枝打ちの後に行います。残った予算で、機能の連続性を保つために消火栓や消防車の給水場所をどこに置くのが最も急ぐかを決めます。消防車は自分の水を積んで来ます。水道網以外の準備がすべて済んでいれば、火の広がりは遅く、給水の回数は減り、急いで給水する必要もありません。'),
+      ('消防水利は非常に緊急で、防火帯のすぐ後に続きます。水道網は費用が高いため、最後のマイルストーンです。',
+       '消防水利は防火帯・間伐・伐採・枝打ちの後に続きます。外周の水道網は非常に高額なため、残った予算で最も急ぐ場所に消火栓や給水場所を設けます。')],
+'el':[('Το νερό πυρόσβεσης είναι πολύ επείγον και εξαιρετικά σημαντικό: χωρίς λειτουργική συνέχεια της παροχής νερού δεν υπάρχει δυνατότητα πυρόσβεσης',
+       'Το νερό πυρόσβεσης είναι σημαντικό, αλλά είναι θέμα προτεραιοτήτων: ένα περιμετρικό δίκτυο νερού είναι πολύ ακριβό, γι’ αυτό έρχεται μετά τις αντιπυρικές ζώνες, την αραίωση, την υλοτομία και το κλάδεμα των κατώτερων κλαδιών. Με τον προϋπολογισμό που απομένει αποφασίζεται πού είναι πιο επείγον να μπει πυροσβεστικός κρουνός ή χώρος υδροληψίας, ώστε να διατηρηθεί η λειτουργική συνέχεια. Τα πυροσβεστικά οχήματα φέρνουν το δικό τους νερό: αν έχει γίνει όλη η προετοιμασία εκτός από το δίκτυο νερού, η φωτιά εξαπλώνεται αργά, χρειάζονται λιγότερους ανεφοδιασμούς και δεν χρειάζεται γρήγορος ανεφοδιασμός'),
+      ('Το νερό πυρόσβεσης είναι πολύ επείγον και έρχεται αμέσως μετά τις αντιπυρικές ζώνες· το δίκτυο νερού είναι ακριβό, γι’ αυτό είναι το τελευταίο ορόσημο',
+       'Το νερό πυρόσβεσης έρχεται μετά τις αντιπυρικές ζώνες, την αραίωση, την υλοτομία και το κλάδεμα· το περιμετρικό δίκτυο είναι πολύ ακριβό, γι’ αυτό με τον προϋπολογισμό που απομένει μπαίνει κρουνός ή χώρος υδροληψίας εκεί όπου είναι πιο επείγον')],
+'it':[('L’acqua antincendio è molto urgente e importantissima: senza continuità di funzionamento dell’approvvigionamento idrico non c’è capacità di spegnimento',
+       'L’acqua antincendio è importante, ma è una questione di priorità: una rete idrica perimetrale costa moltissimo, quindi viene dopo le fasce tagliafuoco, il diradamento, il taglio e la spalcatura. Con il budget rimasto si decide dove è più urgente un idrante o una piazzola di rifornimento, per mantenere la continuità di funzionamento. I mezzi antincendio arrivano con la propria acqua: se tutta la preparazione, tranne la rete idrica, è stata fatta, il fuoco si propaga lentamente, servono meno rifornimenti e non occorre un rifornimento rapido'),
+      ('L’acqua antincendio è molto urgente e viene subito dopo le fasce tagliafuoco; una rete idrica è costosa, quindi è l’ultima tappa',
+       'L’acqua antincendio viene dopo le fasce tagliafuoco, il diradamento, il taglio e la spalcatura; la rete perimetrale costa moltissimo, quindi con il budget rimasto si mette un idrante o una piazzola di rifornimento dove è più urgente')],
+'de':[('Löschwasser ist sehr dringend und äußerst wichtig: Ohne funktionierende, durchgehende Wasserversorgung gibt es keine Löschfähigkeit',
+       'Löschwasser ist wichtig, aber es ist eine Frage der Reihenfolge: Ein Ringnetz für Löschwasser ist sehr teuer, deshalb kommt es nach den Schutzstreifen, dem Auslichten, der Fällung und dem Aufasten. Mit dem verbleibenden Budget wird entschieden, wo ein Hydrant oder eine Löschwasser-Entnahmestelle am dringendsten ist, damit die Versorgung funktionsfähig bleibt. Die Löschfahrzeuge bringen ihr eigenes Wasser mit: Ist alles außer dem Wassernetz vorbereitet, breitet sich das Feuer langsam aus, sie müssen seltener nachfüllen, und schnelles Nachfüllen ist nicht nötig'),
+      ('Löschwasser ist sehr dringend und kommt direkt nach den Schutzstreifen; ein Wassernetz ist teuer, daher ist es der letzte Meilenstein',
+       'Löschwasser kommt nach den Schutzstreifen, dem Auslichten, der Fällung und dem Aufasten; ein Ringnetz ist sehr teuer, daher kommt mit dem verbleibenden Budget ein Hydrant oder eine Entnahmestelle dorthin, wo sie am dringendsten ist')],
+'tr':[('Yangın suyu çok acil ve son derece önemlidir: su temininin kesintisiz çalışması olmadan söndürme kapasitesi olmaz',
+       'Yangın suyu önemlidir, ama bu bir öncelik meselesidir: çevre su şebekesi çok pahalıdır, bu yüzden yangın şeritlerinden, seyreltmeden, kesimden ve dal budamadan sonra gelir. Kalan bütçeyle, işlevsel sürekliliği korumak için yangın hidrantının ya da itfaiye dolum alanının en acil nereye konacağına karar verilir. İtfaiye araçları kendi sularıyla gelir: su şebekesi dışındaki tüm hazırlıklar yapılmışsa yangın yavaş yayılır, daha az dolum gerekir ve hızlı dolum gerekmez'),
+      ('Yangın suyu çok acildir ve yangın şeritlerinden hemen sonra gelir; su şebekesi pahalıdır, bu yüzden son kilometre taşıdır',
+       'Yangın suyu yangın şeritlerinden, seyreltmeden, kesimden ve dal budamadan sonra gelir; çevre şebekesi çok pahalıdır, bu yüzden kalan bütçeyle hidrant ya da dolum alanı en acil olduğu yere konur')],
+'fr':[('L’eau de défense incendie est très urgente et essentielle : sans continuité de l’alimentation en eau, il n’y a pas de capacité de lutte',
+       'L’eau de défense incendie est importante, mais c’est une question de priorités : un réseau d’eau périmétral coûte très cher, il vient donc après les coupures de combustible, l’éclaircie, l’abattage et l’élagage. Avec le budget restant, on décide où un poteau incendie ou une aire de remplissage est le plus urgent, pour garder la continuité de fonctionnement. Les engins arrivent avec leur propre eau : si toute la préparation, sauf le réseau d’eau, est faite, le feu progresse lentement, il faut remplir moins souvent et un remplissage rapide n’est pas nécessaire'),
+      ('L’eau de défense incendie est très urgente et vient juste après les coupures de combustible ; un réseau d’eau coûte cher, c’est donc le dernier jalon',
+       'L’eau de défense incendie vient après les coupures de combustible, l’éclaircie, l’abattage et l’élagage ; le réseau périmétral coûte très cher, donc avec le budget restant on place un poteau incendie ou une aire de remplissage là où c’est le plus urgent')],
+'ko':[('소방용수는 매우 긴급하고 중요합니다: 물 공급이 끊기지 않고 작동하지 않으면 진화 능력이 없습니다',
+       '소방용수는 중요하지만 우선순위의 문제입니다: 외곽 상수도망은 비용이 매우 크므로 방화대, 솎아베기, 벌채, 가지치기 다음에 합니다. 남은 예산으로 기능의 연속성을 지키기 위해 소화전이나 소방차 급수장을 어디에 두는 것이 가장 시급한지 정합니다. 소방차는 자체 물을 싣고 옵니다: 상수도망을 뺀 나머지 준비가 모두 끝나 있으면 불이 천천히 번지고, 급수 횟수가 줄며, 빠른 급수도 필요 없습니다')],
+'hr':[('Voda za gašenje je vrlo hitna i iznimno važna: bez neprekinute opskrbe vodom nema mogućnosti gašenja',
+       'Voda za gašenje je važna, ali to je pitanje prioriteta: obodna vodovodna mreža vrlo je skupa, pa dolazi nakon protupožarnih pojaseva, prorjeđivanja, sječe i podkresivanja. S proračunom koji preostane odlučuje se gdje je najhitnije postaviti hidrant ili plato za punjenje vatrogasnih vozila, kako bi se očuvao kontinuitet rada. Vatrogasna vozila dolaze sa svojom vodom: ako je sva priprema osim vodovodne mreže obavljena, vatra se širi sporo, puniti treba rjeđe i brzo punjenje nije potrebno'),
+      ('Voda za gašenje je vrlo hitna i dolazi odmah nakon pojaseva; vodovod je skup pa je zadnja prekretnica',
+       'Voda za gašenje dolazi nakon pojaseva, prorjeđivanja, sječe i podkresivanja; obodna mreža je vrlo skupa, pa se s preostalim proračunom hidrant ili plato za punjenje postavlja gdje je najhitnije')],
+}
+LANG={'il':'ar','ma':'ar','sa':'ar'}
+def apply(h,v):
+  n=0
+  for l in {LANG.get(v,v),'en'}:
+    for a,b in D.get(l,[]):
+      if a in h: n+=h.count(a);h=h.replace(a,b)
+  return h

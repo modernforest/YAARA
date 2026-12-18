@@ -1,5 +1,5 @@
 /* Modern Forest app cache: network first (4 s), cache fallback; old caches removed on activate */
-const C='yaara-v42',PRE=["./","./index.html","./icon-192.png","./icon-512.png"];
+const C='yaara-v43',PRE=["./","./index.html","./icon-192.png","./icon-512.png"];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(PRE)).catch(()=>{}))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==C).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||r.headers.has('range'))return;const u=new URL(r.url);if(u.origin!==location.origin||/\.mp4$/.test(u.pathname))return;

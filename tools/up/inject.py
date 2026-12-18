@@ -20,7 +20,7 @@ PBR='\n'+open('/home/claude/up/patch_brand.js',encoding='utf8').read()
 PVIS='\n'+open('/home/claude/up/patch_visit.js',encoding='utf8').read()
 PLV2='\n'+open('/home/claude/up/patch_lv2.js',encoding='utf8').read()
 PKEEP='\n'+open('/home/claude/up/patch_keep.js',encoding='utf8').read()
-import sys;sys.path.insert(0,'/home/claude/up');import fix_1812,prompt_q
+import sys;sys.path.insert(0,'/home/claude/up');import fix_1812,prompt_q,water_fix
 PVAL='\ntry{window.__MFS=S}catch(_){}\n'+open('/home/claude/up/patch_value.js',encoding='utf8').read()
 HTS=json.load(open('/home/claude/up/hook_t.json',encoding='utf8'))
 SKEY={'en':'en','il':'ar','ma':'ar','sa':'ar','es':'es','pt':'pt','ka':'ka','ru':'ru','he':'he','ja':'ja','hr':'hr','ko':'ko','fr':'fr','tr':'tr','de':'de','it':'it','el':'el'}
@@ -47,7 +47,7 @@ def inject(h,v):
     a='7) שאלות רק על מידע חסר שישנה המלצה.';b=a+' 8) הצד החשוף ביותר של היישוב (dangerSide): הכיוון שממנו שריפה צפויה להגיע – לפי שיפוע, רציפות היער והרוח האופיינית בעונת השריפות באזור; אם לא ברור – כתוב זאת ב-why.'
   else:
     a='7) questions only about missing information that would change a recommendation.';b=a+' 8) the most exposed side of the community (dangerSide): the direction a wildfire would most likely come from – by slope, forest continuity and the typical fire-season wind in this region; if unclear, say so in why.'
-  if 'dangerSide' not in h:
+  if '"dangerSide":{"dir"' not in h:
     assert h.count(a)==1,(v,'task');h=h.replace(a,b)
     q='"questions":["..."]';assert h.count(q)==1,(v,'json',h.count(q))
     h=h.replace(q,q+',"dangerSide":{"dir":"N|NE|E|SE|S|SW|W|NW","why":"one sentence"}')
@@ -58,7 +58,7 @@ def inject(h,v):
   a3="x.font='400 20px Heebo,sans-serif';x.fillStyle='#5a6b62';"
   if 'mfxSup' not in h and a3 in h:
     h=h.replace(a3,"/*mfxSup*/h(MFX.sup_t);y=wrapText(x,MFX.sup+(['il','ru','he'].includes(MFV)?'':' '+MFX.sup_ab),R,y,w,32);y=wrapText(x,MFX.sup_c,R,y,w,32)+10;"+a3,1)
-  if 'constraints' not in h:
+  if '"constraints":[{"kind"' not in h:
     if v=='he':
       a4=' 8) הצד החשוף ביותר';b4=' 9) מקומות שבהם הדרישה הרגילה כנראה לא ניתנת לביצוע (constraints), רק מהסוגים: narrowRoad – לא ניתן לסלול דרך היקפית ברוחב 6 מ׳ (מצוק, שיפוע, מבנים, בעלות) וניתן רק 3–4 מ׳ או פחות; noWater – לא ניתן להניח רשת מים היקפית; highDanger – יער צפוף מאוד עם סכנה חמורה. לכל אחד x,y ונימוק קצר. אל תציע פתרון לאלה.'+a4
     else:
@@ -76,5 +76,14 @@ def inject(h,v):
     blk='<!--mfx3d-src--><script type="text/plain" id="mfx_src_sim">'+SIMJS+'</script><script type="text/plain" id="mfx_src_film">'+FILMJS+'</script><script type="text/plain" id="mfx_src_vill">'+VILLJS+'</script><script type="text/plain" id="mfx_src_hook2">'+HOOK2+'</script><!--/mfx3d-src-->'
     k=h.index('const S={');h=h[:k]+'window.__YAIMG='+im+';'+h[k:] if 'window.__YAIMG=' not in h else re.sub(r'window\.__YAIMG=\{.*?\};',lambda m:'window.__YAIMG='+im+';',h,count=1,flags=re.S)
     i=h.rindex('</body>');h=h[:i]+blk+h[i:]
+  # summary PDF: summary-tier heading, and no "no budget" heading when milestones are empty
+  k=h.find('async function saveReport')
+  if k>0 and '__mfSumH' not in h[k:k+20000]:
+    seg=h[k:k+20000]
+    seg,n1=re.subn(r'h\((("|\')[^"\'\n]{3,80}\2)\);\(a\.actions\|\|\[\]\)\.forEach',lambda m:'h(window.__mfSumH||'+m.group(1)+');(a.actions||[]).forEach',seg,count=1)
+    seg,n2=re.subn(r'(?<![\w.])h\((("|\')[^"\'\n]{3,90}\2)\);\(a\.milestones\|\|\[\]\)\.forEach',lambda m:'if((a.milestones||[]).length)h('+m.group(1)+');(a.milestones||[]).forEach',seg,count=1)
+    assert n1==1 and n2==1,(v,'sumH',n1,n2)
+    h=h[:k]+seg+h[k+20000:]
   h=prompt_q.apply(h,v)
+  h=water_fix.apply(h,v)
   return h
