@@ -69,8 +69,9 @@ def main():
         return
     before, _ = remaining()
     est = PRICE[res] * dur
-    if before < est:
-        sys.exit(f"NEED MORE UNITS: remaining {before}, shot needs {est}")
+    RESERVE = 120  # kept aside for film 3 (founder's request, 18.12.2026)
+    if before - est < RESERVE and "--use-reserve" not in a:
+        sys.exit(f"NEED MORE UNITS: remaining {before}, shot needs {est}, reserve {RESERVE}")
     r = req("POST", "/omni-video/kling-4.0", body)
     if r.get("code") != 0:
         sys.exit(f"submit failed: {r}")

@@ -25,6 +25,11 @@ _fc = {}
 def font(sz, w='ExtraBold', path=None, idx=None):
     p = path or FONT; key = (p, sz, w, idx)
     if key in _fc: return _fc[key]
+    if not os.path.exists(p):   # fallback: static instances shipped in assets/fonts (OFL)
+        fam = 'Montserrat' if 'ontserrat' in p else 'OpenSans'
+        q = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets/fonts', f'{fam}-{w}.ttf')
+        if os.path.exists(q):
+            f = ImageFont.truetype(q, sz); _fc[key] = f; return f
     f = ImageFont.truetype(p, sz, index=FIDX if idx is None and p == FONT else (idx or 0))
     if p.endswith('].ttf'):
         try: f.set_variation_by_name(w)
@@ -239,10 +244,14 @@ def src_frames(sh, n):
             yield cache[j]
     elif k == 'v':
         cw = int(1080 * 9 / 16 / 2) * 2
-        x = int(min(max(sh['cx'] - cw / 2, 0), 1920 - cw))
         sp = sh.get('speed', 1.0)
+        if sh.get('vert'):   # native 9:16 source (Kling 1080x1920)
+            vf = f'setpts=PTS/{sp},fps={FPS},scale={W}:{H}:flags=lanczos'
+        else:
+            x = int(min(max(sh['cx'] - cw / 2, 0), 1920 - cw))
+            vf = f'setpts=PTS/{sp},fps={FPS},crop={cw}:1080:{x}:0,scale={W}:{H}:flags=lanczos'
         cmd = ['ffmpeg', '-v', 'error', '-ss', str(sh['t0']), '-i', sh['src'], '-t', str(n / FPS * sp + 0.3),
-               '-vf', f'setpts=PTS/{sp},fps={FPS},crop={cw}:1080:{x}:0,scale={W}:{H}:flags=lanczos', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-']
+               '-vf', vf, '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-']
         p = subprocess.Popen(cmd, stdout=subprocess.PIPE)
         last = None
         for i in range(n):
@@ -454,7 +463,9 @@ def gen_endcard(sh, n):
     card = Image.fromarray(bg.astype(np.uint8)[..., ::-1]).convert('RGBA')
     T = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(T)
     lg = Image.open('assets/logo/mf_white.png').convert('RGBA'); lw = 600; lh = int(lg.height * lw / lg.width)
-    lg = lg.resize((lw, lh), Image.LANCZOS); cy = int(H * 0.47); ly = cy - lh + 40
+    xtra = any(sh.get(k) for k in ('tag', 'works', 'email', 'legal'))
+    if xtra: lw = 520; lh = int(lg.height * lw / lg.width)
+    lg = lg.resize((lw, lh), Image.LANCZOS); cy = int(H * (0.36 if xtra else 0.47)); ly = cy - lh + 40
     T.alpha_composite(lg, ((W - lw) // 2, ly))
     sub = 'CONTROLLING NATURE'; w2 = tw(d, sub, FL, 9)
     bx0, bx1 = (W - w2) / 2 - 24, (W + w2) / 2 + 24; by0, by1 = ly + lh + 34, ly + lh + 98
@@ -462,6 +473,35 @@ def gen_endcard(sh, n):
     ds.rectangle([bx0, by0, bx1, by1], outline=(255, 140, 40, 255), width=4)
     dtext(ds, (W - w2) / 2, by0 + 12, sub, FL, 9, (255, 165, 60, 255))
     glowT = T.filter(ImageFilter.GaussianBlur(14)); glowS = S.filter(ImageFilter.GaussianBlur(12))
+    # extra lines under the stamp: tagline, works line (accent), email, reserved social row, legal line
+    X = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dx = ImageDraw.Draw(X)
+    def cline(y, txt, f, fill):
+        dr = 'rtl' if is_rtl_word(txt) else 'ltr'
+        w_ = dx.textlength(txt, font=f, direction=dr); dx.text(((W - w_) / 2, y), txt, font=f, fill=fill, direction=dr)
+    def wrap(txt, f, maxw):
+        if '|' in txt: return [x.strip() for x in txt.split('|')]
+        out, cur = [], ''
+        for w_ in txt.split():
+            t2 = (cur + ' ' + w_).strip()
+            if dx.textlength(t2, font=f, direction='rtl' if is_rtl_word(t2) else 'ltr') > maxw and cur: out.append(cur); cur = w_
+            else: cur = t2
+        return out + ([cur] if cur else [])
+    y = by1 + 44
+    if sh.get('tag'):
+        ft = font(31, 'SemiBold')
+        for ln in wrap(sh['tag'], ft, W - 110): cline(y, ln, ft, (236, 230, 216, 255)); y += 44
+        y += 18
+    if sh.get('works'):
+        fw = font(40 if sh.get('works_big') else 32, 'ExtraBold')
+        for ln in wrap(sh['works'], fw, W - 90): cline(y, ln, fw, (255, 176, 70, 255) if sh.get('works_big') else (236, 230, 216, 255)); y += 54
+        y += 22
+    if sh.get('email'):
+        cline(y, sh['email'], font(30, 'SemiBold', FONT_LAT), (255, 250, 240, 255)); y += 50
+    y += 70   # reserved: social icons row (@modernforest.global) - left empty until the pages are live
+    if sh.get('legal'):
+        fl_ = font(21, 'Regular')
+        cline(H - 70, sh['legal'].replace('״', '"'), fl_, (180, 176, 166, 220))
+    xt0 = sh.get("stamp", 0.9) + 0.35
     stamp = sh.get('stamp', 0.9)
     for i in range(n):
         t = i / FPS
@@ -478,6 +518,8 @@ def gen_endcard(sh, n):
             tmp.alpha_composite(S2.crop((max(0, -ox), max(0, -oy), max(0, -ox) + W, max(0, -oy) + H)), (max(0, ox), max(0, oy)))
             g2 = glowS.copy(); g2.putalpha(g2.getchannel('A').point(lambda v, k=us: int(v * 0.9 * k))); fr.alpha_composite(g2)
             tmp.putalpha(tmp.getchannel('A').point(lambda v, k=us: int(v * k))); fr.alpha_composite(tmp)
+        if xtra and t >= xt0:
+            ux = min(1.0, (t - xt0) / 0.5); x2 = X.copy(); x2.putalpha(x2.getchannel('A').point(lambda v, k=ux: int(v * k))); fr.alpha_composite(x2)
         f = np.asarray(fr.convert('RGB'))[..., ::-1].copy()
         if abs(z - 1) > 1e-3:
             M = cv2.getRotationMatrix2D((W / 2, cy), 0, z); f = cv2.warpAffine(f, M, (W, H), borderMode=cv2.BORDER_REPLICATE)

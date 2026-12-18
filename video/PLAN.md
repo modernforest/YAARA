@@ -5,7 +5,7 @@
 
 ## החלטות במאי
 
-- **אורך:** 36–40 שניות של קולנוע, אחריהן מחירון (6 שניות) ולוגו (4 שניות). כ־50 שניות בסך הכול.
+- **אורך:** סרטון 1: חיתוך מלא של כ־55 שניות, וחיתוך של 40 שניות לפתיחת האפליקציה. סרטון 2: עד דקה של קולנוע, כדי שיהיה זמן לבנות את הדרמה. אחרי הקולנוע בשניהם: מחירון (6 שניות) וכרטיס סיום (5 שניות).
 - **צילום:** לייב־אקשן מציאותי. עדשה אנמורפית 35 מ"מ, גרעין Kodak Vision3, עומק שדה רדוד ואור טבעי. העבר מצולם בשעת הזהב, ואחר כך בלילה באור כתום של אש מרחוק. ההווה מצולם באור בוקר נקי, בגווני ירוק־זית.
 - **כל השוטים חדשים**, מ־Kling 4.0, ב־9:16 וב־1080p. לא משתמשים בהדמיות התלת־ממד הקיימות ולא בקליפים הישנים ב־16:9.
 - **בלי אש על אנשים.** ילדות לא נמצאות ליד להבות. את האש רואים מרחוק, דרך זכוכית או בפריים בלי אנשים. הדרמה באה מהפנים, מהידיים על הזכוכית, מההחמצה ומהבית שאבד.
@@ -56,26 +56,40 @@
 
 # סרטון 1: "הבית ביער"
 
-קולנוע: כ־39 שניות. 9 שוטי Kling וכרטיס אחד.
+שני חיתוכים מאותם שוטים. אין שוט שנזרק.
+- **חיתוך מלא: כ־55 שניות של קולנוע.** 14 שוטים: 1-01 (פתיחה מהאוויר) בהתחלה, ואחריה הטבלה שלמטה, ובסוף 1-11 (הבית שלה היום, "היום גם אני גרה ביער. בבית שמוכן."). כל שוט מקבל בו עוד כשנייה.
+- **חיתוך האפליקציה: 40 שניות של קולנוע,** לפי הטבלה שלמטה.
 
 ## תסריט
 
 | # | זמן | מה רואים | כתובית (קריינות) | מוזיקה וסאונד |
 |---|---|---|---|---|
 | 1-02 | 0:00 | יערה על נדנדה בחצר מוזנחת | הייתי בת 8. גרנו בבית בודד, בעומק היער. | פסנתר: מוטיב של 3 תווים. ציפורים, חריקת חבל |
-| 1-03 | 0:04.5 | היא עוצרת. ספוטים ראשונים באוויר | ואז הגיעו הספוטים (גיצים). | הפסנתר נעצר. רוח, צליל נמוך |
-| 1-04 | 0:08.5 | מאקרו: הם נוחתים בערימת העצים שליד הקיר | הם נחתו בעשב היבש, ובערימת העצים שצמודה לקיר. | פצפוץ קרוב, דופק |
-| 1-05 | 0:12.5 | האש מטפסת על האורן אל הגג | לאורנים היו ענפים עד הקרקע. האש טיפסה בהם עד הגג. | שאגת אש, מיתרים עולים |
-| 1-06 | 0:16.5 | אמא חוטפת אותה ורצה | – | שיא, דופק מהיר |
-| 1-07 | 0:21 | מהחלון האחורי: הבית בוער ומתרחק | ניצלנו. הבית – לא. | חיתוך לשקט. מנוע מרחוק, תו פסנתר אחד |
+| 1-03a | 0:04 | עשן באופק, יד של אבא על הכתף | השריפה פרצה ביער סמוך. אבא אמר שאין מה לדאוג. | צליל נמוך נכנס מתחת לפסנתר |
+| 1-03 | 0:07.5 | ספוטים ראשונים באוויר, מול הפנים שלה | ואז הגיעו הספוטים (גיצים). | הפסנתר נעצר. רוח, דופק |
+| 1-04 | 0:10.5 | מאקרו: הם נוחתים בערימת העצים שליד הקיר | הם נחתו בחצר שלא טופלה. בעשב היבש. בערימת העצים שליד הקיר. | פצפוץ קרוב, דופק |
+| 1-05 | 0:14 | האש מטפסת על האורן אל הגג | לאורנים היו ענפים עד הקרקע. האש טיפסה בהם עד הגג. | שאגת אש, מיתרים עולים |
+| 1-06 | 0:17 | אמא חוטפת אותה ורצה | – | שיא, דופק מהיר |
+| 1-07 | 0:19.5 | מהחלון האחורי: הבית בוער ומתרחק | ניצלנו. | חיתוך לשקט. מנוע מרחוק, תו פסנתר אחד |
+| 1-08 | 0:23 | בוקר: חורבות, נדנדה שרופה | הבית – לא. | רוח, אפר, תו ארוך |
 | כרטיס | 0:26 | מסך שחור | לא האש שרפה לנו את הבית. **חוסר ההיערכות.** | שקט, ואז "היט" |
-| 1-09 | 0:29 | יערה הבוגרת בקו חיץ, בזריחה | היום, ב־Modern Forest, אני מלמדת איך להציל את הבית. | המוטיב חוזר במלואו, כלי מיתר |
-| S1 | 0:33 | ספוטים (גיצים) נכבים על קרקע נקייה | ספוטים (גיצים) שנוחתים על קרקע נקייה – נכבים. | פעימה |
-| S2 | 0:36 | האש מגיעה לקו החיץ ונחלשת | קו חיץ, חצר נקייה והרמת נוף מאטים את האש – וניתן להשתלט עליה. | פעימה, אקורד פתוח |
+| 1-09 | 0:28.5 | יערה הבוגרת מורידה משקפיים | היום, ב־Modern Forest, אני מלמדת איך להציל את הבית. | המוטיב חוזר במלואו, כלי מיתר |
+| 1-10 | 0:31.5 | יערה וצוות מפנים ערימת עצים מקיר של בית | מרחיקים את העצים מהקיר. מנקים את החצר. מרימים את הנוף. | פעימה רצה |
+| S1 | 0:34.5 | ספוטים (גיצים) נכבים על קרקע נקייה | ספוטים (גיצים) על קרקע נקייה – נכבים. | פעימה |
+| S2 | 0:37 | האש מגיעה לקו החיץ ונחלשת | קו חיץ מאט את האש – וניתן להשתלט עליה. | פעימה, אקורד פתוח |
 | מחירון | 0:40 | גרפיקה | (מחירון) | "רייז" |
 | סיום | 0:46 | כרטיס סיום (ראו "סיום") | – | חותמת סיום |
 
 ## שוטים
+
+### 1-01 · מהאוויר · 5 שניות (4) · ירידת רחפן איטית · בלי דמות (`@yaara` לבית בלבד)
+```
+Use the small stone house with the red clay tile roof and stone chimney from @yaara as the house; no person in the shot.
+Golden hour. Aerial view high above an endless dense pine forest; in a tiny clearing a single small old stone house with a red clay tile roof sits completely alone, pines pressing in on all sides, their branches hanging over the roof, dry yellow grass around it. Warm low sun, long shadows, soft haze over the treetops.
+Camera: slow smooth drone descent and push-in toward the house.
+[STYLE] [AVOID]
+```
+בדיקה: הבית דומה לבית מהייחוס. אין בתים נוספים. התנועה חלקה.
 
 ### 1-02 · הנדנדה · 5 שניות (בשימוש 4.5) · דולי איטי פנימה · `@yaara` · **שוט הבדיקה**
 ```
@@ -86,6 +100,14 @@ Camera: slow steady dolly-in from a medium-wide shot to a medium shot.
 ```
 בדיקה: פנים כמו בייחוס. שתי ידיים על החבלים. החבלים מחוברים לענף. העשב היבש וערימת העצים נראים בבירור.
 צילום t2 (1080p): **מאושר**. היא בפרופיל ומסתכלת אל היער.
+
+### 1-03a · עשן באופק · 5 שניות (4.5) · סטטי, פוקוס זז · `@yaara`
+```
+Late afternoon. Close-up of the girl @yaara standing in the dry grass yard, looking at the horizon with a worried face. Far away above the pine forest a tall column of grey-brown smoke rises into a hazy amber sky. A man's large hand rests reassuringly on her shoulder; the man is out of frame except his hand and a blurred arm. He gives her shoulder a gentle squeeze; she glances up at him, then back at the smoke, still uneasy.
+Camera: static, slow focus pull from the distant smoke to her eyes.
+[STYLE] [AVOID]
+```
+בדיקה: העשן רחוק. יד הגבר עם חמש אצבעות ולא מתמזגת בכתף.
 
 ### 1-03 · הספוטים מגיעים · 5 שניות (4) · דחיפה איטית · `@yaara`
 ```
@@ -132,6 +154,14 @@ Camera: static, mounted inside the car, framing her face in three-quarter profil
 בדיקה: לילה. החלון האחורי, והבית בוער ומתרחק. אין פנים כפולות בהשתקפות. הדמעה עדינה.
 צילום t2: הפנים והדמעה מצוינים, אבל השוט פסול: זה לא לילה, רואים רק חלון צד, והבית לא בוער.
 
+### 1-08 · הבוקר שאחרי · 5 שניות (4) · דחיפה איטית · `@yaara` (קטנה בפריים)
+```
+Grey, misty morning. The burned ruins of the small stone house in the pine forest: only the blackened stone walls and the stone chimney still stand, the red roof is gone, black ash covers the yard, thin wisps of smoke rise. The burned ropes of the wooden swing hang from a charred pine branch, the seat lying in the ash. The girl @yaara stands small at the edge of the frame, seen from behind and slightly to the side, looking at the ruins. Muted, desaturated colors.
+Camera: very slow push-in toward the chimney.
+[STYLE] [AVOID]
+```
+בדיקה: הארובה והקירות דומים לבית. אין להבות. הילדה לא פגועה.
+
 ### כרטיס · 3 שניות · גרפיקה
 "לא האש שרפה לנו את הבית." / "חוסר ההיערכות." (באדום־כתום)
 
@@ -144,6 +174,14 @@ Camera: smooth side tracking, ending in a medium close-up.
 ```
 בדיקה: פנים כמו בייחוס. יד אחת עם המשקפיים, חמש אצבעות. ההליכה טבעית. אין סמלים או כיתוב על המדים.
 צילום t2: **מאושר**. משתמשים ב־0–4.0 שניות, כי בסוף המשקפיים מתעוותות.
+
+### 1-10 · עבודה בשטח · 5 שניות (4) · מעקב עדין · `@adult`
+```
+@adult (same face, dark curly ponytail, olive-green field uniform, sunglasses pushed up on her head) stands in the yard of a stone house at the edge of a pine forest on a bright morning, talking with an older homeowner couple and pointing at a pile of firewood stacked against the house wall. Behind her, two workers in plain work clothes carry armfuls of logs away from the wall to a spot far from the house, and another worker on a ladder trims the low pine branches that hang over the roof. Dry grass in the yard has been cut short. Purposeful, calm.
+Camera: gentle tracking shot around her.
+[STYLE] [AVOID]
+```
+בדיקה: אין לוגו או כיתוב על הבגדים. אין כלים מעוותים. פני יערה כמו ב־1-09.
 
 ### S1 · קרקע נקייה (משותף) · 5 שניות (3.5) · מאקרו סטטי · בלי דמות
 ```
@@ -160,6 +198,14 @@ Camera: slow crane-up revealing the strip and the village behind it.
 [STYLE] [AVOID]
 ```
 בדיקה: האש מאטה ונחלשת אבל לא נעלמת בבת אחת. אין להבות מעבר לרצועה.
+
+### 1-11 · הבית שלה היום · 5 שניות (4) · דחיפה איטית · `@adult`
+```
+Warm evening. @adult (same face, dark curly ponytail, olive-green field uniform, sunglasses pushed up on her head) sits on the stone step of her own small stone house with a red tile roof deep in a pine forest, holding a mug. Around the house: a wide ring of clean gravel with no dry grass, the pines pruned high with clean trunks, the firewood stacked neatly far away from the house. She sips and looks out at the forest, calm and at peace.
+Camera: slow push-in.
+[STYLE] [AVOID]
+```
+בדיקה: הבית מזכיר את בית הילדות, אבל החצר נקייה. יד על הספל עם חמש אצבעות.
 
 ---
 
