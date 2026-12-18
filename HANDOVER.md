@@ -114,3 +114,11 @@
 - Sylvia standalone (`app/`) is now split: `app/index.html` (~0.5 MB: language picker, images, 3D sources) + `app/v/<k>.html` per variant, fetched on demand; `app/sw.js` caches for offline. The artifacts and `full-app/index.html` stay single-file. Build: `tools/build/build_sy.py` (+ `sy_loader.js`, `sw_tpl.js`).
 - Yaara `app/sw.js` (yaara-v40): network first with 4 s timeout, cache fallback, old caches deleted.
 - Tests: `tools/build/run_all.sh` (all versions, flows in parallel) and `tools/build/price2test.py <file> <v…>` (prices, codes, WhatsApp after payment, visit form, works block, basic PDF). Local stand-in for `/home/claude`: see `tools/build/rebuild.sh` paths; extracted 3D sources live in `__MF.X` of the artifact.
+
+## תוספות 18.12.2026 (סשן שני, על גבי הגרסה שלמעלה)
+- **התוכנית האחרונה נשמרת במכשיר**: `tools/up/patch_keep.js`. אחרי ניתוח, התוכנית (תמונה, קו הבתים, תוצאות הניתוח) נשמרת ב-IndexedDB (`mf_keep`, מפתח `last_<v>`), 60 יום. בכניסה הבאה מופיע "התוכנית האחרונה שלכם שמורה במכשיר – פתיחה / מחיקה". חשוב כי התשלום במייל והקוד מגיע אחר כך – הלקוח לא צריך לנתח שוב (וביערה לא מבזבז ניתוח).
+- **תוקן באג**: אחרי החלפת שפה נעלמו כרטיס "מה יש לכם עכשיו ביד" וכרטיס סיור השטח (guards על `window` ב-`patch_value.js`/`patch_visit.js` → הועברו ל-`document.documentElement`). בדיקה: `tools/build/sw2test.py <file> en de`.
+- **תוקן**: מייל הרכישה ב-es/pt/ka יצא באנגלית; לכל מייל רכישה נוסף נושא `Modern Forest – FULL/SUMMARY – <יישוב>` (`tools/up/fix_1812.py`, מופעל מ-inject).
+- **הצעת תיקון למייל** (gmial.com → gmail.com) בכל שדה מייל.
+- מקורות שחסרו לבנייה נוספו לריפו: `tools/src/innov` (סימולציה/סרט/כפר), `tools/src/yaara_real` (תמונות יערה), `tools/up/hook2.html`. העתיקו ל-`/home/claude/innov`, `/home/claude/yaara_real`, `/home/claude/up/` לפני `rebuild.sh`.
+- יערה `app/sw.js` = yaara-v41. בדיקות: `run_all.sh` + `keeptest.py <v>` + `sw2test.py`.

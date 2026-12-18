@@ -1,6 +1,6 @@
 {
 /* mfxHold: "what you now hold" card on the results sheet. Idempotent. */
-if(!window.__mfxHoldOn){window.__mfxHoldOn=1;
+if(!document.documentElement.__mfxHoldOn){document.documentElement.__mfxHoldOn=1;
 const T={
 he:{k:'מה יש לכם עכשיו ביד',h:n=>n+' פערים מול העקרונות המנחים. לכל פער יש כתובת.',lead:'מדידה מול כללים רשמיים, עם הגורם שאחראי לתקן כל פער.',g:'פערים מול העקרונות',b:'גורמים אחראים',d:'ימים עד 1 במאי',s:'הפערים, לפי דחיפות',u:'דחוף מאוד',r:'אחראי:',tbd:'לבירור',a:'לדרוש:',aw:'בדיקת לחץ וספיקה בכתב, ולוח זמנים להשלמה לפני 1 במאי',ag:'התחייבות בכתב ללוח זמנים לביצוע, לפני 1 במאי',w:'מועד מומלץ:',m:n=>'ועוד '+n+' פערים בתוכנית המלאה',btn:'הכינו מכתבים לרשויות'},
 en:{k:'What you now hold',h:n=>n+' gaps against the official guiding principles. Each gap has an address.',lead:'Measured against official rules, with the body responsible for fixing each gap.',g:'gaps vs. the principles',b:'responsible bodies',d:'days to 1 May',s:'The gaps, by urgency',u:'Very urgent',r:'Responsible:',tbd:'to be confirmed',a:'Demand:',aw:'a written pressure and flow test, and a schedule to complete before 1 May',ag:'a written commitment to a work schedule, before 1 May',w:'Recommended timing:',m:n=>n+' more gaps in the full plan',btn:'Prepare letters to the authorities'},
