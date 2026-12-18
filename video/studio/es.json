@@ -1,0 +1,642 @@
+{
+ "lang": "es",
+ "bpm": 108,
+ "rtl": false,
+ "shots": [
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f1",
+   "i0": 20,
+   "i1": 150,
+   "beats": 8,
+   "mv": "push",
+   "amt": 0.1,
+   "act": "hook",
+   "amb": "fire_far",
+   "embers": 24,
+   "text": [
+    {
+     "t": "big",
+     "lines": [
+      "El próximo año"
+     ],
+     "size": 104,
+     "y": 0.36,
+     "atb": 0.5,
+     "endb": 7.7
+    },
+    {
+     "t": "line",
+     "kick": "Met Office (Reino Unido)",
+     "lines": [
+      "será previsiblemente el más cálido desde que hay registros, y en los años siguientes solo irá a peor."
+     ],
+     "atb": 2.5,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_clean.mp4",
+   "t0": 0.3,
+   "cx": 860,
+   "beats": 7,
+   "tr": "dip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "story",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Tenía 8 años. Vivíamos en una casa pequeña en lo profundo del bosque, rodeada de árboles por todos lados."
+     ],
+     "atb": 0.6
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/vz0",
+   "i0": 0,
+   "i1": 96,
+   "beats": 7,
+   "mv": "panL",
+   "amt": 0.08,
+   "act": "story",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "El incendio se declaró en un bosque cercano, no lejos de nosotros. Papá dijo que no había de qué preocuparse."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_a.mp4",
+   "t0": 0.4,
+   "cx": 960,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.09,
+   "act": "story",
+   "amb": "embers",
+   "embers": 46,
+   "text": [
+    {
+     "t": "line",
+     "kick": "Entonces llegaron los focos secundarios (pavesas)",
+     "lines": [
+      "Cayeron al suelo de nuestro patio. Hacía años que nadie limpiaba la hierba."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_lad",
+   "i0": 0,
+   "i1": 125,
+   "beats": 7,
+   "tr": "punch",
+   "mv": "tiltU",
+   "amt": 0.09,
+   "act": "story",
+   "amb": "fire",
+   "embers": 30,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Los pinos tenían ramas hasta el suelo. El fuego trepó por ellas hasta las copas."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f2b",
+   "i0": 0,
+   "i1": 52,
+   "beats": 4,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.07,
+   "act": "story",
+   "amb": "fire",
+   "embers": 50,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "En pocos minutos, nuestra casa ardía."
+     ],
+     "accent": [
+      "בער."
+     ],
+     "atb": 0.2,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_b.mp4",
+   "t0": 4.6,
+   "cx": 1000,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "snd": "hit",
+   "amb": "embers",
+   "embers": 20,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Mamá me encontró en el patio. Nosotros nos salvamos. La casa, no."
+     ],
+     "accent": [
+      "לא."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_nob",
+   "i0": 0,
+   "i1": 120,
+   "beats": 8,
+   "tr": "blur",
+   "mv": "pull",
+   "amt": 0.08,
+   "act": "story",
+   "amb": "smoke",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "El fuego se detuvo antes del pueblo. Pero nuestra casa y algunas más ardieron por completo: sus patios nunca se habían limpiado."
+     ],
+     "atb": 0.3,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 8,
+   "tr": "dip",
+   "act": "break",
+   "text": [
+    {
+     "t": "mid",
+     "kick": "Años después lo entendí",
+     "lines": [
+      "No fue el fuego lo que quemó nuestra casa."
+     ],
+     "size": 52,
+     "y": 0.44,
+     "atb": 0.4
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "Fue la falta de preparación."
+     ],
+     "accent": [
+      "Fue",
+      "la",
+      "falta",
+      "de",
+      "preparación."
+     ],
+     "size": 70,
+     "y": 0.56,
+     "atb": 3.2
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "img",
+   "beats": 7,
+   "tr": "leak",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "turn",
+   "snd": "rise",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Hoy soy Sylvia. No espero a que llegue el fuego."
+     ],
+     "accent": [
+      "יערה."
+     ],
+     "atb": 0.5,
+     "size": 54
+    }
+   ],
+   "img": "assets/intro/field_eu.jpg"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my1",
+   "i0": 0,
+   "i1": 120,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.08,
+   "act": "turn",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Hoy yo también vivo dentro del bosque. Pero en una casa así."
+     ],
+     "accent": [
+      "כזה."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my2",
+   "i0": 0,
+   "i1": 72,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "panR",
+   "amt": 0.08,
+   "act": "turn",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Aspersor en el tejado, jardín limpio, copas elevadas y franjas cortafuegos."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my3",
+   "i0": 0,
+   "i1": 90,
+   "beats": 8,
+   "mv": "pull",
+   "amt": 0.07,
+   "act": "turn",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "En la franja el fuego se propaga más despacio y se puede controlar. Salvé mi casa."
+     ],
+     "accent": [
+      "הצלתי."
+     ],
+     "atb": 0.3,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/ops_clean.mp4",
+   "t0": 2.0,
+   "cx": 880,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "turn",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Hoy les enseño a salvar la suya."
+     ],
+     "accent": [
+      "שלכם."
+     ],
+     "atb": 0.3,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/es_3map.jpg",
+   "crop": [
+    0.02,
+    0.035,
+    0.98,
+    0.565
+   ],
+   "pw": 0.86,
+   "cy": 0.38,
+   "beats": 6,
+   "tr": "punch",
+   "act": "product",
+   "a0": -8,
+   "a1": 6,
+   "text": [
+    {
+     "t": "line",
+     "kick": "01",
+     "lines": [
+      "Marco la línea de casas, las franjas de protección y el lado expuesto"
+     ],
+     "y": 0.76,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/es_5sim.jpg",
+   "crop": [
+    0,
+    0.06,
+    1,
+    0.78
+   ],
+   "pw": 0.7,
+   "cy": 0.39,
+   "beats": 6,
+   "tr": "whip",
+   "act": "product",
+   "a0": 6,
+   "a1": -6,
+   "text": [
+    {
+     "t": "line",
+     "kick": "02",
+     "lines": [
+      "Y muestro cómo llegaría el fuego a las casas"
+     ],
+     "y": 0.83,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz1m",
+   "i0": 0,
+   "i1": 150,
+   "beats": 6,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "product",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "kick": "Zona 1 · Zona 2",
+     "lines": [
+      "En la franja el fuego se propaga más despacio"
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz2m",
+   "i0": 0,
+   "i1": 150,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "y se puede controlar"
+     ],
+     "accent": [
+      "להשתלט"
+     ],
+     "atb": 0.2,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bsp",
+   "i0": 0,
+   "i1": 120,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "tiltD",
+   "amt": 0.07,
+   "act": "product",
+   "amb": "embers",
+   "embers": 22,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Los focos secundarios (pavesas) caen en suelo limpio y se apagan: no tienen nada que encender."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/ops_fire.jpg",
+   "pw": 0.7,
+   "cy": 0.39,
+   "beats": 6,
+   "tr": "punch",
+   "act": "product",
+   "a0": -6,
+   "a1": 5,
+   "text": [
+    {
+     "t": "line",
+     "kick": "03",
+     "lines": [
+      "Un plan de trabajo por prioridades, un informe y cartas a las autoridades"
+     ],
+     "y": 0.84,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/desk_clean.mp4",
+   "t0": 0.3,
+   "cx": 960,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "product",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Hoy me aseguro de que no les pase a ustedes."
+     ],
+     "accent": [
+      "לכם."
+     ],
+     "atb": 0.3,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 7,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "La pregunta no es si llegará un incendio,"
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.3
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "sino si estarán preparados."
+     ],
+     "accent": [
+      "preparados."
+     ],
+     "size": 60,
+     "y": 0.54,
+     "atb": 2.6
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "black",
+   "beats": 7,
+   "tr": "dip",
+   "act": "close",
+   "glow": [
+    10,
+    30,
+    18
+   ],
+   "text": [
+    {
+     "t": "mid",
+     "kick": "Recuerde",
+     "lines": [
+      "Las franjas cortafuegos no evitan el incendio. Frenan su avance para que se pueda controlar."
+     ],
+     "size": 46,
+     "y": 0.47,
+     "atb": 0.3
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "prices",
+   "beats": 9,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "Precios",
+   "title": "pago único · por comunidad",
+   "rows": [
+    [
+     "Resumen",
+     "10 €"
+    ],
+    [
+     "Informe completo",
+     "15 €"
+    ],
+    [
+     "Informe del experto",
+     "99 €"
+    ],
+    [
+     "Visita in situ",
+     "Presupuesto a medida"
+    ]
+   ],
+   "hi": 2,
+   "badge": "EXPERT",
+   "card_t0": 1.2
+  },
+  {
+   "k": "logo",
+   "logo": "assets/logo/Sylvia_logo.png",
+   "beats": 5,
+   "tr": "dip",
+   "act": "end",
+   "snd": "end",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Sylvia · Plan de protección contra incendios"
+     ],
+     "size": 40,
+     "y": 0.64,
+     "atb": 0.6,
+     "w": "Bold"
+    }
+   ]
+  },
+  {
+   "k": "endcard",
+   "beats": 6,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9
+  }
+ ]
+}

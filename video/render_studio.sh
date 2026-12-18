@@ -4,7 +4,7 @@
 set -e
 l=$1; cap=${2:-18}
 o=studio/$l
-python3 make_studio.py studio/$l.json $o.mp4
+[ -n "$SKIP_PIC" ] && [ -f $o.mp4.v.mp4 ] || python3 make_studio.py studio/$l.json $o.mp4
 python3 make_studio_audio.py $o.mp4.ev.json $o.wav
 m=$(ffmpeg -hide_banner -i $o.wav -af loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json -f null - 2>&1 | sed -n '/^{/,/^}/p')
 I=$(echo "$m"|python3 -c "import json,sys;d=json.load(sys.stdin);print(d['input_i'],d['input_tp'],d['input_lra'],d['input_thresh'],d['target_offset'])")

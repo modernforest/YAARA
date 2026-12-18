@@ -372,12 +372,16 @@ def gen_prices(sh, n):
         pw_ = d.textlength(pr, font=fp, direction=pdr)
         cy = 20 + ch_ / 2
         Lg = Image.new('L', L.size, 0); dg = ImageDraw.Draw(Lg)
+        stack = nw + pw_ + 34 * 2 + 30 > cw_          # long label + long value: two lines in the card
+        if stack:
+            fp = font(30, 'ExtraBold'); pw_ = d.textlength(pr, font=fp, direction=pdr)
+        ny, py = (cy - 50, cy + 6) if stack else (cy - 27, cy - (40 if numeric else 26))
         if RTL:
-            d.text((20 + cw_ - 34 - nw, cy - 27), nm, font=fN, fill=(240, 244, 236, 255), direction=ndr)
-            dg.text((20 + 34, cy - (40 if numeric else 26)), pr, font=fp, fill=255, direction=pdr)
+            d.text((20 + cw_ - 34 - nw, ny), nm, font=fN, fill=(240, 244, 236, 255), direction=ndr)
+            dg.text((20 + cw_ - 34 - pw_ if stack else 20 + 34, py), pr, font=fp, fill=255, direction=pdr)
         else:
-            d.text((54, cy - 27), nm, font=fN, fill=(240, 244, 236, 255))
-            dg.text((20 + cw_ - 34 - pw_, cy - (40 if numeric else 26)), pr, font=fp, fill=255, direction=pdr)
+            d.text((54, ny), nm, font=fN, fill=(240, 244, 236, 255))
+            dg.text((54 if stack else 20 + cw_ - 34 - pw_, py), pr, font=fp, fill=255, direction=pdr)
         gr = Image.linear_gradient('L').resize(L.size)
         amber = Image.merge('RGB', [Image.new('L', L.size, 255), gr.point(lambda v: int(214 - v * 0.33)), gr.point(lambda v: int(110 - v * 0.2))])
         L.paste(amber, (0, 0), Lg)

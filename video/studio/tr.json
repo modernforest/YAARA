@@ -1,0 +1,638 @@
+{
+ "lang": "tr",
+ "bpm": 108,
+ "rtl": false,
+ "shots": [
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f1",
+   "i0": 20,
+   "i1": 150,
+   "beats": 8,
+   "mv": "push",
+   "amt": 0.1,
+   "act": "hook",
+   "amb": "fire_far",
+   "embers": 24,
+   "text": [
+    {
+     "t": "big",
+     "lines": [
+      "Gelecek yıl"
+     ],
+     "size": 104,
+     "y": 0.36,
+     "atb": 0.5,
+     "endb": 7.7
+    },
+    {
+     "t": "line",
+     "kick": "Birleşik Krallık Meteoroloji Ofisi",
+     "lines": [
+      "kayıtların başladığı günden bu yana en sıcak yıl olması bekleniyor – ve önümüzdeki yıllarda durum yalnızca kötüleşecek."
+     ],
+     "atb": 2.5,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_clean.mp4",
+   "t0": 0.3,
+   "cx": 860,
+   "beats": 7,
+   "tr": "dip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "story",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "8 yaşındaydım. Ormanın derinliklerinde, dört bir yanı ağaçlarla çevrili küçük bir evde yaşıyorduk."
+     ],
+     "atb": 0.6
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/vz0",
+   "i0": 0,
+   "i1": 96,
+   "beats": 7,
+   "mv": "panL",
+   "amt": 0.08,
+   "act": "story",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Yangın yakındaki bir ormanda çıktı, bize uzak değildi. Babam endişelenecek bir şey olmadığını söyledi."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_a.mp4",
+   "t0": 0.4,
+   "cx": 960,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.09,
+   "act": "story",
+   "amb": "embers",
+   "embers": 46,
+   "text": [
+    {
+     "t": "line",
+     "kick": "Sonra kıvılcımlar geldi",
+     "lines": [
+      "Avlumuzdaki toprağa düştüler. Oradaki otlar yıllardır biçilmemişti."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_lad",
+   "i0": 0,
+   "i1": 125,
+   "beats": 7,
+   "tr": "punch",
+   "mv": "tiltU",
+   "amt": 0.09,
+   "act": "story",
+   "amb": "fire",
+   "embers": 30,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Çamların dalları yere kadar iniyordu. Ateş onlardan tırmanarak tepelere kadar çıktı."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_f2b",
+   "i0": 0,
+   "i1": 52,
+   "beats": 4,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.07,
+   "act": "story",
+   "amb": "fire",
+   "embers": 50,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Birkaç dakika içinde evimiz yanıyordu."
+     ],
+     "accent": [
+      "בער."
+     ],
+     "atb": 0.2,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/girl_embers_b.mp4",
+   "t0": 4.6,
+   "cx": 1000,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "snd": "hit",
+   "amb": "embers",
+   "embers": 20,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Annem beni avluda buldu. Biz kurtulduk. Evimiz kurtulamadı."
+     ],
+     "accent": [
+      "לא."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_nob",
+   "i0": 0,
+   "i1": 120,
+   "beats": 8,
+   "tr": "blur",
+   "mv": "pull",
+   "amt": 0.08,
+   "act": "story",
+   "amb": "smoke",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Yangının kendisi köyden önce durdu. Ama bizim evimiz ve birkaç ev daha tamamen yandı – avluları hiç temizlenmemişti."
+     ],
+     "atb": 0.3,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 8,
+   "tr": "dip",
+   "act": "break",
+   "text": [
+    {
+     "t": "mid",
+     "kick": "Yıllar sonra anladım",
+     "lines": [
+      "Evimizi yakan ateş değildi."
+     ],
+     "size": 52,
+     "y": 0.44,
+     "atb": 0.4
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "Hazırlıksızlıktı."
+     ],
+     "accent": [
+      "Hazırlıksızlıktı."
+     ],
+     "size": 70,
+     "y": 0.56,
+     "atb": 3.2
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "img",
+   "beats": 7,
+   "tr": "leak",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "turn",
+   "snd": "rise",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Bugün ben Silvia’yım. Ateşin gelmesini beklemiyorum."
+     ],
+     "accent": [
+      "יערה."
+     ],
+     "atb": 0.5,
+     "size": 54
+    }
+   ],
+   "img": "assets/intro/field_eu.jpg"
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my1",
+   "i0": 0,
+   "i1": 120,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.08,
+   "act": "turn",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Bugün ben de ormanda yaşıyorum. Ama böyle bir evde."
+     ],
+     "accent": [
+      "כזה."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my2",
+   "i0": 0,
+   "i1": 72,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "panR",
+   "amt": 0.08,
+   "act": "turn",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Çatıda yağmurlama, temiz bir avlu, alt dalları budanmış ağaçlar ve koruma şeritleri."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_my3",
+   "i0": 0,
+   "i1": 90,
+   "beats": 8,
+   "mv": "pull",
+   "amt": 0.07,
+   "act": "turn",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Yangın şeridinde ateş daha yavaş yayılır ve kontrol altına alınabilir. Evimi kurtardım."
+     ],
+     "accent": [
+      "הצלתי."
+     ],
+     "atb": 0.3,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/ops_clean.mp4",
+   "t0": 2.0,
+   "cx": 880,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "turn",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Bugün size kendi evinizi nasıl kurtaracağınızı öğretiyorum."
+     ],
+     "accent": [
+      "שלכם."
+     ],
+     "atb": 0.3,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/tr_3map.jpg",
+   "crop": [
+    0.02,
+    0.035,
+    0.98,
+    0.565
+   ],
+   "pw": 0.86,
+   "cy": 0.38,
+   "beats": 6,
+   "tr": "punch",
+   "act": "product",
+   "a0": -8,
+   "a1": 6,
+   "text": [
+    {
+     "t": "line",
+     "kick": "01",
+     "lines": [
+      "Ev hattını, koruma şeritlerini ve açık tarafı işaretliyorum"
+     ],
+     "y": 0.76,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/tr_5sim.jpg",
+   "crop": [
+    0,
+    0.06,
+    1,
+    0.78
+   ],
+   "pw": 0.7,
+   "cy": 0.39,
+   "beats": 6,
+   "tr": "whip",
+   "act": "product",
+   "a0": 6,
+   "a1": -6,
+   "text": [
+    {
+     "t": "line",
+     "kick": "02",
+     "lines": [
+      "Ve ateşin evlere nasıl ulaşacağını gösteriyorum"
+     ],
+     "y": 0.83,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz1m",
+   "i0": 0,
+   "i1": 150,
+   "beats": 6,
+   "tr": "punch",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "product",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "kick": "Bölge 1 · Bölge 2",
+     "lines": [
+      "Yangın şeridinde ateş daha yavaş yayılır"
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bz2m",
+   "i0": 0,
+   "i1": 150,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "ve kontrol altına alınabilir"
+     ],
+     "accent": [
+      "להשתלט"
+     ],
+     "atb": 0.2,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "k": "f",
+   "dir": "assets/intro/fr_bsp",
+   "i0": 0,
+   "i1": 120,
+   "beats": 7,
+   "tr": "whip",
+   "mv": "tiltD",
+   "amt": 0.07,
+   "act": "product",
+   "amb": "embers",
+   "embers": 22,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Kıvılcımlar temiz zemine düşer ve söner – tutuşturacak bir şey yoktur."
+     ],
+     "atb": 0.3
+    }
+   ]
+  },
+  {
+   "k": "phone",
+   "img": "assets/intro/cap/tr_pdf-1.jpg",
+   "pw": 0.7,
+   "cy": 0.39,
+   "beats": 6,
+   "tr": "punch",
+   "act": "product",
+   "a0": -6,
+   "a1": 5,
+   "text": [
+    {
+     "t": "line",
+     "kick": "03",
+     "lines": [
+      "Öncelikli bir iş planı, bir rapor ve kurumlara yazılar"
+     ],
+     "y": 0.84,
+     "atb": 0.4,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "src": "assets/yaara_real/desk_clean.mp4",
+   "t0": 0.3,
+   "cx": 960,
+   "beats": 6,
+   "tr": "whip",
+   "mv": "push",
+   "amt": 0.06,
+   "act": "product",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Bugün bunun sizin başınıza gelmemesini sağlıyorum."
+     ],
+     "accent": [
+      "לכם."
+     ],
+     "atb": 0.3,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 7,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Soru, yangının gelip gelmeyeceği değil."
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.3
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "Hazır olup olmayacağınız."
+     ],
+     "accent": [
+      "olmayacağınız."
+     ],
+     "size": 60,
+     "y": 0.54,
+     "atb": 2.6
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "black",
+   "beats": 7,
+   "tr": "dip",
+   "act": "close",
+   "glow": [
+    10,
+    30,
+    18
+   ],
+   "text": [
+    {
+     "t": "mid",
+     "kick": "Unutmayın",
+     "lines": [
+      "Yangın şeritleri yangınları önlemez. Yayılmayı yavaşlatır – böylece ateş kontrol altına alınabilir."
+     ],
+     "size": 46,
+     "y": 0.47,
+     "atb": 0.3
+    }
+   ],
+   "embers": 12,
+   "ember_op": 0.55,
+   "ember_speed": 0.5
+  },
+  {
+   "k": "prices",
+   "beats": 9,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "Fiyatlar",
+   "title": "tek seferlik · yerleşim başına",
+   "rows": [
+    [
+     "Özet",
+     "$10"
+    ],
+    [
+     "Tam rapor",
+     "$15"
+    ],
+    [
+     "Uzman raporu",
+     "$99"
+    ],
+    [
+     "Yerinde ziyaret",
+     "Teklif üzerine"
+    ]
+   ],
+   "hi": 2,
+   "badge": "EXPERT",
+   "card_t0": 1.2
+  },
+  {
+   "k": "logo",
+   "logo": "assets/logo/Sylvia_logo.png",
+   "beats": 5,
+   "tr": "dip",
+   "act": "end",
+   "snd": "end",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Silvia · Yangın koruma planı"
+     ],
+     "size": 40,
+     "y": 0.64,
+     "atb": 0.6,
+     "w": "Bold"
+    }
+   ]
+  },
+  {
+   "k": "endcard",
+   "beats": 6,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9
+  }
+ ]
+}
