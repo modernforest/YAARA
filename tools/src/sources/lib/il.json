@@ -1,0 +1,523 @@
+{
+ "country": "il",
+ "docs": [
+  {
+   "id": "il-principles",
+   "title": "עקרונות מקצועיים מנחים להגנה על יישובים סמוכי יער וחורש, מפני דליקות יער וחורש",
+   "short": "כבאות והצלה – עקרונות מנחים להגנה על יישובים סמוכי יער וחורש (2023)",
+   "url": "https://www.gov.il/BlobFolder/policy/forest_fires_protection_principles/he/%D7%A2%D7%A7%D7%A8%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A7%D7%A6%D7%95%D7%A2%D7%99%D7%99%D7%9D%20%D7%9E%D7%A0%D7%97%D7%99%D7%9D%20%D7%9C%D7%94%D7%92%D7%A0%D7%94%20%D7%A2%D7%9C%20%D7%99%D7%99%D7%A9%D7%95%D7%91%D7%99%D7%9D%20%D7%A1%D7%9E%D7%95%D7%9B%D7%99%20%D7%99%D7%A2%D7%A8%20%D7%95%D7%97%D7%95%D7%A8%D7%A9%20%D7%9E%D7%A4%D7%A0%D7%99%20%D7%93%D7%9C%D7%99%D7%A7%D7%95%D7%AA%20%D7%99%D7%A2%D7%A8%20%D7%95%D7%97%D7%95%D7%A8%D7%A9%20-%D7%9E%D7%A8%D7%A5%202023.pdf",
+   "file": "sources/il/principles_2023.pdf",
+   "edition": "מרץ 2023",
+   "secondary": false
+  },
+  {
+   "id": "il-529",
+   "title": "הוראת נציב כבאות והצלה 529 – זמינות רשת מים ופריסת ברזי כיבוי",
+   "short": "הוראת נציב כבאות והצלה 529 (2019)",
+   "url": "https://www.gov.il/BlobFolder/policy/directive_529/he/529_june2019.pdf",
+   "file": "sources/il/529.pdf",
+   "edition": "תחולה מאי 2008, עדכון יוני 2019",
+   "secondary": false
+  },
+  {
+   "id": "il-water-rules",
+   "title": "כללי המים (אספקת מים לכבאות והצלה), התשע״ח–2018",
+   "short": "כללי המים (אספקת מים לכבאות והצלה), התשע״ח–2018 (נוסח ויקיטקסט)",
+   "url": "https://he.wikisource.org/w/index.php?title=%D7%9B%D7%9C%D7%9C%D7%99_%D7%94%D7%9E%D7%99%D7%9D_(%D7%90%D7%A1%D7%A4%D7%A7%D7%AA_%D7%9E%D7%99%D7%9D_%D7%9C%D7%9B%D7%91%D7%90%D7%95%D7%AA_%D7%95%D7%94%D7%A6%D7%9C%D7%94)&oldid=2924702",
+   "file": "sources/il/water_rules_2018_wikisource.html",
+   "edition": "ק״ת תשע״ח, 1916; תיקון ק״ת תשע״ט, 1505 – נוסח משולב בוויקיטקסט, גרסה 2924702 (13.5.2025); מקור משני עד שיהיה עותק רשמי",
+   "secondary": true
+  },
+  {
+   "id": "il-forest-ordinance",
+   "title": "פקודת היערות",
+   "short": "פקודת היערות (נוסח ויקיטקסט)",
+   "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%A2%D7%A8%D7%95%D7%AA&oldid=2935434",
+   "file": "sources/il/forest_ordinance_wikisource.html",
+   "edition": "1926, נוסח משולב בוויקיטקסט, גרסה 2935434 (27.5.2025); מקור משני עד שיהיה עותק רשמי",
+   "secondary": true
+  }
+ ],
+ "cites": [
+  {
+   "id": "il-principles-1-protected-community",
+   "doc": "il-principles",
+   "section": "1",
+   "quote": "\"יישוב מוגן\" – אחד מאלה, או אזור בתחומו, אשר המרחק ממנו לבין העצים או השיחים בקצה היער הוא 76 מטרים או פחות, ואשר נמצא כי בשל קרבתו ליער נמצא בסיכון לפגיעה כתוצאה משריפת יער",
+   "types": [
+    "general"
+   ],
+   "topic": "Definition of protected community (76 m)"
+  },
+  {
+   "id": "il-principles-1-protected-road",
+   "doc": "il-principles",
+   "section": "1",
+   "quote": "\"קטע כביש מוגן\" - קטע כביש החיוני לצורך הגעה ליישוב או ליציאה ממנו, או לצורך ביצוע פעולות כיבוי והצלה, אשר המרחק בינו לבין העצים או השיחים בקצה היער הוא 10 מטרים או פחות, ואשר נמצא כי בשל קרבתו ליער נמצא בסיכון לפגיעה כתוצאה משריפת יער;",
+   "types": [
+    "roadbuffer",
+    "general"
+   ],
+   "topic": "Definition of protected road section (10 m)"
+  },
+  {
+   "id": "il-principles-1-perimeter-road",
+   "doc": "il-principles",
+   "section": "1",
+   "quote": "\"דרך עפר היקפית\" - דרך עפר בתחום מעטפת ההגנה של היישוב;",
+   "types": [
+    "road"
+   ],
+   "topic": "Definition of perimeter dirt road"
+  },
+  {
+   "id": "il-principles-2b",
+   "doc": "il-principles",
+   "section": "2(ב)",
+   "quote": "אחראי להכנת תכנית הגנה יכין ויביא לאישור מפקד המחוז שבתחומו מצוי היער, תכנית הגנה ליצירת מעטפת הגנה ליישוב מוגן או ליצירת רצועות הגנה לקטעי כביש מוגן, בהתאם למפורט במסמך זה.",
+   "types": [
+    "general",
+    "homeline",
+    "roadbuffer"
+   ],
+   "topic": "Duty to prepare an approved protection plan"
+  },
+  {
+   "id": "il-principles-2z1",
+   "doc": "il-principles",
+   "section": "2(ז)(1)",
+   "quote": "באזור הסמוך לבתי היישוב או השטחים החקלאיים הצמודים להם – רצועה שרוחבה לא יפחת מ-26 מטרים, ואשר יתקיימו בה הכללים הקבועים בתוספת הראשונה (להלן – הרצועה הפנימית);",
+   "types": [
+    "homeline",
+    "thinning",
+    "general"
+   ],
+   "topic": "Inner protection strip at least 26 m wide"
+  },
+  {
+   "id": "il-principles-2z2",
+   "doc": "il-principles",
+   "section": "2(ז)(2)",
+   "quote": "בתחומי הרצועה הפנימית ולכל אורכה – דרך עפר שרוחבה לא יפחת מ – 6 מטרים, אשר תהיה נקייה מכל עץ או צמח, ותאפשר מעבר חופשי לכלי רכב לכיבוי ולחילוץ (להלן – דרך עפר היקפית).",
+   "types": [
+    "road",
+    "homeline"
+   ],
+   "topic": "Perimeter dirt road at least 6 m wide"
+  },
+  {
+   "id": "il-principles-2z3",
+   "doc": "il-principles",
+   "section": "2(ז)(3)",
+   "quote": "ברצועה הפנימית יהיו דרכים המאפשרות מעבר מהיר לרכבי כיבוי מן היישוב לדרך העפר ההיקפית;",
+   "types": [
+    "road"
+   ],
+   "topic": "Access roads from community to perimeter road"
+  },
+  {
+   "id": "il-principles-2z4",
+   "doc": "il-principles",
+   "section": "2(ז)(4)",
+   "quote": "בצמוד ובמקביל לרצועה הפנימית – רצועה שרוחבה לא יפחת מ – 50 מטרים, ואשר יתקיימו בה הכללים הקבועים בתוספת השנייה (להלן – הרצועה החיצונית);",
+   "types": [
+    "homeline",
+    "thinning"
+   ],
+   "topic": "Outer protection strip at least 50 m wide"
+  },
+  {
+   "id": "il-principles-2h",
+   "doc": "il-principles",
+   "section": "2(ח)",
+   "quote": "רצועת הגנה לקטע כביש מוגן, תיקבע כך שבצמידות לקטע הכביש המוגן, משני צידיו ובמקביל אליו, ברצועה שרוחבה לא יפחת מעשרה מטרים יתקיים אחד או יותר מאלה: (1) ההוראות הקבועות בתוספת הראשונה;",
+   "types": [
+    "roadbuffer"
+   ],
+   "topic": "Roadside protection strip of 10 m each side"
+  },
+  {
+   "id": "il-principles-2t5",
+   "doc": "il-principles",
+   "section": "2(ט)(5)",
+   "quote": "מידע לעניין העצים שיש לבצע בהם גיזום ענפים תחתיים, תוך ציון גובה הגיזום, לצורך יצירת מעטפת ההגנה ורצועות ההגנה, לרבות מינם.",
+   "types": [
+    "pruning"
+   ],
+   "topic": "Plan must list trees for lower-branch pruning"
+  },
+  {
+   "id": "il-principles-2t4",
+   "doc": "il-principles",
+   "section": "2(ט)(4)",
+   "quote": "מידע לעניין העצים שיש להעתיק או לכרות לצורך יצירת מעטפת ההגנה ורצועות ההגנה, לרבות מינם;",
+   "types": [
+    "thinning",
+    "pine"
+   ],
+   "topic": "Plan must list trees to relocate or fell"
+  },
+  {
+   "id": "il-principles-3b1",
+   "doc": "il-principles",
+   "section": "3(ב)(1)",
+   "quote": "פקיד היערות, אשר יחווה דעתו האם תכנית ההגנה עומדת בדרישות לקבלת רישיון בהתאם לסעיף 15 לפקודת היערות (להלן – רישיון כריתה או העתקה);",
+   "types": [
+    "other",
+    "thinning"
+   ],
+   "topic": "Forestry officer review for felling licence"
+  },
+  {
+   "id": "il-principles-6c",
+   "doc": "il-principles",
+   "section": "6(ג)",
+   "quote": "כריתה או העתקה של עצים תבוצע תוך מתן העדפה לשימורם של עצים בעלי ערך נופי, סביבתי, אקולוגי או היסטורי.",
+   "types": [
+    "other",
+    "thinning"
+   ],
+   "topic": "Minimise harm to nature when felling trees"
+  },
+  {
+   "id": "il-principles-7a",
+   "doc": "il-principles",
+   "section": "7(א)",
+   "quote": "השלים אחראי את ביצועה של תכנית הגנה בשטח שעליו הוא אחראי, יוודא כי פרטי תכנית ההגנה מקוימים ויבצע כל עבודה הנדרשת לצורך ביצוע פרטי תכנית ההגנה שאושרה, לרבות פעולות תחזוקה שוטפת, ניקוי, הסרת מכשולים, דילול צמחייה, גיזום ורעייה.",
+   "types": [
+    "general",
+    "thinning",
+    "pruning",
+    "grass"
+   ],
+   "topic": "Ongoing maintenance: thinning, pruning, grazing"
+  },
+  {
+   "id": "il-principles-7b",
+   "doc": "il-principles",
+   "section": "7(ב)",
+   "quote": "אחת לשנה ידווח אחראי ליער למפקד המחוז בדבר העבודות שבוצעו, כאמור בסעיף משנה (א).",
+   "types": [
+    "general"
+   ],
+   "topic": "Annual report on maintenance works"
+  },
+  {
+   "id": "il-principles-9c1",
+   "doc": "il-principles",
+   "section": "9(ג)(1)",
+   "quote": "בצמוד ולאורך קירות המבנה – רצועה שרוחבה לא יפחת משלושה מטרים, נקייה מכל עץ וצמח, למעט גינה שמתקיימת בה תחזוקה והשקיה קבועה;",
+   "types": [
+    "homeline",
+    "grass"
+   ],
+   "topic": "3 m vegetation-free strip along building walls"
+  },
+  {
+   "id": "il-principles-9c2",
+   "doc": "il-principles",
+   "section": "9(ג)(2)",
+   "quote": "בצמוד לרצועה האמורה בסעיף משנה (1) – רצועה שרוחבה לא יפחת מ-7 מטרים, אשר יתקיימו בה ההוראות הקבועות בתוספת הראשונה למסמך זה.",
+   "types": [
+    "homeline",
+    "thinning"
+   ],
+   "topic": "Further 7 m treated strip around protected building"
+  },
+  {
+   "id": "il-principles-10a",
+   "doc": "il-principles",
+   "section": "10(א)",
+   "quote": "אספקת המים והתקנת צנרת ומתקנים נוספים כנדרש לצורכי טיפול באירוע כבאות והצלה (להלן - חובות אספקה והתקנה) בתחום יישוב מוגן תיעשה בהתאם לכללים שייקבעו לפי סעיף 46(ד) לחוק.",
+   "types": [
+    "water"
+   ],
+   "topic": "Water supply in protected community per rules"
+  },
+  {
+   "id": "il-principles-10c",
+   "doc": "il-principles",
+   "section": "10(ג)",
+   "quote": "לעניין סעיף זה \"תחום יישוב מוגן\" - לרבות דרך העפר ההיקפית.",
+   "types": [
+    "water",
+    "road"
+   ],
+   "topic": "Water duties extend to perimeter road"
+  },
+  {
+   "id": "il-principles-11a",
+   "doc": "il-principles",
+   "section": "11(א)",
+   "quote": "רשות מקומית תציב ותתחזק בכל יישוב מוגן מחסן ציוד כיבוי (להלן – מחסן כיבוי); ציוד הכיבוי במחסן הכיבוי יכלול את הפריטים המפורטים בתוספת השלישית.",
+   "types": [
+    "other"
+   ],
+   "topic": "Firefighting equipment store in each community"
+  },
+  {
+   "id": "il-principles-12b",
+   "doc": "il-principles",
+   "section": "12(ב)",
+   "quote": "ובלבד שהעצים, שיינטעו במרחק של עד 76 מטרים מהיישוב, יהיו מהמינים המפורטים בתוספת הרביעית.",
+   "types": [
+    "pine"
+   ],
+   "topic": "Only listed species planted within 76 m"
+  },
+  {
+   "id": "il-principles-t1-1",
+   "doc": "il-principles",
+   "section": "תוספת ראשונה (1)",
+   "quote": "צפיפות העצים - המרחק בין קוטר חופת עצים שגובהם 15 מטר או יותר, לא יפחת מ-15 מטרים, והמרחק בין קוטר חופת העצים שגובהם נמוך מ-15 מטרים לא יפחת מ-10 מטרים.",
+   "types": [
+    "thinning"
+   ],
+   "topic": "Inner strip canopy spacing 10–15 m"
+  },
+  {
+   "id": "il-principles-t1-2",
+   "doc": "il-principles",
+   "section": "תוספת ראשונה (2)",
+   "quote": "ענפי העצים יגזמו מהקרקע עד גובה שלא ייפחת מ 2/3 מגובה העץ;",
+   "types": [
+    "pruning"
+   ],
+   "topic": "Prune branches up to 2/3 of tree height"
+  },
+  {
+   "id": "il-principles-t1-3",
+   "doc": "il-principles",
+   "section": "תוספת ראשונה (3)",
+   "quote": "לא ימצא כל שיח מתחת לקוטר חופת העצים.",
+   "types": [
+    "grass",
+    "pruning"
+   ],
+   "topic": "No shrubs under the tree canopy"
+  },
+  {
+   "id": "il-principles-t1-4",
+   "doc": "il-principles",
+   "section": "תוספת ראשונה (4)",
+   "quote": "עצים רחבי עלים, יעברו טיפול דילול גזעים וזרועות, הן בעצים בודדים והן בקבוצות העצים.",
+   "types": [
+    "thinning"
+   ],
+   "topic": "Thin stems of broadleaf trees"
+  },
+  {
+   "id": "il-principles-t1-5",
+   "doc": "il-principles",
+   "section": "תוספת ראשונה (5)",
+   "quote": "המרחק בין חזית הבתים לקוטר חופת העצים לא יפחת מחמישה מטרים; אם חזית המבנה כוללת גינה שיש בה עץ, שגובהו מעל 2 מטרים ושאינו מהמינים המפורטים בתוספת הרביעית, המרחק האמור לא יפחת מ – 10 מטרים;",
+   "types": [
+    "homeline",
+    "pine",
+    "thinning"
+   ],
+   "topic": "Canopy at least 5–10 m from house fronts"
+  },
+  {
+   "id": "il-principles-t1-6",
+   "doc": "il-principles",
+   "section": "תוספת ראשונה (6)",
+   "quote": "לא ימצא עץ ממשפחת האורניים (Pinaceae) מסוג אורן (Pine) במרחק של עד 10 מטרים מחזית המבנה, לרבות בתוך הגינה הצמודה לחזית המבנה;",
+   "types": [
+    "pine",
+    "homeline"
+   ],
+   "topic": "No pine within 10 m of building front"
+  },
+  {
+   "id": "il-principles-t1-7",
+   "doc": "il-principles",
+   "section": "תוספת ראשונה (7)",
+   "quote": "כיסוי הקרקע באמצעות שיחים לא יעלה על מחצית השטח, תוך יצירת קבוצות של שיחים, המופרדות באמצעות מעברים נקיים מכל צמח ברוחב של 6 מטרים לפחות; גובה השיחים לא יעלה על 2 מטרים.",
+   "types": [
+    "grass",
+    "thinning"
+   ],
+   "topic": "Shrub cover max half, 6 m gaps, 2 m high"
+  },
+  {
+   "id": "il-principles-t2-1",
+   "doc": "il-principles",
+   "section": "תוספת שנייה (1)",
+   "quote": "המרחק בין קוטר חופת העצים לא יפחת מ-5 מטרים.",
+   "types": [
+    "thinning"
+   ],
+   "topic": "Outer strip canopy spacing at least 5 m"
+  },
+  {
+   "id": "il-principles-t2-2",
+   "doc": "il-principles",
+   "section": "תוספת שנייה (2)",
+   "quote": "ענפי העצים יגזמו מהקרקע עד גובה שלא ייפחת מ 2/3 מגובה העץ ;",
+   "types": [
+    "pruning"
+   ],
+   "topic": "Outer strip pruning to 2/3 of height"
+  },
+  {
+   "id": "il-principles-t2-3",
+   "doc": "il-principles",
+   "section": "תוספת שנייה (3)",
+   "quote": "דילול גזעים במיני חורש - עצים רחבי עלים, יעברו טיפול דילול גזעים וזרועות, הן בעצים בודדים והן בקבוצות העצים.",
+   "types": [
+    "thinning"
+   ],
+   "topic": "Outer strip stem thinning of woodland species"
+  },
+  {
+   "id": "il-principles-t2-5",
+   "doc": "il-principles",
+   "section": "תוספת שנייה (5)",
+   "quote": "כיסוי הקרקע באמצעות שיחים לא יעלה על מחצית השטח, תוך יצירת קבוצות של שיחים, המופרדות באמצעות מעברים נקיים מכל צמח ברוחב של 6 מטרים לפחות; גובה השיחים לא יעלה על 2 מטרים.",
+   "types": [
+    "grass"
+   ],
+   "topic": "Outer strip shrub cover limits"
+  },
+  {
+   "id": "il-529-8-note",
+   "doc": "il-529",
+   "section": "8",
+   "quote": "הערה חשובה: למרות האמור לעיל במקרים בהם הרשת העירונית אינה מספקת את הספיקות והלחצים הנדרשים לבניין, חובה לבחור סכימת מים הכוללת מאגר ומשאבות.",
+   "types": [
+    "water"
+   ],
+   "topic": "Reservoir and pumps if network insufficient"
+  },
+  {
+   "id": "il-529-6-note",
+   "doc": "il-529",
+   "section": "6",
+   "quote": "באזורים בהם יש עירוב תפוסות סיכון, תפוסת הסיכון הגבוהה היא שתקבע.",
+   "types": [
+    "water"
+   ],
+   "topic": "Hydrant spacing follows highest risk class"
+  },
+  {
+   "id": "il-water-1-envelope",
+   "doc": "il-water-rules",
+   "section": "1",
+   "quote": "\"מעטפת הגנה\" – אזור המצוי במרחק שאינו עולה על 26 מטרים מחזיתות מבנים קיצוניים ביישוב מסוים או מתחם מבונה ובלבד שקיים בינם לבין יער או חורש אזור מפגש במרחק שאינו עולה על 76 מטרים בקו אווירי;",
+   "types": [
+    "water",
+    "homeline",
+    "general"
+   ],
+   "topic": "Protection envelope definition for water rules"
+  },
+  {
+   "id": "il-water-2a",
+   "doc": "il-water-rules",
+   "section": "2(א)",
+   "quote": "ספק מים יתקין צנרת ומיתקנים לאספקת מים ויספק מים לצורכי טיפול באירוע כבאות והצלה לפי כללים אלה.",
+   "types": [
+    "water"
+   ],
+   "topic": "Water supplier duty to install and supply"
+  },
+  {
+   "id": "il-water-3",
+   "doc": "il-water-rules",
+   "section": "3",
+   "quote": "באירוע כבאות והצלה הספיקה ולחץ המים בברזי כיבוי אש המותקנים על צינור מים ראשי, יהיו בהתאם לטבלה שלהלן",
+   "types": [
+    "water"
+   ],
+   "topic": "Minimum hydrant flow and pressure table"
+  },
+  {
+   "id": "il-water-3-envelope-row",
+   "doc": "il-water-rules",
+   "section": "3",
+   "quote": "מעטפת הגנה ואזור מגורים שאינו צמוד קרקע או שהוא בניין רב קומות ברז כיבוי בעל ראש כפול עם ספיקה של 60 מ״ק לשעה לפחות או ספיקה של 120 מ״ק לשעה לפחות משני ברזי כיבוי סמוכים בעלי ראש כפול כל אחד 1.5 אטמוספירה",
+   "types": [
+    "water",
+    "homeline"
+   ],
+   "topic": "Envelope hydrants: 60 m3/h, 1.5 atm"
+  },
+  {
+   "id": "il-water-4",
+   "doc": "il-water-rules",
+   "section": "4",
+   "quote": "קוטר צינור מים ראשי במעטפת הגנה לא יפחת מ־6″.",
+   "types": [
+    "water"
+   ],
+   "topic": "Main pipe in envelope at least 6 inch"
+  },
+  {
+   "id": "il-water-5b",
+   "doc": "il-water-rules",
+   "section": "5(ב)",
+   "quote": "ברזי כיבוי במעטפת הגנה ובאזור תעשייה יהיו במרחק שלא יעלה על 80 מטרים זה מזה.",
+   "types": [
+    "water",
+    "homeline"
+   ],
+   "topic": "Hydrants in envelope max 80 m apart"
+  },
+  {
+   "id": "il-water-5a",
+   "doc": "il-water-rules",
+   "section": "5(א)",
+   "quote": "ברזי כיבוי באזור מגורים יהיו במרחק שלא יעלה על 120 מטרים זה מזה.",
+   "types": [
+    "water"
+   ],
+   "topic": "Residential hydrants max 120 m apart"
+  },
+  {
+   "id": "il-water-6h",
+   "doc": "il-water-rules",
+   "section": "6(ח)",
+   "quote": "אישר המהנדס הממונה הקמת אתר מילוי למעטפת הגנה, לא חייב ספק המים להתקין ברזי כיבוי לשם אספקת מים לאותה מעטפת הגנה",
+   "types": [
+    "water"
+   ],
+   "topic": "Fire-truck filling site instead of hydrants"
+  },
+  {
+   "id": "il-forest-2-mature-tree",
+   "doc": "il-forest-ordinance",
+   "section": "2",
+   "quote": "\"עץ בוגר\" – עץ שגובהו שני מטרים לפחות מעל פני הקרקע, וקוטר גזעו, הנמדד בגובה 130 סנטימטרים מעל פני הקרקע, הוא 10 סנטימטרים לפחות;",
+   "types": [
+    "other",
+    "thinning",
+    "pine"
+   ],
+   "topic": "Definition of mature tree needing licence"
+  },
+  {
+   "id": "il-forest-15a",
+   "doc": "il-forest-ordinance",
+   "section": "15(א)",
+   "quote": "לא יכרות אדם אילן מוגן או עץ בוגר ולא יעתיקו וכן לא יוביל אדם אילן מוגן או עץ בוגר או חלק מהם, שלגביהם קבע השר כי הובלתם טעונה רישיון, והכל אלא אם כן קיבל תחילה רישיון לכך מפקיד היערות.",
+   "types": [
+    "other",
+    "thinning",
+    "pine"
+   ],
+   "topic": "Felling protected or mature trees needs licence"
+  },
+  {
+   "id": "il-forest-5c",
+   "doc": "il-forest-ordinance",
+   "section": "5(ג)",
+   "quote": "להבעיר כל עשב או דשא או להבעיר אש מבלי לנקוט באמצעי זהירות מספיקים כדי למנוע את התפשטותה;",
+   "types": [
+    "other",
+    "grass"
+   ],
+   "topic": "No burning grass without precautions"
+  }
+ ]
+}
