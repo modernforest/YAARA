@@ -95,3 +95,22 @@
 - Modern Forest Premium (חוות דעת אישית של המייסד): **$100** / **100 €** בגרסאות האירו. בגרסאות il ו-ru וביערה: "סקר שטח של המומחה" בהצעת מחיר אישית, בלי מחיר קבוע.
 - תשלום הפרימיום: חצי בהזמנה, חצי כשהדוח מוכן ולפני שליחתו.
 - מכתבים לרשויות נפתחים רק אחרי תשלום.
+
+## עדכון 18.12.2026 – מחירון קבוע (גובר על "שלם כמה שאתה רוצה" ועל $100)
+| | סילביה $ | גרסאות אירו | יערה ₪ |
+|---|---|---|---|
+| תקציר (tier `basic`, בלי שלבי תקציב ובלי מכתבים) | $10 | 10 € | ₪29 |
+| דוח מלא (tier `full`) | $15 | 15 € | ₪49 |
+| דוח מומחה מרחוק, כולל סיור וידאו חי (tier `expert`, בית פרטי) | $99 | 99 € | ₪99 |
+| סיור שטח של המייסד (tier `visit`) | הצעת מחיר | הצעת מחיר | הצעת מחיר |
+- גרסאות il/ru של סילביה בדולר (לפי הטבלה). דוח מומחה וסיור: 50% בהזמנה, 50% כשהדוח מוכן ולפני שליחתו.
+- אחרי הזנת קוד `expert`/`visit`: רשימת "מה להכין" + כפתור וואטסאפ ל־972543020402 (רק אחרי תשלום). קוד כזה פותח גם את הדוח המלא והמכתבים.
+- תקציר משולם מקבל PDF (בלי שלבי תקציב). בגרסאות ישראל (he/il/ru) בלוק "Modern Forest מבצעת גם את העבודות" מופיע במסך הפתיחה, במסך התוצאות ובסוף כל PDF.
+- קודים: `pwCodeFor(email,tier)` כמו קודם. מחולל קודים פרטי לשי (ארטיפקט): https://claude.ai/artifact/CqRcbhgAY3LNEQj1DwGLAd · מקור: `tools/codes/index.html`.
+
+## Technical notes 18.12.2026
+- Pricing UI: `tools/prem/gen.py` + `tools/prem/prem2.js` (one patch for all 17 variants incl. `he`; replaces the old premium card and Yaara's `#mfSite`). Texts: `v2_en_he.py`, `v2_a.py`, `v2_b.py`, `v2_c.py` (ka/ja/ko/ru + he/ru expert texts + short labels `X`), `works.py`.
+- `tools/up/patch_lv2.js`: offline banner + warning before leaving an unexported report. `patch.js`: PDF button also for tier `basic`.
+- Sylvia standalone (`app/`) is now split: `app/index.html` (~0.5 MB: language picker, images, 3D sources) + `app/v/<k>.html` per variant, fetched on demand; `app/sw.js` caches for offline. The artifacts and `full-app/index.html` stay single-file. Build: `tools/build/build_sy.py` (+ `sy_loader.js`, `sw_tpl.js`).
+- Yaara `app/sw.js` (yaara-v40): network first with 4 s timeout, cache fallback, old caches deleted.
+- Tests: `tools/build/run_all.sh` (all versions, flows in parallel) and `tools/build/price2test.py <file> <v…>` (prices, codes, WhatsApp after payment, visit form, works block, basic PDF). Local stand-in for `/home/claude`: see `tools/build/rebuild.sh` paths; extracted 3D sources live in `__MF.X` of the artifact.

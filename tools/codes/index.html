@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>קודי פתיחה · Modern Forest</title>
+<meta name="claude:search" content="כלי פרטי להפקת קודי פתיחה ליערה ולסילביה. מזינים מייל של לקוח ובוחרים רמה – תקציר, דוח מלא, דוח מומחה או סיור שטח – ומקבלים קוד ונוסח מייל מוכן להעתקה. מסך כהה בצבעי יער עם כפתורי העתקה גדולים.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f7f4,#07130d);--card:light-dark(#fff,#0f2219);--ink:light-dark(#10231a,#eef6f0);--mut:light-dark(#4d6157,#a9bdb2);--line:light-dark(#d5e2da,#24402f);--acc:#ffc23d;--grn:#1f9d5c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Heebo,system-ui,sans-serif;overflow-x:clip}
+main{max-width:620px;margin:0 auto;padding:22px 16px 60px;display:grid;gap:16px}
+h1{font-size:34px;line-height:1.05;margin:6px 0 0;font-weight:900}
+p{margin:0}
+.mut{color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:grid;gap:12px}
+label{display:grid;gap:5px;font-weight:700}
+input{width:100%;padding:13px;border-radius:12px;border:1px solid var(--line);background:transparent;color:inherit;font:inherit;font-size:16px;direction:ltr;text-align:left}
+input:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.tiers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tiers button{min-height:64px;border-radius:14px;border:1.5px solid var(--line);background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer;display:grid;gap:2px;padding:8px}
+.tiers button small{font-weight:400;color:var(--mut)}
+.tiers button[aria-pressed=true]{border-color:var(--grn);background:color-mix(in srgb,var(--grn) 16%,transparent)}
+.code{font:900 44px/1 ui-monospace,Menlo,monospace;letter-spacing:3px;text-align:center;direction:ltr;padding:16px;border-radius:14px;background:color-mix(in srgb,var(--acc) 18%,transparent);border:2px dashed var(--acc)}
+.btn{min-height:48px;border:0;border-radius:14px;background:var(--acc);color:#111;font:inherit;font-weight:900;cursor:pointer;padding:0 16px}
+.btn.sec{background:transparent;color:inherit;border:1.5px solid var(--line)}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row .btn{flex:1}
+textarea{width:100%;min-height:190px;padding:12px;border-radius:12px;border:1px solid var(--line);background:transparent;color:inherit;font:inherit;font-size:15px;resize:vertical}
+.ok{color:var(--grn);font-weight:700;min-height:1.4em}
+.lang{display:flex;gap:6px}.lang button{flex:1;min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+.lang button[aria-pressed=true]{border-color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+<div>
+<h1>קודי פתיחה</h1>
+<p class="mut">יערה וסילביה · כל השפות. הקוד תלוי במייל של הלקוח וברמה שקנה.</p>
+</div>
+<section class="card">
+<label for="mail">המייל של הלקוח<input id="mail" type="email" autocomplete="off" placeholder="name@example.com"></label>
+<div class="tiers" id="tiers"></div>
+</section>
+<section class="card">
+<div class="code" id="code" aria-live="polite">––––-––––</div>
+<div class="row"><button class="btn" id="cpCode" type="button">העתקת הקוד</button></div>
+<div class="lang" id="lang"></div>
+<textarea id="msg" aria-label="נוסח המייל ללקוח"></textarea>
+<div class="row"><button class="btn sec" id="cpMsg" type="button">העתקת נוסח המייל</button></div>
+<p class="ok" id="ok"></p>
+</section>
+<p class="mut" style="font-size:13px">רק בשבילך – לא לשתף את הדף. הקוד נבדק באפליקציה מול אותו מייל בדיוק.</p>
+</main>
+<script>
+{
+const SALT='MF-Sylvia-7c2e9b';
+const TIERS=[
+ {k:'basic',n:'תקציר',p:'₪29 · $10 · 10 €'},
+ {k:'full',n:'דוח מלא',p:'₪49 · $15 · 15 €'},
+ {k:'expert',n:'דוח מומחה',p:'₪99 · $99 · 99 €'},
+ {k:'visit',n:'סיור שטח',p:'הצעת מחיר'}];
+const MSG={
+ he:{basic:'תודה! קוד הפתיחה שלכם לתקציר: {C}\nפתחו את האפליקציה, הגיעו למסך התוצאות, לחצו "כבר שילמתי – יש לי קוד פתיחה", והזינו את המייל {M} ואת הקוד.',
+  full:'תודה! קוד הפתיחה שלכם לדוח המלא: {C}\nפתחו את האפליקציה, הגיעו למסך התוצאות, לחצו "כבר שילמתי – יש לי קוד פתיחה", והזינו את המייל {M} ואת הקוד. הקוד פותח גם את המכתבים לרשויות.',
+  expert:'תודה! קיבלנו את המקדמה לדוח המומחה.\nקוד הפתיחה שלכם: {C}\nבאפליקציה לחצו על "דוח מומחה" ← "כבר שילמתם? הזינו את הקוד", והזינו את המייל {M} ואת הקוד. תראו מה להכין, ואת הכפתור לכתוב למייסד בוואטסאפ.\nהיתרה (50%) תשולם כשהדוח מוכן, לפני שליחתו.',
+  visit:'תודה! קיבלנו את המקדמה לסיור השטח.\nקוד הפתיחה שלכם: {C}\nבאפליקציה לחצו על "סיור שטח" ← "כבר שילמתם? הזינו את הקוד", והזינו את המייל {M} ואת הקוד. תראו מה להכין לקראת הסיור, ואת הכפתור לכתוב למייסד בוואטסאפ.\nהיתרה (50%) תשולם כשהדוח מוכן, לפני שליחתו.'},
+ en:{basic:'Thank you! Your unlock code for the Summary: {C}\nOpen the app, go to the results screen, tap "I already paid – I have an unlock code", and enter the email {M} and the code.',
+  full:'Thank you! Your unlock code for the Full report: {C}\nOpen the app, go to the results screen, tap "I already paid – I have an unlock code", and enter the email {M} and the code. It also unlocks the letters to the authorities.',
+  expert:'Thank you! We received the first payment for your Expert report.\nYour unlock code: {C}\nIn the app tap "Expert report" → "Already paid? Enter your code", then enter the email {M} and the code. You will see what to prepare and the button to message the founder on WhatsApp.\nThe balance (50%) is paid when the report is ready, before it is sent.',
+  visit:'Thank you! We received the first payment for the on-site visit.\nYour unlock code: {C}\nIn the app tap "On-site visit" → "Already paid? Enter your code", then enter the email {M} and the code. You will see what to prepare for the visit and the button to message the founder on WhatsApp.\nThe balance (50%) is paid when the report is ready, before it is sent.'}};
+const $=i=>document.getElementById(i);
+let tier='full',lang='he',code='';
+const st={};try{Object.assign(st,JSON.parse(localStorage.getItem('mfcodes')||'{}'))}catch(_){}
+if(st.tier)tier=st.tier;if(st.lang)lang=st.lang;
+$('tiers').innerHTML=TIERS.map(t=>`<button type="button" data-k="${t.k}">${t.n}<small>${t.p}</small></button>`).join('');
+$('lang').innerHTML=[['he','מייל בעברית'],['en','English email']].map(([k,n])=>`<button type="button" data-l="${k}">${n}</button>`).join('');
+async function make(m,t){const d=new TextEncoder().encode(SALT+'|'+t+'|'+m.trim().toLowerCase());const h=await crypto.subtle.digest('SHA-256',d);const x=[...new Uint8Array(h)].map(b=>b.toString(16).padStart(2,'0')).join('').toUpperCase();return x.slice(0,4)+'-'+x.slice(4,8)}
+const okMail=v=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v.trim());
+async function draw(){document.querySelectorAll('#tiers button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===tier));document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
+ try{localStorage.setItem('mfcodes',JSON.stringify({tier,lang}))}catch(_){}
+ const m=$('mail').value.trim();$('ok').textContent='';
+ if(!okMail(m)){code='';$('code').textContent='––––-––––';$('msg').value='';return}
+ code=await make(m,tier);$('code').textContent=code;$('msg').value=MSG[lang][tier].replace('{C}',code).replace('{M}',m.toLowerCase())}
+async function copy(t,label){try{await navigator.clipboard.writeText(t);$('ok').textContent='✓ '+label}catch(_){$('ok').textContent='סמנו את הטקסט והעתיקו ידנית'}}
+$('tiers').onclick=e=>{const b=e.target.closest('button');if(b){tier=b.dataset.k;draw()}};
+$('lang').onclick=e=>{const b=e.target.closest('button');if(b){lang=b.dataset.l;draw()}};
+$('mail').oninput=draw;
+$('cpCode').onclick=()=>code&&copy(code,'הקוד הועתק');
+$('cpMsg').onclick=()=>$('msg').value&&copy($('msg').value,'הנוסח הועתק');
+draw();
+}
+</script>
+</body>
+</html>

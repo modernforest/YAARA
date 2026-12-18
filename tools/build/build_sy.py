@@ -26,7 +26,18 @@ for v,l in VL.items():
   h=o['H'][v];k=h.find('<head>')+len('<head>');assert k>5,v
   cfg='<script>window.YAARA_API="https://yaara-api.modanyshay.workers.dev";window.APP={name:"Sylvia",lang:"%s"};</script>'%l
   o['H'][v]=h[:k]+cfg+shim+h[k:]
-js=json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/').replace('\u2028','\\u2028').replace('\u2029','\\u2029').replace('<!--','\\u003c!--')
+# split build (18.12.2026): loader holds pick + images + 3D sources; every variant is a separate file app/v/<k>.html, fetched on demand
+import hashlib,os
+OUT='/home/claude/gh/sylvia/app/'
+os.makedirs(OUT+'v',exist_ok=True)
+keys=[k for k in o['H'] if k!='pick']
+for k in keys: open(OUT+'v/'+k+'.html','w',encoding='utf8').write(o['H'][k])
+B=hashlib.sha256(''.join(o['H'][k] for k in keys).encode()).hexdigest()[:10]
+lo={'H':{'pick':o['H']['pick']},'K':keys,'B':B,'I':o['I'],'X':o['X']}
+js=json.dumps(lo,ensure_ascii=False,separators=(',',':')).replace('</','<\\/').replace('\u2028','\\u2028').replace('\u2029','\\u2029').replace('<!--','\\u003c!--')
 pre=s[:i].replace('<title>Sylvia · Modern Forest</title>','<title>Sylvia · Modern Forest</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b3d2a">')
-open('/home/claude/gh/sylvia/app/index.html','w',encoding='utf8').write(pre+js+s[e:])
-print('ok',len(pre+js+s[e:]))
+tail=open('/home/user/yaara/tools/build/sy_loader.js',encoding='utf8').read()
+open(OUT+'index.html','w',encoding='utf8').write(pre+js+';\n'+tail+'</script></body></html>')
+sw=open('/home/user/yaara/tools/build/sw_tpl.js',encoding='utf8').read().replace('@NAME@','sylvia-'+B).replace('@PRE@',json.dumps(['./','./index.html','./icon-192.png']))
+open(OUT+'sw.js','w',encoding='utf8').write(sw)
+print('ok loader',len(pre+js+tail),'variants',len(keys),'build',B)

@@ -1135,7 +1135,7 @@ const cs=mfxCons();if(cs.length&&!bd.querySelector('.mfx-alt')){const op=mfxOpen
     const html=`<div class="sec mfx-alt"><h3>💡 ${esc(MFX.alt_t)}</h3><p class="note" style="margin:0 0 8px">${esc(MFX.alt_teaser)}</p><ul class="acts">${kinds.map(k=>{const w=cs.filter(x=>x.kind===k&&x.why).map(x=>x.why);return `<li><span class="pin" style="border-color:#0bc5d6">${op?'✓':'🔒'}</span><div><b>${esc(MFX['k_'+k])}</b>${w.length?`<br><span class="note">${esc(w.join(' · '))}</span>`:''}<br>${op?`<span class="okc">${esc(MFX['s_'+k])}</span>`:`<b style="color:#ffd23f">${esc(MFX.alt_lock)}</b>`}</div></li>`}).join('')}</ul></div>`;
     const anchor=bd.querySelector('.mfx-danger')||bd.querySelector('.kpis');anchor?anchor.insertAdjacentHTML('afterend',html):bd.insertAdjacentHTML('beforeend',html);const el=bd.querySelector('.mfx-alt');if(el)el.classList.remove('pwb')}
   {const o=bd.querySelector('.mfx-cr');if(o)o.remove()}const cr=mfxCredit();if(cr)bd.insertAdjacentHTML('beforeend',`<p class="note mfx-cr" style="margin:0">${esc(MFX.credit)}: ${esc(cr)}</p>`);
-  const row=$('redraw')&&$('redraw').parentElement;const paid=typeof pwTier!=='function'||pwTier()==='full';
+  const row=$('redraw')&&$('redraw').parentElement;const paid=typeof pwTier!=='function'||['full','basic'].includes(pwTier());
   if(row&&!$('mfxPdf')){if(paid)row.insertAdjacentHTML('afterbegin',`<button class="btn pri" id="mfxPdf">📄 ${esc(MFX.pdf)}</button>`);row.insertAdjacentHTML('beforeend',`<button class="btn" id="mfxIcs">🔔 ${esc(MFX.ics)}</button>`);row.insertAdjacentHTML('beforeend',`<a class="btn" id="mfxRep" style="opacity:.8" href="mailto:modernforest.global@gmail.com?subject=${encodeURIComponent('Report – '+(S.town||''))}&body=${encodeURIComponent('Variant: '+MFV+'\nCommunity: '+(S.town||'')+'\n\n')}">⚑ ${esc(MFX.report)}</a>`);
     const p=$('mfxPdf');if(p)p.onclick=mfxPdf;$('mfxIcs').onclick=mfxIcs}}
 /* 5. PDF + share */
@@ -1951,14 +1951,224 @@ window.addEventListener('storage',deco);
   const R=document.getElementById('results');const bd=R&&R.querySelector('.sheet .bd');if(bd&&IM.field&&!bd.querySelector('.mfx-shot')){bd.insertAdjacentHTML('afterbegin',`<img class="mfx-shot" alt="" src="${IM.field}">`)}};
  swap();new MutationObserver(()=>{try{swap()}catch(_){}}).observe(document.body,{childList:true,subtree:true})}
 
-/* ===== on-site expert survey (Israel only) ===== */
-try{(function(){if(document.documentElement.__mfSite)return;document.documentElement.__mfSite=1;
-function add(){const pw=document.querySelector('.pw');if(!pw||document.getElementById('mfSite'))return;
- const c=document.createElement('div');c.id='mfSite';c.dir='rtl';
- c.style.cssText='margin:14px 0;padding:14px;border-radius:14px;background:rgba(255,194,61,.08);border:1px solid rgba(255,194,61,.45);text-align:center';
- c.innerHTML='<div style="font-weight:800;font-size:17px;margin-bottom:6px">🧭 סקר שטח של המומחה</div><div style="font-size:15px;line-height:1.55;opacity:.92">רוצים שהדוח יוכן במקום, בשטח, על ידי המומחה עצמו? כתבו לנו במייל, ונחזור אליכם עם הצעת מחיר לפי הבקשה.</div><a href="mailto:modernforest.global@gmail.com?subject='+encodeURIComponent('בקשה לסקר שטח של המומחה')+'" style="display:block;margin-top:10px;padding:12px;border-radius:12px;background:#ffc23d;color:#111;font-weight:800;text-decoration:none">✉️ בקשת הצעת מחיר לסקר שטח</a>';
- pw.insertAdjacentElement('afterend',c)}
-let t=0;new MutationObserver(()=>{clearTimeout(t);t=setTimeout(add,250)}).observe(document.documentElement,{childList:true,subtree:true});add()})()}catch(e){}
+
+/* ===== Modern Forest pricing v2 ===== */
+try{(function(){const DE=document.documentElement;if(DE.__mfPrem2)return;DE.__mfPrem2=1;
+const C={"v": "he", "rtl": true, "P": {"basic": "₪29", "full": "₪49", "expert": "₪99"}, "V": {"intro": "הערכה מקצועית שנבנתה על 20 שנות עבודה בהגנה מאש. בחרו את הרמה שמתאימה לכם:", "bname": "תקציר – רק מה שדחוף", "blist": ["כל פעולה מסומנת על המפה, לפי סדר עדיפות", "מה עושים קודם, גם בלי תקציב"], "bbtn": "קבלו את התקציר", "up": "שדרגו לתוכנית המלאה", "fper": "תשלום חד־פעמי · לכל יישוב", "vid": "כולל סיור וידאו חי בשטח שלכם יחד עם המייסד.", "big": "המחיר הזה לבית פרטי. שכונות, יישובים, שמורות טבע, משקים גדולים ושטחים נרחבים אחרים מתומחרים בנפרד, לפי הפרטים שתשלחו לנו.", "paid": "כבר שילמתם? הזינו את הקוד", "codeph": "הקוד שלכם", "codebtn": "פתיחה", "badcode": "הקוד לא תואם למייל הזה.", "okh": "תודה – ההזמנה אושרה", "okl": "הכינו את החומרים שברשימה, ואז כתבו למייסד ישירות בוואטסאפ. הוא יגיד לכם בדיוק מה עוד הוא צריך.", "wa": "כתבו למייסד בוואטסאפ", "wasoon": "את פרטי הוואטסאפ נשלח אליכם במייל תוך 24 שעות.", "sv_t": "סיור שטח של המומחה", "sv_d": "המייסד מגיע אליכם, עובר בשטח וכותב את הדוח במקום. המחיר תלוי במיקום, בגודל השטח ובמה שאתם צריכים. מלאו את הטופס ונחזור אליכם עם הצעת מחיר.", "sv_b": "בקשת הצעת מחיר לסיור", "sv_h": "בקשה לסיור שטח", "f_name": "שם מלא", "f_mail": "מייל", "f_country": "מדינה", "f_town": "יישוב / אזור", "f_pin": "כתובת או נעיצה במפות גוגל", "f_type": "סוג המקום", "o_type": ["בית פרטי", "משק / נחלה", "יישוב / שכונה", "מוסד", "יער / שמורה", "אחר"], "f_size": "גודל השטח (מ״ר / דונם)", "f_nb": "מספר מבנים", "f_veg": "מה גובל בשטח (אורן, אלון, חורש, עשבייה…)", "f_dist": "מרחק משוער לשולי היער (מ׳)", "f_why": "למה אתם צריכים את זה?", "o_why": ["ביטוח", "דרישה של רשות", "מכירת הנכס", "תוכנית עבודות", "תוכנית ליישוב", "אחר"], "f_when": "עד מתי צריך?", "f_acc": "אפשר להגיע ברכב רגיל עד המקום?", "o_acc": ["כן", "לא / לא בטוח"], "f_dates": "תאריכים שנוחים לכם לסיור", "f_att": "צרפו למייל 3–5 תמונות או סרטון קצר, ואת דוח ה־PDF של יערה אם יש לכם.", "f_send": "שליחת הבקשה", "f_req": "מלאו שם, מייל, מדינה ויישוב.", "sv_subj": "בקשה לסיור שטח", "sv_prep": ["תשריט או מפת מדידה של השטח, אם יש", "גישה פנויה לשטח ביום הסיור", "מישהו שמכיר את הנכס, נוכח בזמן הסיור", "רשימת עבודות שכבר בוצעו ומכתבים מרשויות או מחברת הביטוח"], "prep_h": "מה להכין"}, "E": {"t": "דוח מומחה מרחוק – בכתיבת המייסד", "p": "₪99 · בית פרטי", "d": "המייסד – קצין יערות ארצי לשעבר עם 20 שנות עבודה בהגנה מאש – בוחן בעצמו את הבית שלכם לפי החומרים שתשלחו, וכותב חוות דעת מקצועית עם סדרי עדיפויות ברורים.", "b": "מה לשלוח ואיך מזמינים", "h": "מה לשלוח לנו", "drone": "הכי טוב: סרטון רחפן. הוא נותן מבט רחב על כל השטח ומעבר לו – זה מה שאנחנו הכי ממליצים, בנוסף לתמונות ולסרטונים מהקרקע.", "S": [["פרטים בסיסיים", ["מיקום מדויק: כתובת ונעיצה במפות גוגל", "דוח ה־PDF שיערה הפיקה, והתצלום האווירי", "המטרה שלכם: ביטוח, מכירת הבית, דרישה של רשות, קנס או שקט נפשי"]], ["סרטונים", ["סיבוב מלא ואיטי סביב הבית באור יום, 3–5 דקות", "מכל צד של הבית: גב לקיר, מצלמים החוצה לכיוון הצמחייה עד שולי היער", "דרך הגישה לבית: רוחב, שער ומקום לסיבוב"]], ["תמונות", ["4 החזיתות, הגג והמרזבים, פתחי אוורור, דקים ופרגולות מעץ, גדרות, ערימות עצים, בלוני גז", "כל עץ במרחק 30 מ׳ מהבית: העץ כולו עם אדם לידו לקנה מידה, הגזע, והצמרת ביחס לגג", "הקרקע: עשבייה, שיחים, מחטים והשיפוע", "מקורות מים: ברז כיבוי, מיכל, בריכה, צינור"]], ["שאלות לענות עליהן במייל", ["חומרי הגג, הקירות והחלונות, ושנת הבנייה", "גודל המגרש, ולמי שייכת הקרקע שלידכם", "סוגי העצים אם אתם יודעים, הגובה המשוער והמרחק מהבית", "הייתה שריפה באזור בעבר? מה כיוון הרוח השכיח?", "מה כבר נעשה, והאם רשות או חברת ביטוח דרשו מכם משהו?"]]], "big": "", "pay": "תשלום: חצי בהזמנה, וחצי כשהדוח מוכן – לפני שהוא נשלח אליכם.", "how": "שלחו הכול ל־modernforest.global@gmail.com. סרטונים גדולים – כקישור (למשל Google Drive).", "disc": "חוות דעת מקצועית על סמך החומרים שתשלחו. היא אינה בדיקה בשטח או אישור, ואינה מבטיחה שתימנע שריפה או נזק.", "mail": "הזמנת דוח מומחה", "close": "סגירה", "subj": "הזמנת דוח מומחה – Modern Forest", "body": "שם מלא:\nמיקום (כתובת / נעיצה במפות גוגל):\nמטרה:\nקישורים לסרטונים ולתמונות:\n", "more": "ככל שתשלחו יותר חומרים, חוות הדעת תהיה מדויקת ואמינה יותר.", "let": "בנוסף לחוות הדעת, אנחנו מכינים גם מכתבים לכל הגורמים האחראים – הרשות המקומית, תאגיד המים ואחרים – הקוראים לכל גורם לקחת אחריות ולבצע את מה שהחוק מחייב אותו בשטח שלכם."}, "ST": ["איך תרצו את ההערכה?", "יערה מנתחת", "ניתוח דיגיטלי מתצלום אוויר", "דוח מומחה אישי לפי הסרטונים, צילומי הרחפן והתמונות שלכם", "אחרי תשלום החצי הראשון תקבלו קוד פתיחה. הוא פותח את הדוח המלא של יערה – שלחו אותו אלינו יחד עם החומרים."], "X": {"q": "הצעת מחיר", "fname": "דוח מלא", "sname": "תקציר", "ename": "דוח מומחה", "vname": "סיור שטח"}, "W": {"t": "Modern Forest מבצעת גם את העבודות", "d": "לא רק דוחות. אנחנו מבצעים את כל עבודות ההגנה מאש ביער ובנכס – עם דוח או בלי דוח.", "g": [["ביצוע עבודות בשטח", ["כריתת עצים, כולל טיפול באישור הכריתה מפקיד היערות", "גיזום והרמת נוף", "דילול צמחייה וניקוי עשבייה יבשה וחורש", "הכשרת קווי חיץ ורצועות הגנה סביב בתים ויישובים", "פינוי גזם ופסולת צמחית", "עבודות טרקטור, שופל ובובקט", "אחזקה עונתית של קווי חיץ ושטחים מטופלים"]], ["סקרים ותכנון", ["סקר עצים", "סקר סיכוני אש לנכס, ליישוב או לשטח מיוער", "תוכניות הגנה מאש ליישובים, למוסדות ולשטחים מיוערים", "תכנון צמחייה עמידה לאש בגינה ובשטח הציבורי", "חוות דעת מקצועית להתנגדויות לתוכניות בנייה הגובלות ביער", "ייעוץ בהגנה מאש לבתים חדשים בבנייה, וכתיבת תוכניות לפי העקרונות המנחים", "מתן פתרונות חלופיים לעקרונות שלא ניתן ליישם בשטח, ואישור הפתרון מול רשות הכבאות וההצלה", "המלצות קונקרטיות בשטח, ביום הסיור", "איתור מקורות מימון ליישובים בעלי תקציב נמוך – מימון מלא או חלקי לביצוע עבודות ההגנה מאש"]], ["פיקוח וליווי", ["פיקוח על ביצוע העבודות", "ליווי מול רשות הכבאות וההצלה", "ליווי מול תאגיד המים – ברזי כיבוי ואספקת מים", "ליווי מול כלל הגורמים ברט״ג", "ליווי מול כלל הגורמים בקק״ל", "ליווי מול הרשות המקומית, המועצה וועד היישוב", "ליווי מול חברות ביטוח"]], ["הדרכה", ["הדרכות לתושבי היישוב על חשיבות ההגנה מאש", "הדרכה להיערכות בתים פרטיים וגינות פרטיות", "הדרכה והכשרה מקצועית לצוותי החירום ביישוב", "תרגיל היערכות ופינוי ליישוב במקרה של שריפה"]], ["היערכות", ["כתיבת נוהל חירום לשריפות ליישוב או למוסד", "בדיקת מוכנות שנתית לפני עונת השריפות", "ייעוץ לרכישת ציוד כיבוי ראשוני ליישוב, והדרכה על השימוש בו", "תכנון דרכי גישה ונקודות מפגש לכוחות הכיבוי", "בדיקת עמידות המבנה לאש: גגות, פתחי אוורור, מרזבים ומרפסות עץ"]], ["בזמן אירוע", ["ליווי מקצועי בזמן שריפה: הגעה ליישוב כיועץ להגנה מאש לצד צוותי החירום, בתיאום עם כוחות הכיבוי"]]], "b": "בקשת הצעת מחיר לביצוע עבודות", "subj": "בקשת הצעת מחיר לביצוע עבודות", "body": "שם מלא:\nיישוב / כתובת:\nאיזו עבודה צריך:\nגודל השטח ומספר העצים בערך:\nמתי צריך:\nמצורפות תמונות של השטח:\n", "head": "Modern Forest מבצעת גם את העבודות – עם דוח או בלי דוח", "all": "כל השירותים"}, "WA": "972543020402"},V=C.V,E=C.E,X=C.X,P=C.P,M='modernforest.global@gmail.com',DIR=C.rtl?'rtl':'ltr';
+const APP=(document.title||'Sylvia').split('·')[0].trim();
+const WAU=C.WA?'https://wa.me/'+C.WA:'';
+const $$=(id)=>document.getElementById(id);
+function el(t,cls,txt){const e=document.createElement(t);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+const LS={get(k){try{return localStorage.getItem(k)||''}catch(_){return (window.__mf2||{})[k]||''}},set(k,v){try{localStorage.setItem(k,v)}catch(_){(window.__mf2=window.__mf2||{})[k]=v}}};
+const okMail=v=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(String(v||'').trim());
+const mailto=(s,b)=>'mailto:'+M+'?subject='+encodeURIComponent(s)+(b?'&body='+encodeURIComponent(b):'');
+function go(u){try{const w=window.open(u,'_blank');if(!w)location.href=u}catch(_){location.href=u}}
+const paid2=()=>LS.get('mf_paid2');
+/* ---------- style ---------- */
+function css(){if($$('mf2css'))return;const s=el('style');s.id='mf2css';s.textContent=`
+.mf2{font-family:inherit;color:#eef6f0}.mf2 *{box-sizing:border-box}
+.mf2-ov{position:fixed;inset:0;z-index:2147483000;background:rgba(3,8,6,.97);overflow:auto;-webkit-overflow-scrolling:touch;padding:16px 14px 48px;animation:mf2in .18s ease-out}
+@keyframes mf2in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.mf2-w{max-width:580px;margin:0 auto;display:grid;gap:12px}
+.mf2-top{display:flex;justify-content:space-between;align-items:center;gap:10px;position:sticky;top:-16px;padding:10px 0;background:rgba(3,8,6,.96);z-index:2}
+.mf2-tag{font-size:11px;letter-spacing:2px;color:#ffc23d;font-weight:900;direction:ltr}
+.mf2-x{background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:999px;padding:9px 15px;font:inherit;font-weight:800;cursor:pointer;min-height:40px}
+.mf2-h{font-size:23px;font-weight:900;line-height:1.25;margin:0}
+.mf2-p{line-height:1.6;margin:0}
+.mf2-box{padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);line-height:1.55}
+.mf2-gold{background:rgba(255,194,61,.13);border-color:rgba(255,194,61,.7)}
+.mf2-green{background:rgba(62,224,138,.10);border-color:rgba(62,224,138,.5)}
+.mf2-box ul{margin:6px 0 0;padding-inline-start:20px;display:grid;gap:5px}
+.mf2-box b.mf2-t{display:block;font-size:16px;color:#ffd59a;margin-bottom:4px}
+.mf2-price{font-size:26px;font-weight:900;color:#ffc23d;line-height:1.1}
+.mf2-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;text-align:center;padding:14px;border-radius:14px;border:0;background:#ffc23d;color:#111;font:inherit;font-weight:900;font-size:16px;text-decoration:none;cursor:pointer;min-height:50px}
+.mf2-btn.sec{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.mf2-btn.wa{background:#25d366;color:#05230f}
+.mf2-btn:active{transform:scale(.985)}
+.mf2-f{display:grid;gap:10px}
+.mf2-f label{display:grid;gap:4px;font-size:14px;font-weight:700}
+.mf2-f input,.mf2-f select,.mf2-f textarea{width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.07);color:#fff;font:inherit;font-weight:400;font-size:16px}
+.mf2-f select option{color:#111}
+.mf2-f .bad{border-color:#ff6a6a!important;box-shadow:0 0 0 2px rgba(255,106,106,.25)}
+.mf2-f2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mf2-err{color:#ff9b9b;font-weight:700;min-height:1em;margin:0}
+.mf2-note{font-size:12.5px;opacity:.72;line-height:1.5;margin:0}
+.mf2-code{display:grid;gap:8px}.mf2-code .mf2-r{display:flex;gap:8px}.mf2-code input{flex:1}
+.mf2-code .mf2-r .mf2-btn{width:auto;padding:0 18px}
+.mf2-ch{margin:10px 0 14px;display:grid;gap:10px}
+.mf2-ch h2{font-size:18px;font-weight:900;text-align:center;margin:0}
+.mf2-g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mf2-o{position:relative;display:flex;flex-direction:column;gap:5px;align-items:center;text-align:center;padding:14px 10px 12px;border-radius:16px;font:inherit;color:#eef6f0;cursor:pointer;background:rgba(255,255,255,.06);border:1.5px solid rgba(62,224,138,.5);min-height:132px;transition:transform .12s,border-color .12s}
+.mf2-o:hover{transform:translateY(-1px);border-color:#3ee08a}
+.mf2-o.g{background:linear-gradient(135deg,rgba(255,194,61,.17),rgba(255,106,43,.10));border-color:#ffc23d}
+.mf2-o .mf2-n{font-size:15.5px;font-weight:900;line-height:1.2}.mf2-o .mf2-s{font-size:12.5px;opacity:.85;line-height:1.35}
+.mf2-o .mf2-pr{margin-top:auto;font-size:19px;font-weight:900;color:#3ee08a}.mf2-o.g .mf2-pr{color:#ffc23d}
+.mf2-o .mf2-bd{position:absolute;top:-9px;inset-inline-start:10px;font-size:10px;font-weight:900;letter-spacing:1px;padding:2px 8px;border-radius:999px;background:#ffc23d;color:#111;direction:ltr}
+.mf2-card{margin:14px 0;padding:16px;border-radius:16px;text-align:center;border:1px solid rgba(255,194,61,.6);background:linear-gradient(135deg,rgba(255,194,61,.15),rgba(255,106,43,.09));color:#eef6f0}
+.mf2-card .mf2-btn{margin-top:12px}
+.mf2-tiers{display:grid;gap:10px}
+.mf2-tier{text-align:start;padding:14px;border-radius:14px;border:1.5px solid rgba(62,224,138,.45);background:rgba(255,255,255,.04)}
+.mf2-tier.best{border-color:#ffc23d;background:rgba(255,194,61,.07)}
+.mf2-tier .mf2-hd{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.mf2-tier .mf2-hd b{font-size:17px}.mf2-tier .mf2-hd .mf2-pr{font-size:22px;font-weight:900;color:#3ee08a}.mf2-tier.best .mf2-hd .mf2-pr{color:#ffc23d}
+.mf2-tier ul{margin:8px 0 10px;padding-inline-start:20px;display:grid;gap:4px;line-height:1.45}
+.mf2-wk{margin:14px 0;padding:16px;border-radius:18px;border:2px solid #3ee08a;background:linear-gradient(160deg,rgba(62,224,138,.16),rgba(11,61,42,.35));color:#eef6f0}
+.mf2-wk h3{margin:0 0 6px;font-size:19px;font-weight:900;line-height:1.3}
+.mf2-wk .mf2-gr{display:grid;gap:8px;margin:10px 0}
+.mf2-wk details{border-radius:12px;background:rgba(0,0,0,.18);padding:8px 12px}
+.mf2-wk summary{cursor:pointer;font-weight:800;color:#bff5d6}
+.mf2-wk ul{margin:6px 0 2px;padding-inline-start:20px;display:grid;gap:4px;line-height:1.45;font-size:14.5px}
+.mf2-wk .mf2-btn{background:#3ee08a;color:#062014}
+.mf2-done{padding:14px;border-radius:16px;border:2px solid #25d366;background:rgba(37,211,102,.10)}
+@media (prefers-reduced-motion:reduce){.mf2-ov{animation:none}.mf2-o{transition:none}}
+`;document.head.appendChild(s)}
+/* ---------- modal ---------- */
+function modal(id,tag){const o0=$$(id);if(o0)o0.remove();css();const o=el('div','mf2 mf2-ov');o.id=id;o.dir=DIR;o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');
+  const w=el('div','mf2-w');o.appendChild(w);const top=el('div','mf2-top');top.appendChild(el('div','mf2-tag',tag));const x=el('button','mf2-x','✕ '+E.close);x.type='button';
+  const close=()=>{o.remove();document.removeEventListener('keydown',k)};const k=e=>{if(e.key==='Escape')close()};document.addEventListener('keydown',k);x.onclick=close;top.appendChild(x);w.appendChild(top);
+  document.body.appendChild(o);setTimeout(()=>{try{x.focus()}catch(_){}},30);return {o,w,close}}
+function box(cls,html){const b=el('div','mf2-box '+(cls||''));if(html!=null)b.textContent=html;return b}
+function list(t,items,cls){const b=box(cls);if(t)b.appendChild(el('b','mf2-t',t));const u=el('ul');items.forEach(i=>u.appendChild(el('li','',i)));b.appendChild(u);return b}
+/* ---------- after payment ---------- */
+function afterPay(kind){const d=el('div','mf2-done mf2');d.dir=DIR;d.appendChild(el('div','mf2-h','✓ '+V.okh));d.appendChild(el('p','mf2-p',V.okl));
+  const g=el('div','');g.style.cssText='display:grid;gap:8px;margin:10px 0';
+  if(kind==='visit')g.appendChild(list('📋 '+V.prep_h,V.sv_prep));
+  else{g.appendChild(el('div','mf2-p','📋 '+V.prep_h+':'));g.lastChild.style.fontWeight='900';E.S.forEach(s=>g.appendChild(list(s[0],s[1])));g.appendChild(box('mf2-gold','🚁 '+E.drone))}
+  d.appendChild(g);
+  if(WAU){const a=el('a','mf2-btn wa','💬 '+V.wa);a.href=WAU+'?text='+encodeURIComponent(APP+' · '+(kind==='visit'?X.vname:X.ename)+(S&&S.town?' · '+S.town:''));a.target='_blank';a.rel='noopener';d.appendChild(a)}
+  else d.appendChild(el('p','mf2-p',V.wasoon));
+  return d}
+/* code entry: tiers = list of tiers this box can unlock */
+function codeBox(tiers,onOk){const b=el('div','mf2-box mf2-code');b.appendChild(el('b','mf2-t',V.paid));const f=el('div','mf2-f');
+  const m=el('input');m.type='email';m.autocomplete='email';m.placeholder=V.f_mail;m.value=LS.get('mf_mail');const r=el('div','mf2-r');const c=el('input');c.placeholder=V.codeph;c.autocapitalize='characters';c.setAttribute('aria-label',V.codeph);
+  const bt=el('button','mf2-btn',V.codebtn);bt.type='button';r.appendChild(c);r.appendChild(bt);const er=el('p','mf2-err');f.appendChild(m);f.appendChild(r);f.appendChild(er);b.appendChild(f);
+  bt.onclick=async()=>{er.textContent='';m.classList.remove('bad');const mv=m.value.trim();if(!okMail(mv)){m.classList.add('bad');m.focus();return}
+    const code=c.value.toUpperCase().replace(/[^A-F0-9]/g,'');let ok='';for(const t of tiers){if(code===(await pwCodeFor(mv,t)).replace('-','')){ok=t;break}}
+    if(!ok){er.textContent=V.badcode;return}LS.set('mf_mail',mv);unlock(ok);onOk&&onOk(ok)};return b}
+function unlock(t){if(t==='expert'||t==='visit'){LS.set('mf_paid2',t);LS.set('mf_tier','full')}else LS.set('mf_tier',t);
+  try{if(!$$('results').hidden&&S.ai)showResults(true)}catch(_){}try{refresh()}catch(_){}}
+/* ---------- expert report ---------- */
+function expert(){const {w}=modal('mfPremM','MODERN FOREST · '+X.ename.toUpperCase());
+  if(paid2()==='expert'){w.appendChild(afterPay('expert'));return}
+  w.appendChild(el('h2','mf2-h',E.t));
+  const pr=el('div','mf2-box mf2-gold');pr.appendChild(el('div','mf2-price',E.p));pr.appendChild(el('p','mf2-p','🎥 '+V.vid));const bg=el('p','mf2-note',V.big);bg.style.marginTop='6px';pr.appendChild(bg);w.appendChild(pr);
+  w.appendChild(el('p','mf2-p',E.d));
+  w.appendChild(box('mf2-green','✓ '+E.more));w.appendChild(box('mf2-green','✉️ '+E.let));
+  w.appendChild(el('div','mf2-h',E.h));w.lastChild.style.fontSize='19px';
+  w.appendChild(box('mf2-gold','🚁 '+E.drone));E.S.forEach(s=>w.appendChild(list(s[0],s[1])));
+  const pay=el('p','mf2-p','💳 '+E.pay);pay.style.cssText='font-weight:800;color:#3ee08a';w.appendChild(pay);
+  w.appendChild(el('p','mf2-p',C.ST[4]||''));w.appendChild(el('p','mf2-p',E.how));
+  const a=el('a','mf2-btn','✉️ '+E.mail+' · '+P.expert);a.href=mailto(E.subj+' · '+P.expert,E.body+(S&&S.town?'\n'+V.f_town+': '+S.town:'')+'\n'+X.ename+': '+P.expert+'\n');a.dataset.mft='1';w.appendChild(a);
+  w.appendChild(codeBox(['expert'],()=>expert()));w.appendChild(el('p','mf2-note',E.disc))}
+/* ---------- site visit form ---------- */
+function visit(){const {w}=modal('mfVisitM','MODERN FOREST · '+X.vname.toUpperCase());
+  if(paid2()==='visit'){w.appendChild(afterPay('visit'));return}
+  w.appendChild(el('h2','mf2-h',V.sv_h));w.appendChild(el('p','mf2-p',V.sv_d));
+  const pay=el('p','mf2-p','💳 '+E.pay);pay.style.cssText='font-weight:800;color:#3ee08a';w.appendChild(pay);
+  const f=el('form','mf2-f');f.noValidate=true;w.appendChild(f);const F={};
+  const inp=(k,lab,type,opts,req)=>{const L=el('label');L.appendChild(el('span','',lab+(req?' *':'')));let i;
+    if(opts){i=el('select');i.appendChild(new Option('—',''));opts.forEach(o=>i.appendChild(new Option(o,o)))}else{i=el(type==='area'?'textarea':'input');if(type&&type!=='area')i.type=type;if(type==='area')i.rows=2}
+    i.name=k;L.appendChild(i);F[k]={i,lab,req};return L};
+  const row=(...a)=>{const r=el('div','mf2-f2');a.forEach(x=>r.appendChild(x));f.appendChild(r)};
+  f.appendChild(inp('name',V.f_name,'text',null,1));F.name.i.autocomplete='name';
+  f.appendChild(inp('mail',V.f_mail,'email',null,1));F.mail.i.autocomplete='email';F.mail.i.value=LS.get('mf_mail');
+  row(inp('country',V.f_country,'text',null,1),inp('town',V.f_town,'text',null,1));F.country.i.autocomplete='country-name';if(S&&S.town)F.town.i.value=S.town;
+  f.appendChild(inp('pin',V.f_pin,'text'));
+  row(inp('type',V.f_type,null,V.o_type),inp('size',V.f_size,'text'));
+  row(inp('nb',V.f_nb,'number'),inp('dist',V.f_dist,'number'));F.nb.i.inputMode='numeric';F.dist.i.inputMode='numeric';
+  f.appendChild(inp('veg',V.f_veg,'text'));
+  row(inp('why',V.f_why,null,V.o_why),inp('when',V.f_when,'text'));
+  row(inp('acc',V.f_acc,null,V.o_acc),inp('dates',V.f_dates,'text'));
+  f.appendChild(box('mf2-gold','📎 '+V.f_att));
+  const er=el('p','mf2-err');f.appendChild(er);
+  const sb=el('button','mf2-btn','✉️ '+V.f_send);sb.type='submit';f.appendChild(sb);
+  f.onsubmit=e=>{e.preventDefault();er.textContent='';let bad=null;Object.values(F).forEach(x=>{x.i.classList.remove('bad');const v=x.i.value.trim();if(x.req&&(!v||(x.i.type==='email'&&!okMail(v)))){x.i.classList.add('bad');bad=bad||x.i}});
+    if(bad){er.textContent=V.f_req;bad.focus();return}LS.set('mf_mail',F.mail.i.value.trim());
+    const body=Object.values(F).map(x=>x.lab+': '+(x.i.value.trim()||'—')).join('\n')+'\n\n'+V.f_att+'\n\n('+APP+' · '+C.v+')';
+    go(mailto(V.sv_subj+' – '+F.town.i.value.trim(),body))};
+  w.appendChild(codeBox(['visit'],()=>visit()))}
+/* ---------- works block (Israel) ---------- */
+function works(id,open){const W=C.W;if(!W)return null;const c=el('section','mf2-wk mf2');c.id=id;c.dir=DIR;
+  c.appendChild(el('h3','','🛠️ '+W.head));c.appendChild(el('p','mf2-p',W.d));
+  const gr=el('div','mf2-gr');W.g.forEach((g,i)=>{const d=el('details');if(open)d.open=true;d.appendChild(el('summary','',g[0]+' ('+g[1].length+')'));const u=el('ul');g[1].forEach(t=>u.appendChild(el('li','',t)));d.appendChild(u);gr.appendChild(d)});c.appendChild(gr);
+  const a=el('a','mf2-btn','✉️ '+W.b);a.href=mailto(W.subj+(S&&S.town?' – '+S.town:''),W.body);a.dataset.mft='1';c.appendChild(a);return c}
+/* ---------- opening screen: 4 offers ---------- */
+function chooser(){const y=document.querySelector('#vMap > .yaara');const st=$$('steps');if(!y&&!st)return;if($$('mfChoose'))return;css();
+  const c=el('div','mf2-ch mf2');c.id='mfChoose';c.dir=DIR;
+  const pd=paid2();if(pd)c.appendChild(afterPay(pd));
+  c.appendChild(el('h2','',C.ST[0]));const g=el('div','mf2-g');c.appendChild(g);
+  const opt=(gold,badge,n,s,pr,fn)=>{const b=el('button','mf2-o'+(gold?' g':''));b.type='button';if(badge)b.appendChild(el('span','mf2-bd',badge));b.appendChild(el('span','mf2-n',n));b.appendChild(el('span','mf2-s',s));b.appendChild(el('span','mf2-pr',pr));b.onclick=fn;g.appendChild(b)};
+  const toMap=()=>{const m=$$('map')||$$('steps');m&&m.scrollIntoView({behavior:'smooth',block:'start'})};
+  opt(0,'',X.sname,V.blist[1],P.basic,toMap);
+  opt(0,'',X.fname,C.ST[2],P.full,toMap);
+  opt(1,'✦ EXPERT',X.ename,'🎥 '+V.vid,P.expert,expert);
+  opt(1,'',X.vname,V.sv_d.split(/(?<=[.!?。])\s*/)[0],X.q,visit);
+  if(y)y.insertAdjacentElement('afterend',c);else st.insertAdjacentElement('beforebegin',c);
+  const wk=works('mfWorksS',false);if(wk)c.insertAdjacentElement('afterend',wk)}
+/* ---------- paywall: fixed prices ---------- */
+function fixPw(R){const card=R&&R.querySelector('.pw');if(!card||card.dataset.mf2)return;card.dataset.mf2='1';css();const tier=pwTier();
+  const pi=card.querySelector('.pw-i');if(pi)pi.textContent=V.intro;
+  if(tier==='basic'){const h=card.querySelector('h3');if(h)h.textContent=V.up}
+  const old=card.querySelector('.pw-tiers');const fu=old&&old.querySelector('ul');const fname=(old&&old.querySelector('.pw-tn')||{}).textContent||X.fname;const fbtn=(old&&old.querySelector('[data-buy]')||{}).textContent||X.fname;
+  const tw=el('div','mf2-tiers mf2');
+  const tierEl=(t,name,items,btn,best)=>{const d=el('div','mf2-tier'+(best?' best':''));const hd=el('div','mf2-hd');hd.appendChild(el('b','',name));hd.appendChild(el('span','mf2-pr',P[t]));d.appendChild(hd);d.appendChild(el('div','mf2-note',V.fper));
+    const u=el('ul');items.forEach(i=>u.appendChild(el('li','',i)));d.appendChild(u);const b=el('button','btn '+(best?'fire':'pri')+' wide','');b.type='button';b.textContent=btn+' · '+P[t];b.onclick=()=>buy(t,name);d.appendChild(b);return d};
+  if(tier!=='basic')tw.appendChild(tierEl('basic',V.bname,V.blist,V.bbtn,false));
+  tw.appendChild(tierEl('full',fname,fu?[...fu.querySelectorAll('li')].map(l=>l.textContent):[],fbtn,true));
+  if(old)old.replaceWith(tw);else card.appendChild(tw);
+  function buy(t,name){const mi=$$('pwMail');const m=mi&&mi.value.trim();if(!okMail(m)){if(mi){mi.style.outline='2px solid #ff6a6a';mi.focus();mi.scrollIntoView({block:'center'})}return}mi.style.outline='';LS.set('mf_mail',m);
+    go(mailto(APP+' – '+name+' – '+P[t],name+' · '+P[t]+'\n'+V.f_town+': '+(S.town||'')+'\n'+V.f_mail+': '+m+'\n'))}
+  const ok=$$('pwOk');if(ok)ok.onclick=async()=>{const mi=$$('pwMail'),m=mi&&mi.value.trim(),msg=$$('pwMsg');if(!okMail(m)){mi&&mi.focus();return}
+    const c=($$('pwCode').value||'').toUpperCase().replace(/[^A-F0-9]/g,'');let got='';for(const t of ['full','basic','expert','visit'])if(c===(await pwCodeFor(m,t)).replace('-','')){got=t;break}
+    if(got){LS.set('mf_mail',m);unlock(got)}else if(msg)msg.textContent=V.badcode}}
+/* ---------- results: expert + visit + works ---------- */
+function resultsCards(){const R=$$('results');const bd=R&&!R.hidden&&R.querySelector('.sheet .bd');if(!bd)return;
+  if(!$$('mfPrem')){const c=el('div','mf2-card mf2');c.id='mfPrem';c.dir=DIR;const pd=paid2();
+    if(pd)c.appendChild(afterPay(pd));
+    else{c.appendChild(el('div','mf2-tag','✦ MODERN FOREST · EXPERT ✦'));const h=el('div','mf2-h',E.t);h.style.cssText='font-size:19px;margin:6px 0 2px';c.appendChild(h);
+      c.appendChild(el('div','mf2-price',E.p));c.appendChild(el('p','mf2-p','🎥 '+V.vid));const d=el('p','mf2-p',E.d);d.style.cssText='opacity:.9;margin-top:6px';c.appendChild(d);
+      const bg=el('p','mf2-note',V.big);bg.style.marginTop='6px';c.appendChild(bg);
+      const b=el('button','mf2-btn','📋 '+E.b);b.type='button';b.onclick=expert;c.appendChild(b);
+      const v=el('div','mf2-box');v.style.cssText='margin-top:12px;text-align:start';v.appendChild(el('b','mf2-t','🧭 '+V.sv_t+' · '+X.q));v.appendChild(el('p','mf2-p',V.sv_d));const vb=el('button','mf2-btn sec','✉️ '+V.sv_b);vb.type='button';vb.style.marginTop='10px';vb.onclick=visit;v.appendChild(vb);c.appendChild(v)}
+    const pw=bd.querySelector('.pw');const sup=bd.querySelector('.mfx-sup');if(pw)pw.insertAdjacentElement('afterend',c);else if(sup)sup.insertAdjacentElement('beforebegin',c);else bd.appendChild(c)}
+  if(C.W&&!$$('mfWorksR')){const wk=works('mfWorksR',true);const p=$$('mfPrem');p?p.insertAdjacentElement('afterend',wk):bd.appendChild(wk)}}
+function refresh(){['mfChoose','mfWorksS','mfPrem','mfWorksR'].forEach(i=>{const e=$$(i);e&&e.remove()});all()}
+/* ---------- hooks ---------- */
+try{if(typeof paywall==='function'){const PW0=paywall;paywall=function(R){const r=PW0.apply(this,arguments);try{fixPw(R)}catch(e){console.warn(e)}return r}}}catch(e){console.warn(e)}
+/* PDF: summary tier = no budget phases; Israel = works block at the end */
+try{if(typeof mfxCapture==='function'){const CAP=mfxCapture;mfxCapture=async function(){const a=S.ai,basic=pwTier()==='basic';let c;
+  if(basic&&a){S.ai=Object.assign({},a,{milestones:[],totalCost:''})}
+  try{c=await CAP.apply(this,arguments)}finally{S.ai=a}
+  if(!c||!C.W)return c;return pdfWorks(c)}}}catch(e){console.warn(e)}
+function pdfWorks(c){const W=c.width,L=C.W,pad=50,w=W-2*pad,R=C.rtl?W-pad:pad;const t=document.createElement('canvas').getContext('2d');
+  const font=(wt,sz)=>wt+' '+sz+'px Heebo,Arial,sans-serif';
+  const wrap=(x,s,y,lh,draw)=>{const words=String(s).split(/\s+/);let line='';for(const wd of words){const tr=line?line+' '+wd:wd;if(x.measureText(tr).width>w&&line){draw&&x.fillText(line,R,y);y+=lh;line=wd}else line=tr}if(line){draw&&x.fillText(line,R,y);y+=lh}return y};
+  const paint=(x,draw)=>{let y=60;x.direction=DIR;x.textAlign=C.rtl?'right':'left';x.textBaseline='alphabetic';
+    x.fillStyle='#0b3d2a';x.font=font(900,34);y=wrap(x,L.head,y,44,draw);x.fillStyle='#24382d';x.font=font(400,22);y=wrap(x,L.d,y+4,32,draw)+8;
+    L.g.forEach(g=>{x.fillStyle='#0b6b43';x.font=font(800,24);y=wrap(x,g[0],y+10,34,draw);x.fillStyle='#1d2a23';x.font=font(400,20);g[1].forEach(i=>{y=wrap(x,'• '+i,y,29,draw)})});
+    x.fillStyle='#0b3d2a';x.font=font(800,22);y=wrap(x,'✉ '+L.b+': '+M,y+18,32,draw);return y+30};
+  t.canvas.width=W;const hh=paint(t,false);
+  let bottom=c.height;try{const d=c.getContext('2d').getImageData(0,0,W,c.height).data;for(let yy=c.height-1;yy>=0;yy-=2){let blank=true;for(let xx=0;xx<W;xx+=6){const k=(yy*W+xx)*4;if(d[k]<245||d[k+1]<245||d[k+2]<245){blank=false;break}}if(!blank){bottom=Math.min(c.height,yy+30);break}}}catch(_){}
+  const o=document.createElement('canvas');o.width=W;o.height=bottom+hh+20;const x=o.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,W,o.height);x.drawImage(c,0,0);
+  x.save();x.translate(0,bottom);x.fillStyle='#eaf7ef';x.fillRect(pad-20,10,W-2*pad+40,hh);x.fillStyle='#3ee08a';x.fillRect(pad-20,10,W-2*pad+40,6);x.restore();
+  x.save();x.translate(0,bottom+10);paint(x,true);x.restore();return o}
+function all(){css();chooser();resultsCards()}
+let tm=0;new MutationObserver(()=>{clearTimeout(tm);tm=setTimeout(()=>{try{all()}catch(e){console.warn(e)}},200)}).observe(DE,{childList:true,subtree:true});all();
+})()}catch(e){console.warn(e)}
+
+
+/* ===== reliability v2: offline banner + unsaved-report guard ===== */
+try{(function(){const DE=document.documentElement;if(DE.__mfLv2)return;DE.__mfLv2=1;
+const T={he:'אין חיבור לאינטרנט – הניתוח יחזור לפעול כשהחיבור יחזור',ar:'لا يوجد اتصال بالإنترنت – سيعود التحليل للعمل عند عودة الاتصال',en:'No internet connection – analysis will work again once you are back online',es:'Sin conexión a internet – el análisis volverá a funcionar cuando recupere la conexión',pt:'Sem ligação à internet – a análise volta a funcionar quando a ligação voltar',fr:'Pas de connexion internet – l’analyse fonctionnera à nouveau dès le retour de la connexion',it:'Nessuna connessione internet – l’analisi tornerà a funzionare quando la connessione sarà ripristinata',de:'Keine Internetverbindung – die Analyse funktioniert wieder, sobald Sie online sind',hr:'Nema internetske veze – analiza će ponovno raditi kad se veza vrati',tr:'İnternet bağlantısı yok – bağlantı geri geldiğinde analiz yeniden çalışacak',el:'Δεν υπάρχει σύνδεση στο διαδίκτυο – η ανάλυση θα λειτουργήσει ξανά μόλις επανέλθει η σύνδεση',ka:'ინტერნეტთან კავშირი არ არის – ანალიზი კავშირის აღდგენისთანავე იმუშავებს',ja:'インターネットに接続されていません – 接続が戻ると分析を再開できます',ko:'인터넷에 연결되어 있지 않습니다 – 연결되면 분석이 다시 작동합니다',ru:'Нет подключения к интернету – анализ снова заработает, когда связь восстановится'};
+const L=({il:'ar',ma:'ar',sa:'ar'})[MFV]||MFV;const msg=T[L]||T.en;const rtl=['he','ar'].includes(L);
+function bar(){let b=document.getElementById('mfOff');if(navigator.onLine){b&&b.remove();return}if(b)return;b=document.createElement('div');b.id='mfOff';b.dir=rtl?'rtl':'ltr';b.setAttribute('role','status');
+ b.style.cssText='position:fixed;left:10px;right:10px;bottom:calc(74px + env(safe-area-inset-bottom,0px));z-index:2147482000;padding:11px 14px;border-radius:14px;background:#3a1c0c;border:1px solid #ff9d4d;color:#ffe2c9;font:600 14px/1.45 inherit;font-family:inherit;box-shadow:0 8px 24px rgba(0,0,0,.45);text-align:center';
+ b.textContent='📶 '+msg;document.body.appendChild(b)}
+addEventListener('online',bar);addEventListener('offline',bar);setTimeout(bar,800);
+/* warn before leaving while a fresh report is on screen and was not exported */
+let saved=false;document.addEventListener('click',e=>{const t=e.target&&e.target.closest&&e.target.closest('#mfxPdf,#mfxCard,#dlRep');if(t)saved=true},true);
+addEventListener('beforeunload',e=>{try{const R=document.getElementById('results');if(!saved&&S&&S.ai&&R&&!R.hidden){e.preventDefault();e.returnValue='';return ''}}catch(_){}});
+})()}catch(e){console.warn(e)}
 
 /* ===== end upgrade pack ===== */
 /* ===== Modern Forest first-run hook v1 ===== */
