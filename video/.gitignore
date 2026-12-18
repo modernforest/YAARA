@@ -1,0 +1,8 @@
+# render intermediates and outputs (finished intros live in the app repos)
+__pycache__/
+studio/*.wav
+studio/*.m4a
+studio/*.v.mp4
+studio/*.ev.json
+studio/*.tl.json
+studio/intro_*_studio.mp4
