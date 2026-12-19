@@ -279,3 +279,4 @@ bdi.num{unicode-bidi:isolate;direction:ltr;white-space:nowrap}
 @keyframes flick{0%{opacity:.55}11%{opacity:.8}19%{opacity:.6}33%{opacity:.9}47%{opacity:.65}58%{opacity:.85}71%{opacity:.55}84%{opacity:.75}}
 .lsmoke{position:absolute;width:46%;aspect-ratio:1;pointer-events:none;background:var(--smk) center/contain no-repeat;opacity:0;animation:smk 16s linear infinite;will-change:transform,opacity}
 @keyframes smk{0%{opacity:0;transform:translate(0,0) scale(.8)}20%{opacity:.75}80%{opacity:.5}100%{opacity:0;transform:translate(38%,-22%) scale(1.9)}}
+.ch p b.em{color:#ffc23d;font-weight:800}
