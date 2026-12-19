@@ -1,5 +1,5 @@
 /* Modern Forest · יערה app2 · offline cache. Films are never pre-cached (large); they stream from the network. */
-const V='yaara2-v8';
+const V='yaara2-v9';
 const CORE=['./','index.html','css/app.css','js/data.js','js/engine.js','js/ui.js','js/pdf.js','js/screens.js','js/plan.js','js/letters.js','js/main.js','js/demo.json','manifest.webmanifest',
  'fonts/IBMPlexSansHebrew-400-hebrew.woff2','fonts/IBMPlexSansHebrew-500-hebrew.woff2','fonts/IBMPlexSansHebrew-600-hebrew.woff2','fonts/IBMPlexSansHebrew-700-hebrew.woff2','fonts/IBMPlexSansHebrew-400-latin.woff2','fonts/IBMPlexSansHebrew-700-latin.woff2','fonts/Karantina-700-hebrew.woff2','fonts/Karantina-700-latin.woff2',
  'img/logo_dark.webp','img/logo_light.webp','img/yaara.webp','img/ops.webp','img/icon-192.png','img/poster_intro_he.webp','img/poster_film_yaara_he.webp','img/poster_film_friend_he.webp'];

@@ -5,7 +5,7 @@ const U=window.UI,E=window.ENG,C=window.YD.C,{esc,i,$,$$}=U;
 
 /* ---------- films (same films as app/, never autoplay) ---------- */
 const FILMS=[
- {id:'intro',src:'media/intro_he.mp4',poster:'img/poster_intro_he.webp',t:'איך הכל התחיל',s:'מה יערה עושה בשביל היישוב שלכם, מתצלום אוויר ועד תוכנית.',d:'1:40'},
+ {id:'intro',src:'media/intro_he.mp4',poster:'img/poster_intro_he.webp',t:'איך הכל התחיל',s:'מה Modern Forest עושה בשביל היישוב שלכם, מתצלום אוויר ועד תוכנית.',d:'1:40'},
  {id:'yaara',src:'media/film_yaara_he.mp4',poster:'img/poster_film_yaara_he.webp',t:'הסרט של יערה',s:'ילדה שהבית שלה נשרף, וגדלה ללמד איך מצילים בית.',d:'1:11'},
  {id:'friend',src:'media/film_friend_he.mp4',poster:'img/poster_film_friend_he.webp',t:'סרט החברה',s:'שתי חברות, אותה אש. בית אחד נשאר.',d:'1:12'}];
 U.FILMS=FILMS;

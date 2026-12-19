@@ -12,7 +12,7 @@ const img=n=>`img/sc/${n}.webp`;
 const PLAY=()=>E.LS.get('mf_play')==='1';
 let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2600)};
 
-const FILMS=[['media/intro_he_v2.mp4','img/poster_intro_he.webp','איך הכל התחיל','1:40'],['media/film_yaara_he.mp4','img/poster_film_yaara_he.webp','הסרט של יערה','1:11'],['media/film_friend_he.mp4','img/poster_film_friend_he.webp','סרט החברה','1:12']];
+const FILMS=[['media/intro_he.mp4','img/poster_intro_he.webp','איך הכל התחיל','1:40'],['media/film_yaara_he.mp4','img/poster_film_yaara_he.webp','הסרט של יערה','1:11'],['media/film_friend_he.mp4','img/poster_film_friend_he.webp','סרט החברה','1:12']];
 
 /* ================= generic full-screen story ================= */
 function story(slides,{auto=[],onClose,label='סיפור'}={}){const st=$('#story');st.hidden=false;st.setAttribute('role','dialog');st.setAttribute('aria-label',label);
@@ -34,8 +34,8 @@ function opening(){const sp=C.splash;
   return story([
     `<div class="slide"><div class="bg" style="background-image:url(img/yaara.webp)"></div><div class="reveal"><div class="k">MODERN FOREST</div><h1>${esc(sp.name)}</h1><p>${esc(sp.motto)}</p><p style="font-size:15px">${esc(sp.sub)}</p></div></div>`,
     `<div class="slide"><div class="bg" style="background-image:url(img/ops.webp);filter:saturate(.7) brightness(.6)"></div><div class="reveal"><div class="big">${esc(sp.stats[0][0])}<small>${esc(sp.stats[0][1])}</small></div><div class="stat2"><b>${esc(sp.stats[1][0])}</b><span>${esc(sp.stats[1][1])}</span></div><p class="src">${esc(sp.src)}</p></div></div>`,
-    `<div class="slide"><div class="bg" style="background-image:url(img/poster_film_yaara_he.webp);filter:blur(6px) brightness(.45)"></div><div class="reveal"><div class="k">איך זה עובד</div><h2>מתצלום אוויר<br>לתוכנית עבודה</h2>
-      <div class="steps3"><div><i>1</i><span><b>מעלים תצלום של היישוב</b>מסמנים קנה מידה ישירות על התצלום</span></div><div><i>2</i><span><b>יערה סורקת את השטח</b>רצועות החיץ, הברזים והפעולות</span></div><div><i>3</i><span><b>עובדים לפי סדר</b>מה קודם, כמה עולה, ומה המקור הרשמי לכל המלצה</span></div></div></div></div>`,
+    `<div class="slide"><div class="bg" style="background-image:url(img/sc/demo_air.webp);filter:brightness(.5)"></div><div class="reveal"><div class="k">איך זה עובד</div><h2>מתצלום אוויר<br>לתוכנית עבודה</h2>
+      <div class="steps3"><div><i>1</i><span><b>מעלים תצלום של היישוב</b>מסמנים קנה מידה ישירות על התצלום</span></div><div><i>2</i><span><b>Modern Forest סורקת את השטח</b>רצועות החיץ, הברזים והפעולות</span></div><div><i>3</i><span><b>עובדים לפי סדר</b>מה קודם, כמה עולה, ומה המקור הרשמי לכל המלצה</span></div></div></div></div>`,
     `<div class="slide"><div class="bg" style="background-image:url(img/poster_intro_he.webp)"></div><div class="reveal"><h2>בואו נראה<br>איך זה נראה</h2><p>תוכנית לדוגמה של יישוב גובל יער. בלי הרשמה.</p>
       <button class="cta" data-act="plan">לתוכנית לדוגמה</button><button class="cta ghost" data-act="film">▶ איך הכל התחיל · <bdi class="num">1:40</bdi></button></div></div>`
   ],{auto:[5500,6500,8000,0],label:'פתיחה',onClose:()=>E.LS.set('mf2n_seen','1')})}
@@ -65,13 +65,13 @@ function plan(startAt=0){const a=S.ai;if(!a){toast('רגע, טוען…');return
      <p class="txt">${esc(a.summary)}</p></div></div>`,
    ...(real&&mine?[`<div class="slide mapslide"><div class="bg full" style="background-image:url(${mine})"></div><div class="reveal"><div class="k">המפה של ${esc(S.town||'היישוב')}</div><h3>הרצועות והברזים<br>על התצלום שלכם</h3>
      <div class="legend"><span><i style="background:#FF6B2C"></i>רצועה פנימית, עד <bdi class="num">26</bdi> מ׳</span><span><i style="background:#78461e"></i>דרך היקפית</span><span><i style="background:#FFBE50"></i>רצועה חיצונית, עד <bdi class="num">76</bdi> מ׳</span><span><i style="background:#2f7bf5;border-radius:50%"></i>ברז כיבוי, כל <bdi class="num">80</bdi> מ׳</span></div></div></div>`]:[]),
-   `<div class="slide"><div class="bg top" style="background-image:url(${img('p_danger')})"></div><div class="reveal"><div class="k">מאיפה תגיע האש</div><h3 style="font-size:64px">${esc(DIRH[ds.dir]||'מכיוון היער')}</h3><p class="txt">${esc(ds.why||'')}</p><p class="txt">${esc(a.riskWhy)}</p></div></div>`,
+   `<div class="slide"><div class="bg top" style="background-image:url(${img('p_danger2')})"></div><div class="reveal"><div class="k">מאיפה תגיע האש</div><h3 style="font-size:64px">${esc(DIRH[ds.dir]||'מכיוון היער')}</h3><p class="txt">${esc(ds.why||'')}</p><p class="txt">${esc(a.riskWhy)}</p></div></div>`,
    ...shown.map(actSlide),
-   ...(tv==='free'?[`<div class="slide"><div class="bg top" style="background-image:url(${img('h_plan')});filter:blur(3px) brightness(.7)"></div><div class="reveal"><div class="k">עוד <bdi class="num">${n-shown.length}</bdi> פעולות מחכות</div><h3>התוכנית המלאה<br>כבר מוכנה</h3>
+   ...(tv==='free'?[`<div class="slide"><div class="bg top" style="background-image:url(${img('h_plan2')});filter:blur(3px) brightness(.7)"></div><div class="reveal"><div class="k">עוד <bdi class="num">${n-shown.length}</bdi> פעולות מחכות</div><h3>התוכנית המלאה<br>כבר מוכנה</h3>
      <p class="txt">כל הפעולות לפי סדר, העלויות, אבני הדרך, רשת המים והמקור הרשמי לכל המלצה. נפתח אחרי הזמנה ותשלום.</p>
      <button class="cta" data-act="order">לבחירת הדוח · מ־<bdi class="num">${esc(P.P.basic)}</bdi></button><button class="cta ghost" data-act="redeem">כבר שילמתם? הזינו את הקוד</button></div></div>`]:[
    waterSlide(a,tv),
-   `<div class="slide bare"><div class="reveal"><div class="k">הדמיה להמחשה</div><h3>החיץ לא עוצר את האש.<br>הוא מאט אותה.</h3>
+   `<div class="slide"><div class="bg top" style="background-image:url(${img('sim_bg')});height:46%"></div><div class="reveal"><div class="k">הדמיה להמחשה</div><h3>החיץ לא עוצר את האש.<br>הוא מאט אותה.</h3>
      <div class="ba"><div class="no" style="background-image:url(${img('sim_no')})"><span>בלי חיץ: האש מגיעה רציפה עד הבתים</span></div><div class="yes" style="background-image:url(${img('sim_yes')})"><span>עם חיץ: האש מאטה, ויש זמן להשתלט עליה</span></div></div>
      <p class="txt">ספוטים (גיצים) שנוחתים על קרקע נקייה – נכבים. ככה כוחות הכיבוי מגיעים לאש קטנה יותר.</p></div></div>`,
    `<div class="slide"><div class="bg top" style="background-image:url(${img('h_plan2')});height:52%"></div><div class="reveal"><div class="k">סדר הביצוע</div><h3>מהדחוף<br>לחשוב.</h3>
@@ -130,7 +130,7 @@ function film(k){const f=FILMS[k],o=document.createElement('div');o.className='p
 /* ================= home feed ================= */
 function feed(){const sv=C.services.g[0][1];
   const CH=[
-   ['h_plan','התוכנית לדוגמה','יישוב אחד.<br>תוכנית אחת.','מה עושים קודם, כמה זה עולה, ומה המקור הרשמי לכל המלצה.',`<button class="cta" data-f="plan">לצפייה בתוכנית</button>`],
+   ['h_plan2','התוכנית לדוגמה','יישוב אחד.<br>תוכנית אחת.','מה עושים קודם, כמה זה עולה, ומה המקור הרשמי לכל המלצה.',`<button class="cta" data-f="plan">לצפייה בתוכנית</button>`],
    ['h_yours','היישוב שלכם','מתצלום אוויר<br>לתוכנית עבודה','מעלים תצלום של היישוב או של הבית, ומקבלים סדר עדיפויות, עלויות ומקורות.',`<button class="cta" data-f="new">להתחיל · תצלום אוויר</button><button class="cta ghost" data-f="order">מחירים · מ־<bdi class="num">${esc(P.P.basic)}</bdi></button>`],
    ['h_break','קווי חיץ','החיץ לא עוצר<br>את האש','הוא מאט אותה, ונותן לכוחות הכיבוי זמן להשתלט עליה.',`<button class="cta ghost" data-f="fire">איך זה נראה</button>`],
    ['run','הסרטים','שלושה<br>סיפורים','',`<div class="films">${FILMS.map((f,i)=>`<button data-film="${i}" style="background-image:url(${f[1]})" aria-label="${esc(f[2])}, ${f[3]}"><i>▶</i><span>${esc(f[2])}<br><bdi class="num">${f[3]}</bdi></span></button>`).join('')}</div>`],
