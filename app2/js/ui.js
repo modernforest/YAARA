@@ -7,7 +7,7 @@ U.$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=U.esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 U.MAIL='modernforest.global@gmail.com';
 U.mailto=(subject,body='')=>`mailto:${U.MAIL}?subject=${encodeURIComponent(subject)}${body?'&body='+encodeURIComponent(body):''}`;
-U.n=v=>`<bdi class="n">${esc(v)}</bdi>`;
+U.n=v=>`<bdi class="num">${esc(v)}</bdi>`;
 U.theme=()=>document.documentElement.dataset.theme==='day'?'day':'night';
 U.logo=(h=48,cls='logo')=>`<img class="${cls}" src="img/${U.theme()==='day'?'logo_light':'logo_dark'}.webp" alt="Modern Forest" height="${h}" style="height:${h}px;width:auto" decoding="async">`;
 
