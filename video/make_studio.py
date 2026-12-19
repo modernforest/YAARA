@@ -548,8 +548,12 @@ def gen_endcard(sh, n):
         return out + ([cur] if cur else [])
     y = by1 + 44
     if sh.get('tag'):
-        ft = font(31, 'SemiBold')
-        for ln in wrap(sh['tag'], ft, W - 110): cline(y, ln, ft, (236, 230, 216, 255)); y += 44
+        # each part of the tagline on one line: shrink first, wrap only below 22 px
+        parts = [x.strip() for x in sh['tag'].split('|')]; tz = 31
+        def pw(t, f): return dx.textlength(t, font=f, direction='rtl' if is_rtl_word(t) else 'ltr')
+        while tz > 22 and max(pw(x, font(tz, 'SemiBold')) for x in parts) > W - 70: tz -= 1
+        ft = font(tz, 'SemiBold')
+        for ln in wrap(sh['tag'], ft, W - 70): cline(y, ln, ft, (236, 230, 216, 255)); y += int(tz * 1.42)
         y += 18
     if sh.get('works'):
         fw = font(40 if sh.get('works_big') else 32, 'ExtraBold')
