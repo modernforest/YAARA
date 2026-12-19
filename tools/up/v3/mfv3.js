@@ -15,7 +15,7 @@ const fp=n=>VAR==='he'?'₪'+n:EUR?(String(n).replace('.',',')+' €'):('$'+n);
 const MAIL='modernforest.global@gmail.com';
 const LEAD=String(window.MF_LEAD||'https://mf-lead.modanyshay.workers.dev').replace(/\/+$/,'');
 const APPN=window.MFV3_APP||(VAR==='he'?'Yaara':'Sylvia');
-const PLAY=()=>{try{return /[?&]src=play\b/.test(location.search)||localStorage.getItem('mfPlay')==='1'}catch(_){return false}};
+const PLAY=()=>{try{return /[?&]src=play\b/.test(location.search)||localStorage.getItem('mfPlay')==='1'||localStorage.getItem('mf_play')==='1'}catch(_){return false}};
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(_){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}}};
 const st=()=>LS.get('mfv3',{});const save=o=>{const s=Object.assign(st(),o);LS.set('mfv3',s);return s};
 const t=(k,o)=>{let s=T[k]==null?'':String(T[k]);if(o)for(const x in o)s=s.split('{'+x+'}').join(o[x]);if(T.dir==='rtl')s=s.replace(/Modern Forest/g,'\u2068Modern Forest\u2069');return s};
@@ -78,6 +78,10 @@ function choiceEl(onDone,inGate){const w=mk('div','v3 v3-ch'+(inGate?' ingate':'
 function prefill(){const c=st().c||{};const set=(id,v)=>{const e=$(id);if(e&&!e.value&&v)e.value=v};
   set('pwMail',c.mail);set('lName',c.name);set('lTel',c.tel);set('lMail',c.mail);set('lAddr',c.addr);set('cName',c.name);set('cTel',c.tel)}
 
+/* ---------- live photo box instead of the browser file button ---------- */
+function fileUI(fi){if(!fi||fi.__v3f)return fi;fi.__v3f=1;fi.classList.add('v3-fin');const bx=mk('span','v3-fbox','<span class="v3-fic" aria-hidden="true">📷</span><span class="v3-fth"></span><b class="v3-fpl" aria-hidden="true">+</b>');fi.insertAdjacentElement('afterend',bx);
+  fi.addEventListener('change',()=>{const th=bx.querySelector('.v3-fth');th.innerHTML='';const fs=[...(fi.files||[])].slice(0,6);bx.classList.toggle('has',fs.length>0);
+    fs.forEach(f=>{const i=mk('i');if(/^image\//.test(f.type)){const u=URL.createObjectURL(f);i.style.backgroundImage=`url("${u}")`}else i.textContent='📄';th.appendChild(i)})});return fi}
 /* ---------- services ---------- */
 function svBtn(){const b=mk('button','v3 v3-svb');b.type='button';b.dir=RTL?'rtl':'ltr';b.innerHTML=`<span class="v3-fl" aria-hidden="true"><i></i><i></i><i></i></span><span class="v3-svt"><b>🔥 ${esc(t('sv_btn'))}</b><small>${esc(t('sv_sub'))}</small></span>`;b.onclick=openServices;return b}
 function openServices(){const o=sheet('v3-svs');xbtn(o);const B=o.body;
@@ -89,7 +93,7 @@ function openServices(){const o=sheet('v3-svs');xbtn(o);const B=o.body;
     B.appendChild(mk('h2','v3-svf','🔥 '+esc(s[1])));if(s[2])B.appendChild(mk('p','v3-s',esc(s[2])));
     const f=mk('div','v3-form');const fs=[['name',t('c_name'),'text',1,c.name],['tel',t('c_tel'),'tel',1,c.tel],['mail',t('c_mail'),'email',1,c.mail],['town',t('sv_town'),'text',1,c.addr]].concat((s[3]||[]).map(x=>[x[0],x[1],'text',0,''])).concat([['desc',t('sv_desc'),'area',0,'']]);
     fs.forEach(([id,lab,ty,req,val])=>{const l=mk('label','',esc(lab)+(req?' *':''));const i=ty==='area'?mk('textarea'):mk('input');if(ty!=='area')i.type=ty;else i.rows=3;i.dataset.f=id;i.dataset.l=lab;i.value=val||'';if(ty==='email'){i.dir='ltr';i.inputMode='email'}if(ty==='tel')i.inputMode='tel';l.appendChild(i);f.appendChild(l)});
-    const la=mk('label','',esc(t('sv_att')));const fi=mk('input');fi.type='file';fi.multiple=true;fi.accept='image/*,application/pdf';la.appendChild(fi);f.appendChild(la);B.appendChild(f);
+    const la=mk('label','',esc(t('sv_att')));const fi=mk('input');fi.type='file';fi.multiple=true;fi.accept='image/*,application/pdf';la.appendChild(fi);fileUI(fi);f.appendChild(la);B.appendChild(f);
     const er=mk('p','v3-err');B.appendChild(er);const row=mk('div','v3-row');const go=mk('button','v3-btn fire',esc(t('sv_go')));go.type='button';const bk=mk('button','v3-btn sec',esc(t('c_back')));bk.type='button';bk.onclick=list;row.appendChild(go);row.appendChild(bk);B.appendChild(row);
     go.onclick=async()=>{const v={},F={};f.querySelectorAll('[data-f]').forEach(i=>{v[i.dataset.f]=i.value.trim();if(i.value.trim())F[i.dataset.l]=i.value.trim()});
       if(!v.name||!okTel(v.tel)||!okMail(v.mail)||!v.town){er.textContent=t('c_err');return}er.textContent='';go.disabled=true;go.textContent='…';
@@ -198,7 +202,7 @@ function forLine(){const s=st();if(!(s.kind==='one'||s.kind==='two')||!s.c)retur
 function stampPages(fn){return async function(){const line=forLine();if(!line)return fn.apply(this,arguments);const TB=HTMLCanvasElement.prototype.toBlob;
   HTMLCanvasElement.prototype.toBlob=function(cb,type,q){try{if(type==='image/jpeg'&&this.width>300&&!this.__v3s){this.__v3s=1;const x=this.getContext('2d'),W=this.width,H=this.height,fh=Math.max(18,Math.round(W*.022));x.save();x.fillStyle='#fff';x.fillRect(0,H-fh*1.5,W,fh*1.5);x.fillStyle='#0b3d2a';x.font=`700 ${fh*.62}px Heebo,Inter,Cairo,sans-serif`;x.textAlign='center';x.direction=RTL?'rtl':'ltr';x.fillText(line,W/2,H-fh*.5);x.restore()}}catch(_){}return TB.call(this,cb,type,q)};
   try{return await fn.apply(this,arguments)}finally{HTMLCanvasElement.prototype.toBlob=TB}}}
-window.MFV3=Object.assign(window.MFV3||{},{st,save,send,flush,openServices,markPlot,openQ,qCard,qDraw,qPrompt,forLine,stampPages,valueLine,choiceEl,svBtn,projectScreen,fp,PR,t,kname,kprice,inZone,LS,failBox,mailto,contactFields,fileB64,blobB64,IL,SYL,VAR,PLAY,QON,QPH,sheet,xbtn,mk,esc,okMail,okTel,prefill,RTL,T,APPN,MAIL,qA});
+window.MFV3=Object.assign(window.MFV3||{},{fileUI,st,buildZone,evalZone,areaText,save,send,flush,openServices,markPlot,openQ,qCard,qDraw,qPrompt,forLine,stampPages,valueLine,choiceEl,svBtn,projectScreen,fp,PR,t,kname,kprice,inZone,LS,failBox,mailto,contactFields,fileB64,blobB64,IL,SYL,VAR,PLAY,QON,QPH,sheet,xbtn,mk,esc,okMail,okTel,prefill,RTL,T,APPN,MAIL,qA});
 
 })()}catch(e){console.warn('mfv3',e)}
 /* ===== end v3 core ===== */

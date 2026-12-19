@@ -85,3 +85,11 @@ body.day .v3-ch,body.day .v3-chip{color:#eef6f0}
 html[lang^=ja] .v3 :is(h2,p,span,b,small,button),html[lang^=ja] .v3-sh :is(h2,p,span,b,small,button){word-break:normal;line-break:strict}
 nav .in{max-width:100vw;box-sizing:border-box}nav .in>button{min-width:0;flex:1 1 0}nav .in>button>span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 html,body{overflow-x:clip}
+.v3-fin{position:absolute!important;opacity:0!important;width:1px!important;height:1px!important;pointer-events:none}
+.v3-fbox{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;min-height:92px;margin-top:6px;padding:10px;border-radius:16px;border:1.5px dashed #ffc23d;cursor:pointer;overflow:hidden;
+ background:linear-gradient(110deg,rgba(255,194,61,.06) 20%,rgba(255,194,61,.22) 40%,rgba(255,194,61,.06) 60%) 0 0/250% 100%,#0e2418;animation:v3sh 3.2s linear infinite}
+@keyframes v3sh{to{background-position:-250% 0,0 0}}
+.v3-fic{font-size:34px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}.v3-fpl{position:absolute;inset-inline-end:10px;bottom:6px;color:#ffc23d;font-size:22px}
+.v3-fth{display:flex;flex-wrap:wrap;gap:6px}.v3-fth i{width:64px;height:64px;border-radius:10px;background:#1d3a2a center/cover;display:grid;place-items:center;font-style:normal;font-size:26px;border:1px solid #2f5a43}
+.v3-fbox.has .v3-fic{display:none}
+@media (prefers-reduced-motion:reduce){.v3-fbox{animation:none}}
