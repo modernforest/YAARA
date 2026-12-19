@@ -1,0 +1,384 @@
+{
+ "lang": "tr",
+ "rtl": false,
+ "bpm": 80,
+ "shots": [
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-01_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Bu benim de başıma geldi. En yakın arkadaşımın da."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "En",
+      "yakın",
+      "arkadaşımın"
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-02_1080p_t2.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "dip",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Yangından sonra bir köye taşındık. O, karşı evde oturuyordu."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-03_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Her gece – fenerle iki kez yanıp sönme. Bu bizim “iyi geceler”imizdi."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-04_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Onlarda odunlar duvara dayalıydı. Babasına söyledim. Gülümsedi: “Yazdan sonra hallederiz.”"
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-05_1080p_t2.mp4",
+   "t0": 0.5,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "punch",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Yaz erken geldi. Ve onunla birlikte – sıçrama yangınları (kıvılcımlar)."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-05b_1080p_t1.mp4",
+   "t0": 1.0,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Tam oraya düştüler. Duvarın dibindeki odun yığınına."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-06_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "whip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Gecenin ortasında tahliye edildik. Her aile ayrı bir arabada."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-07_1080p_t2.mp4",
+   "t0": 0.5,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Vedalaşamadık."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "Vedalaşamadık."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-12_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "fire_far"
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-08_1080p_t1.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "dip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Aynı ateş. Aynı rüzgâr. Avlusu temiz olan ev – ayakta kaldı."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "ayakta",
+      "kaldı."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-09_1080p_t2.mp4",
+   "t0": 0.3,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "O, uzak bir şehre taşındı. Her gece fenerimi yakıp söndürdüm. Kimse cevap vermedi."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 4,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Onun evini yakan ateş değildi."
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.2
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "Hazırlıksızlıktı."
+     ],
+     "accent": [
+      "Hazırlıksızlıktı."
+     ],
+     "size": 64,
+     "y": 0.53,
+     "atb": 1.6
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S1_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Temiz zemine düşen sıçrama yangınları (kıvılcımlar) söner."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "söner."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S2_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Yangın şeridi ateşi yavaşlatır – böylece kontrol altına alınabilir."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "kontrol",
+      "altına",
+      "alınabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-10_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 7,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "leak",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Bugün Modern Forest'ta evden eve dolaşıyorum. Ve hazır olan her evde biri cevap veriyor."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "cevap",
+      "veriyor."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "prices",
+   "beats": 8,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "Fiyatlar",
+   "title": "Tek seferlik ödeme",
+   "rows": [
+    [
+     "Özet",
+     "$10"
+    ],
+    [
+     "Tam rapor",
+     "$15"
+    ],
+    [
+     "Uzman raporu",
+     "$99"
+    ],
+    [
+     "Yerinde ziyaret",
+     "Teklif üzerine"
+    ]
+   ],
+   "hi": 2,
+   "badge": "Önerilen",
+   "card_t0": 1.0
+  },
+  {
+   "k": "endcard",
+   "beats": 9,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9,
+   "email": "modernforest.global@gmail.com"
+  }
+ ],
+ "fam": "OpenSans"
+}

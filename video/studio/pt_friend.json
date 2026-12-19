@@ -1,0 +1,385 @@
+{
+ "lang": "pt",
+ "rtl": false,
+ "bpm": 80,
+ "shots": [
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-01_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Aconteceu-me a mim. E à minha melhor amiga."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "melhor",
+      "amiga."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-02_1080p_t2.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "dip",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Depois do incêndio mudámo-nos para uma aldeia. Ela morava na casa em frente."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-03_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Todas as noites, dois sinais com a lanterna. Era o nosso «boa noite»."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-04_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Em casa dela, a lenha estava encostada à parede. Disse ao pai dela. Ele sorriu: «Depois do verão tratamos disso.»"
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-05_1080p_t2.mp4",
+   "t0": 0.5,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "punch",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "O verão chegou cedo. E com ele, os focos secundários (faúlhas)."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-05b_1080p_t1.mp4",
+   "t0": 1.0,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Caíram exatamente ali. Na lenha encostada à parede."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-06_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "whip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Fomos evacuados a meio da noite. Cada família num carro diferente."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-07_1080p_t2.mp4",
+   "t0": 0.5,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Não chegámos a despedir-nos."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "despedir-nos."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-12_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "fire_far"
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-08_1080p_t1.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "dip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "O mesmo fogo. O mesmo vento. A casa com o quintal limpo ficou de pé."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "ficou",
+      "de",
+      "pé."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-09_1080p_t2.mp4",
+   "t0": 0.3,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Ela mudou-se para uma cidade distante. Todas as noites eu fazia sinais. Ninguém respondia."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 4,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Não foi o fogo que queimou a casa dela."
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.2
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "Foi a falta de preparação."
+     ],
+     "accent": [
+      "Foi",
+      "a",
+      "falta",
+      "de",
+      "preparação."
+     ],
+     "size": 64,
+     "y": 0.53,
+     "atb": 1.6
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S1_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Focos secundários (faúlhas) que caem em terreno limpo apagam-se."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "apagam-se."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S2_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Uma faixa corta-fogo abranda o fogo – e assim é possível controlá-lo."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "controlá-lo."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-10_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 7,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "leak",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Hoje, na Modern Forest, vou de casa em casa. E em cada casa preparada, alguém responde."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "responde."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "prices",
+   "beats": 8,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "Preços",
+   "title": "Pagamento único",
+   "rows": [
+    [
+     "Resumo",
+     "10 €"
+    ],
+    [
+     "Relatório completo",
+     "15 €"
+    ],
+    [
+     "Relatório do especialista",
+     "99 €"
+    ],
+    [
+     "Visita ao local",
+     "Orçamento por pedido"
+    ]
+   ],
+   "hi": 2,
+   "badge": "Recomendado",
+   "card_t0": 1.0
+  },
+  {
+   "k": "endcard",
+   "beats": 9,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9,
+   "email": "modernforest.global@gmail.com"
+  }
+ ],
+ "fam": "OpenSans"
+}

@@ -1,0 +1,381 @@
+{
+ "lang": "ka",
+ "rtl": false,
+ "bpm": 80,
+ "shots": [
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-01_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "ეს მეც შემემთხვა. და ჩემს საუკეთესო მეგობარსაც."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "საუკეთესო",
+      "მეგობარსაც."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-02_1080p_t2.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "dip",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "ხანძრის შემდეგ სოფელში გადავედით. ის მოპირდაპირე სახლში ცხოვრობდა."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-03_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "ყოველ ღამე – ფანრით ორი აციმციმება. ეს იყო ჩვენი „ღამე მშვიდობისა“."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-04_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "მათთან შეშა კედელზე იყო მიყუდებული. მამამისს ვუთხარი. გაიღიმა: „ზაფხულის მერე მივხედავთ.“"
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-05_1080p_t2.mp4",
+   "t0": 0.5,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "punch",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "ზაფხული ადრე მოვიდა. და მასთან ერთად – ახალი კერები (ნაპერწკლები)."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-05b_1080p_t1.mp4",
+   "t0": 1.0,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "ისინი ზუსტად იქ დაეცნენ. კედელთან დაწყობილ შეშაზე."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-06_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "whip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "შუაღამისას გაგვიყვანეს. ყოველი ოჯახი – სხვადასხვა მანქანაში."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-07_1080p_t2.mp4",
+   "t0": 0.5,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "დამშვიდობებაც ვერ მოვასწარით."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "დამშვიდობებაც"
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-12_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "fire_far"
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-08_1080p_t1.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "dip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "იგივე ცეცხლი. იგივე ქარი. სუფთა ეზოიანი სახლი – გადარჩა."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "გადარჩა."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-09_1080p_t2.mp4",
+   "t0": 0.3,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "ის შორეულ ქალაქში გადავიდა. ყოველ ღამე ვაციმციმებდი. არავინ პასუხობდა."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 4,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "მისი სახლი ცეცხლმა არ დაწვა."
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.2
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "მოუმზადებლობამ დაწვა."
+     ],
+     "accent": [
+      "მოუმზადებლობამ",
+      "დაწვა."
+     ],
+     "size": 64,
+     "y": 0.53,
+     "atb": 1.6
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S1_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "სუფთა მიწაზე დაცემული ახალი კერები (ნაპერწკლები) ქრება."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "ქრება."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S2_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "ცეცხლგამყოფი ზოლი ცეცხლს ანელებს – და მისი კონტროლი შესაძლებელია."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "კონტროლი",
+      "შესაძლებელია."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-10_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 7,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "leak",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "დღეს Modern Forest-ში სახლიდან სახლში დავდივარ. და ყოველ მომზადებულ სახლში – ვიღაც პასუხობს."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "პასუხობს."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "prices",
+   "beats": 8,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "ფასები",
+   "title": "ერთჯერადი გადახდა",
+   "rows": [
+    [
+     "მოკლე ანგარიში",
+     "$10"
+    ],
+    [
+     "სრული ანგარიში",
+     "$15"
+    ],
+    [
+     "ექსპერტის ანგარიში",
+     "$99"
+    ],
+    [
+     "ვიზიტი ადგილზე",
+     "ფასი მოთხოვნით"
+    ]
+   ],
+   "hi": 2,
+   "badge": "რეკომენდებული",
+   "card_t0": 1.0
+  },
+  {
+   "k": "endcard",
+   "beats": 9,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9,
+   "email": "modernforest.global@gmail.com"
+  }
+ ],
+ "fam": "NotoSansGeorgian"
+}

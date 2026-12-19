@@ -1,0 +1,335 @@
+{
+ "lang": "en",
+ "rtl": false,
+ "bpm": 80,
+ "shots": [
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-02_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "I was eight. We lived in a lone house, deep in the forest."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-03a_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "A fire broke out in the woods nearby. Dad said there was nothing to worry about."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-03_1080p_t4.mp4",
+   "t0": 1.2,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "embers",
+   "embers": 18,
+   "ember_op": 0.5,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "They fell from the sky, burning."
+     ],
+     "atb": 0.4,
+     "kick": "Then came the spot fires (embers)"
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-04_1080p_t3.mp4",
+   "t0": 1.0,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "punch",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "They landed in the neglected yard. In the dry grass. On the woodpile by the wall."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-05_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 4,
+   "mv": "tiltU",
+   "amt": 0.06,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "The pines had branches down to the ground. The fire climbed them to the roof."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-06_1080p_t2.mp4",
+   "t0": 1.4,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "whip",
+   "amb": "fire_far"
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-07_1080p_t4.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.03,
+   "act": "break",
+   "tr": "blur",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "We got out."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-08_1080p_t3.mp4",
+   "t0": 0.0,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.03,
+   "act": "break",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "The house didn't."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "didn't."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 4,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "The fire didn't burn our house down."
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.2
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "Being unprepared did."
+     ],
+     "accent": [
+      "Being",
+      "unprepared",
+      "did."
+     ],
+     "size": 64,
+     "y": 0.53,
+     "atb": 1.6
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-09_1080p_t2.mp4",
+   "t0": 0.0,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "leak",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Today, at Modern Forest, I teach people how to save their homes."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-10_1080p_t3.mp4",
+   "t0": 0.3,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "cut",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Move the wood away from the walls. Clear the yard. Raise the canopy."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S1_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Spot fires (embers) that land on clean ground die out."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "die",
+      "out."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S2_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "A firebreak slows the fire – so it can be brought under control."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "brought",
+      "under",
+      "control."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "prices",
+   "beats": 8,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "Pricing",
+   "title": "One-time payment",
+   "rows": [
+    [
+     "Summary",
+     "$10"
+    ],
+    [
+     "Full report",
+     "$15"
+    ],
+    [
+     "Expert report",
+     "$99"
+    ],
+    [
+     "On-site visit",
+     "Quote on request"
+    ]
+   ],
+   "hi": 2,
+   "badge": "RECOMMENDED",
+   "card_t0": 1.0
+  },
+  {
+   "k": "endcard",
+   "beats": 9,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9,
+   "email": "modernforest.global@gmail.com"
+  }
+ ],
+ "fam": "OpenSans"
+}

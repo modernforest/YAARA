@@ -1,0 +1,332 @@
+{
+ "lang": "ka",
+ "rtl": false,
+ "bpm": 80,
+ "shots": [
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-02_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "რვა წლის ვიყავი. ტყის სიღრმეში, მარტოხელა სახლში ვცხოვრობდით."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-03a_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "ახლომახლო ტყეში ხანძარი გაჩნდა. მამამ თქვა, სანერვიულო არაფერიაო."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-03_1080p_t4.mp4",
+   "t0": 1.2,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "embers",
+   "embers": 18,
+   "ember_op": 0.5,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "ისინი ციდან ცვიოდნენ, ანთებულები."
+     ],
+     "atb": 0.4,
+     "kick": "მერე კი ახალი კერები გაჩნდა (ნაპერწკლები)"
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-04_1080p_t3.mp4",
+   "t0": 1.0,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "punch",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "ისინი მოუვლელ ეზოში დაეცნენ. მშრალ ბალახზე. კედელთან დაწყობილ შეშაზე."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-05_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 4,
+   "mv": "tiltU",
+   "amt": 0.06,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "ფიჭვებს ტოტები მიწამდე ჰქონდათ. მათზე ცეცხლი სახურავამდე ავიდა."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-06_1080p_t2.mp4",
+   "t0": 1.4,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "whip",
+   "amb": "fire_far"
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-07_1080p_t4.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.03,
+   "act": "break",
+   "tr": "blur",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "გადავრჩით."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-08_1080p_t3.mp4",
+   "t0": 0.0,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.03,
+   "act": "break",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "სახლი – ვერა."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "ვერა."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 4,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "ჩვენი სახლი ცეცხლმა არ დაწვა."
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.2
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "მოუმზადებლობამ დაწვა."
+     ],
+     "accent": [
+      "მოუმზადებლობამ",
+      "დაწვა."
+     ],
+     "size": 64,
+     "y": 0.53,
+     "atb": 1.6
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-09_1080p_t2.mp4",
+   "t0": 0.0,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "leak",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "დღეს Modern Forest-ში ვასწავლი, როგორ გადავარჩინოთ სახლი."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-10_1080p_t3.mp4",
+   "t0": 0.3,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "cut",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "შეშას კედლებს ვაშორებთ. ეზოს ვასუფთავებთ. ხეებს ქვედა ტოტებს ვაჭრით."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S1_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "სუფთა მიწაზე დაცემული ახალი კერები (ნაპერწკლები) ქრება."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "ქრება."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S2_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "ცეცხლგამყოფი ზოლი ცეცხლს ანელებს – და მისი კონტროლი შესაძლებელია."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "კონტროლი",
+      "შესაძლებელია."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "prices",
+   "beats": 8,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "ფასები",
+   "title": "ერთჯერადი გადახდა",
+   "rows": [
+    [
+     "მოკლე ანგარიში",
+     "$10"
+    ],
+    [
+     "სრული ანგარიში",
+     "$15"
+    ],
+    [
+     "ექსპერტის ანგარიში",
+     "$99"
+    ],
+    [
+     "ვიზიტი ადგილზე",
+     "ფასი მოთხოვნით"
+    ]
+   ],
+   "hi": 2,
+   "badge": "რეკომენდებული",
+   "card_t0": 1.0
+  },
+  {
+   "k": "endcard",
+   "beats": 9,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9,
+   "email": "modernforest.global@gmail.com"
+  }
+ ],
+ "fam": "NotoSansGeorgian"
+}

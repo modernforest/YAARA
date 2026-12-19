@@ -5,7 +5,7 @@ are driven by motion (whip, punch, flash, dip). The typography is animated word 
 behind a mask. The script writes the picture (<out>.v.mp4) and an event list
 (<out>.ev.json) that make_studio_audio.py turns into the soundtrack.
 usage: make_studio.py <spec.json> <out.mp4> [--still t1,t2,...] [--fast]"""
-import re, json, sys, subprocess, math, glob, os
+import json, sys, subprocess, math, glob, os
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -22,7 +22,18 @@ FONT_LAT = '/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wgh
 CJK = spec.get('cjk', False)
 _fc = {}
 
+FAM = spec.get('fam')      # static family in assets/fonts (OpenSans, NotoSansArabic, NotoSansGeorgian) or CJK-JP / CJK-KR
+CJKW = {'ExtraBold': 'Black', 'Bold': 'Bold', 'SemiBold': 'Medium', 'Regular': 'Regular'}
+
 def font(sz, w='ExtraBold', path=None, idx=None):
+    if path is None and FAM:
+        key = (FAM, sz, w)
+        if key not in _fc:
+            if FAM.startswith('CJK'):
+                _fc[key] = ImageFont.truetype(f'/usr/share/fonts/opentype/noto/NotoSansCJK-{CJKW[w]}.ttc', sz, index=0 if FAM == 'CJK-JP' else 1)
+            else:
+                _fc[key] = ImageFont.truetype(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets/fonts', f'{FAM}-{w}.ttf'), sz)
+        return _fc[key]
     p = path or FONT; key = (p, sz, w, idx)
     if key in _fc: return _fc[key]
     if not os.path.exists(p):   # fallback: static instances shipped in assets/fonts (OFL)
@@ -93,7 +104,68 @@ def blit(frame, wd, x, y, op, clip=None, scale=1.0, sh=0.75):
     reg = reg * (1 - sa[..., None]) + sc * sa[..., None]
     frame[fy0:fy1, fx0:fx1] = (reg * 255).astype(np.uint8)
 
+def split_bidi(w):
+    """RTL paragraphs: split a word at script boundaries (Hebrew/Arabic vs latin/digits) and split
+    punctuation off latin runs, so each token has one direction. Tokens after the first are glued."""
+    def cls(c):
+        if '\u0590' <= c <= '\u08ff': return 'R'
+        if c.isalnum(): return 'L'
+        return 'N'
+    toks, cur, cd = [], '', None
+    for c in w:
+        k = cls(c)
+        if cur and k != 'N' and cd not in (None, 'N') and k != cd:
+            toks.append(cur); cur, cd = c, k
+        elif cur and cd == 'L' and k == 'N':
+            toks.append(cur); cur, cd = c, 'N'
+        else:
+            cur += c
+            if k != 'N': cd = k
+            elif cd is None: cd = 'N'
+    if cur: toks.append(cur)
+    return toks
+
+def bidi_visual(row, sp):
+    """row: Word tokens in logical order (wd.glue = no space before it). RTL paragraph.
+    Returns [(wd, x_offset)] left to right and the line width."""
+    def d0(t):
+        if is_rtl_word(t): return 'R'
+        if any(c.isalnum() for c in t): return 'L'
+        return 'N'
+    dirs = [d0(w.txt) for w in row]
+    strong = list(dirs)
+    for i, d in enumerate(dirs):
+        if d == 'N':
+            p = next((strong[j] for j in range(i - 1, -1, -1) if strong[j] != 'N'), 'R')
+            n = next((strong[j] for j in range(i + 1, len(strong)) if strong[j] != 'N'), 'R')
+            dirs[i] = p if p == n else 'R'
+    runs = []
+    for wd, d in zip(row, dirs):
+        if d == 'L' and runs and runs[-1][0] == 'L': runs[-1][1].append(wd)
+        else: runs.append([d, [wd]])
+    x, out = 0.0, []
+    vis = list(reversed(runs))
+    for ri, (d, ws) in enumerate(vis):
+        if ri:   # boundary: between this run (logically earlier) and the run on its left (logically later)
+            x += 0 if vis[ri - 1][1][0].glue else sp
+        for k, wd in enumerate(ws):
+            if k: x += 0 if wd.glue else sp
+            out.append((wd, x)); x += wd.w
+    return out, x
+
 def split_words(s):
+    if CJK and spec.get('lang') == 'ja':
+        try:   # Japanese: natural phrase chunks (BudouX), punctuation never opens a chunk
+            import budoux
+            out = []
+            for ch in budoux.load_default_japanese_parser().parse(s):
+                ch = ch.strip()
+                if out and ch and ch[0] in '、。，・：！？」）』':
+                    out[-1] += ch[0]; ch = ch[1:]
+                if ch: out.append(ch)
+            return out
+        except ImportError:
+            pass
     if CJK:
         # CJK: break into short chunks at punctuation / every few characters, keep latin runs intact
         out, cur = [], ''
@@ -102,37 +174,16 @@ def split_words(s):
             if ch in '、。，,・：:！？!?」）)' or (len(cur) >= 4 and ch != ' ' and not ch.isascii()):
                 out.append(cur.strip()); cur = ''
         if cur.strip(): out.append(cur.strip())
-        # kinsoku: closing punctuation / small kana never open a line
-        res = []
-        for w in out:
-            if not w: continue
-            while res and w and w[0] in '、。，,・：:！？!?」）)ーっゃゅょァィゥェォッャュョぁぃぅぇぉ':
-                res[-1] += w[0]; w = w[1:]
-            if w: res.append(w)
-        return res
+        return [w for w in out if w]
     # a lone dash stays with the word before it, so it never opens a line (in RTL it would
     # also land on the wrong side)
     out = []
+    pend = ''
     for w in s.split():
-        if w in ('–', '-', '—') and out: out[-1] += ' ' + w
-        # Hebrew prefix + maqaf + latin word ("ב־Modern"): split, so the latin words stay one
-        # left-to-right run ("Modern Forest") and the prefix sits glued to its right side
-        elif RTL and re.match(r'^[\u0590-\u05ff]+־[A-Za-z]', w):
-            i = w.index('־') + 1; out += [w[:i], w[i:]]
-        # latin word with trailing punctuation inside RTL text: the mark belongs to the RTL flow,
-        # so it is drawn on the left side of the latin run ("Modern Forest" + ",")
-        elif RTL and re.match(r'^[A-Za-z][A-Za-z0-9]*[,.:;!?]$', w):
-            out += [w[:-1], w[-1]]
-        else: out.append(w)
-    # the brand never breaks across lines
-    res = []
-    for w in out:
-        if res and res[-1] == 'Modern' and w.startswith('Forest'): res[-1] += ' ' + w
-        else: res.append(w)
-    return res
-
-def glued(txt): return txt.endswith('־')   # a prefix token: no space between it and the next word
-def ismark(txt): return txt in (',', '.', ':', ';', '!', '?')
+        if w in ('–', '-', '—', '»', ':', ';', '!', '?', '»,', '».') and out: out[-1] += ' ' + w
+        elif w in ('«', '„') : pend += w + ' '
+        else: out.append(pend + w); pend = ''
+    return out
 
 class Text:
     """kinetic text block. kind: 'line' (lower third), 'big' (slam), 'mid' (centre statement), 'kick' only"""
@@ -148,36 +199,33 @@ class Text:
         self.slam = self.kind == 'big'
         maxw = W - 2 * d.get('mx', 54)
         f = font(size, wt)
-        # a single word wider than the frame (long Russian/German words): shrink the block
-        widest = max([f.getlength(w) for ln in d.get('lines', []) for w in split_words(ln)] or [0])
-        if widest > maxw:
-            size = int(size * maxw / widest) - 1; f = font(size, wt)
         sp = f.getlength(' ') if not CJK else 0
         lines = []
         for ln in d.get('lines', []):
             row, cw = [], 0
             for wtxt in split_words(ln):
                 g = AMBER if (wtxt in accent or wtxt.strip('.,:;!?') in accent) else GREEN if wtxt in green else WHITE
-                wd = Word(wtxt, f, g)
-                gap = 0 if (row and (glued(row[-1].txt) or (RTL and ismark(wtxt)))) else sp
-                if row and cw + gap + wd.w > maxw and not (RTL and ismark(wtxt)):
-                    carry = [row.pop()] if glued(row[-1].txt) and len(row) > 1 else []
-                    if carry: cw -= carry[0].w + sp
-                    lines.append((row, cw)); row, cw = carry, sum(c.w for c in carry)
-                    gap = 0 if row else sp
-                cw += (gap if row else 0) + wd.w; row.append(wd)
+                parts = split_bidi(wtxt) if RTL and not CJK else [wtxt]
+                wds = [Word(p_, f, g) for p_ in parts]
+                for k_, wd in enumerate(wds): wd.glue = k_ > 0
+                ww = sum(wd.w for wd in wds)
+                if row and cw + sp + ww > maxw:
+                    lines.append((row, cw)); row, cw = [], 0
+                cw += (sp if row else 0) + ww; row.extend(wds)
             if row: lines.append((row, cw))
         lh = int(size * (1.22 if not CJK else 1.3))
         kick = d.get('kick')
         self.kwd = None
         kh = 0
         if kick:
-            ks = d.get('ksize', 27 if not FONT_LAT_ONLY(kick) else 26)
-            while True:   # a long kicker shrinks until it fits the frame
+            kf = font(d.get('ksize', 27), 'SemiBold') if not FONT_LAT_ONLY(kick) else font(d.get('ksize', 26), 'Bold', FONT_LAT)
+            self.kwd = Word(kick.upper() if kick.isascii() else kick, kf, AMBER, pad=14, track=3 if kick.isascii() else 0)
+            ks = kf.size; up = kick.isascii()
+            while self.kwd.w > W - 110 and ks > 16:   # long translated kicker: sentence case, then shrink to fit one line
+                if up: up = False
+                else: ks -= 1
                 kf = font(ks, 'SemiBold') if not FONT_LAT_ONLY(kick) else font(ks, 'Bold', FONT_LAT)
-                self.kwd = Word(kick.upper() if kick.isascii() else kick, kf, AMBER, pad=14, track=3 if kick.isascii() else 0)
-                if self.kwd.w + 22 <= W - 60 or ks <= 15: break
-                ks -= 1
+                self.kwd = Word(kick.upper() if up else kick, kf, AMBER, pad=14, track=3 if up else 0)
             kh = int(self.kwd.h + 18)
         tot = kh + lh * len(lines)
         y = self.yc - tot / 2
@@ -191,19 +239,14 @@ class Text:
         for row, cw in lines:
             x = (W - cw) / 2
             if RTL:
-                # visual order: runs reversed, but a run of latin/number words keeps its left-to-right order
-                runs = []
-                for wd in row:
-                    ltr = not is_rtl_word(wd.txt) and any(c.isalpha() for c in wd.txt)
-                    if runs and ltr and runs[-1][0]: runs[-1][1].append(wd)
-                    else: runs.append([ltr, [wd]])
-                seq = [w for r in reversed(runs) for w in r[1]]
+                vis, vw = bidi_visual(row, sp)
+                x = (W - vw) / 2
+                seq = [w for w, _ in vis]; xs = [x + o for _, o in vis]
             else:
                 seq = row
-            xs = []
-            for q, wd in enumerate(seq):
-                if q and RTL and glued(wd.txt): x -= sp      # prefix touches the latin run on its left
-                xs.append(x); x += wd.w + (0 if RTL and ismark(wd.txt) else sp)   # mark touches the run on its right
+                xs = []
+                for wd in seq:
+                    xs.append(x); x += wd.w + sp
             order = row  # reading order
             pos = dict(zip([id(w) for w in seq], xs))
             for wd in order:
@@ -228,10 +271,7 @@ class Text:
             bx = kx + self.kwd.w + 8 if RTL else kx
             if bar > 0:
                 x0 = int(bx + (22 - bar if RTL else 0)); y0 = int(ky + self.kwd.h * 0.18); y1 = int(ky + self.kwd.h * 0.82)
-                if re.search('[\u0600-\u06ff]', self.kwd.txt):   # in Arabic a thin bar reads as an alef: use a dot
-                    cv2.circle(frame, (int(bx + 11), int((y0 + y1) / 2)), max(1, int(4 * u)), (60, 150, 255), -1, cv2.LINE_AA)
-                else:
-                    cv2.rectangle(frame, (x0, y0), (x0 + max(2, bar // 5), y1), (60, 150, 255), -1, cv2.LINE_AA)
+                cv2.rectangle(frame, (x0, y0), (x0 + max(2, bar // 5), y1), (60, 150, 255), -1, cv2.LINE_AA)
             tx = kx if RTL else kx + 14
             blit(frame, self.kwd, tx + (1 - u) * (12 if RTL else -12), ky, ease_out(lt / 0.45) * fo, sh=0.9)
             lt -= 0.12
@@ -404,7 +444,12 @@ def gen_prices(sh, n):
     base = base.clip(0, 255).astype(np.uint8)
     rows = sh['rows']; hi = sh.get('hi', 2)
     mx = 52; y0 = int(H * 0.27); rh = 132; gap = 16
-    fN, fP, fB = font(37, 'Bold'), font(54, 'ExtraBold'), font(19, 'Bold', FONT_LAT)
+    OS = lambda w: os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets/fonts', f'OpenSans-{w}.ttf')
+    # prices (₪ € $ and digits) always in Open Sans, so every script shows the same numerals
+    fN, fP = font(37, 'Bold'), font(54, 'ExtraBold', OS('ExtraBold'))
+    bt = sh.get('badge') or ''
+    fB = font(19, 'Bold', FONT_LAT) if FONT_LAT_ONLY(bt) else font(21, 'Bold')
+    bdr = 'rtl' if is_rtl_word(bt) else 'ltr'
     cards = []
     for i, (nm, pr) in enumerate(rows):
         cw_, ch_ = W - 2 * mx, rh
@@ -422,31 +467,28 @@ def gen_prices(sh, n):
         pw_ = d.textlength(pr, font=fp, direction=pdr)
         cy = 20 + ch_ / 2
         Lg = Image.new('L', L.size, 0); dg = ImageDraw.Draw(Lg)
-        fN = font(37, 'Bold')
-        if numeric:                                   # a price keeps its size: shrink the label first
-            ns = 37
-            while nw + pw_ + 34 * 2 + 30 > cw_ and ns > 27:
-                ns -= 1; fN = font(ns, 'Bold'); nw = d.textlength(nm, font=fN, direction=ndr)
+        fNr, nsz = fN, 37
+        while numeric and nw + pw_ + 34 * 2 + 30 > cw_ and nsz > 26:   # long label next to a price: smaller label, price stays big
+            nsz -= 1; fNr = font(nsz, 'Bold'); nw = d.textlength(nm, font=fNr, direction=ndr)
         stack = nw + pw_ + 34 * 2 + 30 > cw_          # long label + long value: two lines in the card
         if stack:
             fp = font(30, 'ExtraBold'); pw_ = d.textlength(pr, font=fp, direction=pdr)
         ny, py = (cy - 50, cy + 6) if stack else (cy - 27, cy - (40 if numeric else 26))
         if RTL:
-            d.text((20 + cw_ - 34 - nw, ny), nm, font=fN, fill=(240, 244, 236, 255), direction=ndr)
+            d.text((20 + cw_ - 34 - nw, ny), nm, font=fNr, fill=(240, 244, 236, 255), direction=ndr)
             dg.text((20 + cw_ - 34 - pw_ if stack else 20 + 34, py), pr, font=fp, fill=255, direction=pdr)
         else:
-            d.text((54, ny), nm, font=fN, fill=(240, 244, 236, 255))
+            d.text((54, ny), nm, font=fNr, fill=(240, 244, 236, 255))
             dg.text((54 if stack else 20 + cw_ - 34 - pw_, py), pr, font=fp, fill=255, direction=pdr)
         gr = Image.linear_gradient('L').resize(L.size)
         amber = Image.merge('RGB', [Image.new('L', L.size, 255), gr.point(lambda v: int(214 - v * 0.33)), gr.point(lambda v: int(110 - v * 0.2))])
         L.paste(amber, (0, 0), Lg)
         if sel and sh.get('badge'):
-            bt = sh['badge']   # localized badge; latin badges keep the Montserrat look
-            fb_ = fB if FONT_LAT_ONLY(bt) else font(20, 'ExtraBold'); bdr = 'rtl' if is_rtl_word(bt) else 'ltr'
-            bw = d.textlength(bt, font=fb_, direction=bdr) + 28
+            bw = d.textlength(bt, font=fB, direction=bdr) + 28
             bx = 20 + cw_ - bw - 24 if not RTL else 44
             d.rounded_rectangle([bx, 6, bx + bw, 38], radius=16, fill=(255, 180, 70, 255))
-            d.text((bx + 14, 9 if fb_ is fB else 6), bt, font=fb_, fill=(28, 16, 4, 255), direction=bdr)
+            asc_, desc_ = fB.getmetrics()
+            d.text((bx + 14, 22 - (asc_ + desc_) / 2 + 1), bt, font=fB, fill=(28, 16, 4, 255), direction=bdr)
         a = np.asarray(L).astype(np.float32) / 255
         cards.append(a)
     title = Text({'t': 'mid', 'kick': sh.get('kick'), 'lines': [sh['title']], 'size': 44, 'y': 0.17}, 0.0, n / FPS)
@@ -523,23 +565,16 @@ def gen_endcard(sh, n):
     bg = bg_glow(0.5, 0.47, (20, 60, 120), (8, 10, 12), 1.9)
     card = Image.fromarray(bg.astype(np.uint8)[..., ::-1]).convert('RGBA')
     T = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(T)
+    lg = Image.open('assets/logo/mf_white.png').convert('RGBA'); lw = 600; lh = int(lg.height * lw / lg.width)
     xtra = any(sh.get(k) for k in ('tag', 'works', 'email', 'legal'))
+    if xtra: lw = 520; lh = int(lg.height * lw / lg.width)
+    lg = lg.resize((lw, lh), Image.LANCZOS); cy = int(H * (0.36 if xtra else 0.47)); ly = cy - lh + 40
+    T.alpha_composite(lg, ((W - lw) // 2, ly))
+    sub = 'CONTROLLING NATURE'; w2 = tw(d, sub, FL, 9)
+    bx0, bx1 = (W - w2) / 2 - 24, (W + w2) / 2 + 24; by0, by1 = ly + lh + 34, ly + lh + 98
     S = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(S)
-    if sh.get('logo_img'):
-        # the official logo as is (symbol, MODERN FOREST, CONTROLLING NATURE, Hebrew line in the he file)
-        lg = Image.open(sh['logo_img']).convert('RGBA'); lw = 640; lh = int(lg.height * lw / lg.width)
-        lg = lg.resize((lw, lh), Image.LANCZOS); ly = int(H * 0.12); cy = ly + lh // 2
-        T.alpha_composite(lg, ((W - lw) // 2, ly))
-        by0 = by1 = ly + lh - 10
-    else:
-        lg = Image.open('assets/logo/mf_white.png').convert('RGBA'); lw = 600; lh = int(lg.height * lw / lg.width)
-        if xtra: lw = 520; lh = int(lg.height * lw / lg.width)
-        lg = lg.resize((lw, lh), Image.LANCZOS); cy = int(H * (0.36 if xtra else 0.47)); ly = cy - lh + 40
-        T.alpha_composite(lg, ((W - lw) // 2, ly))
-        sub = 'CONTROLLING NATURE'; w2 = tw(d, sub, FL, 9)
-        bx0, bx1 = (W - w2) / 2 - 24, (W + w2) / 2 + 24; by0, by1 = ly + lh + 34, ly + lh + 98
-        ds.rectangle([bx0, by0, bx1, by1], outline=(255, 140, 40, 255), width=4)
-        dtext(ds, (W - w2) / 2, by0 + 12, sub, FL, 9, (255, 165, 60, 255))
+    ds.rectangle([bx0, by0, bx1, by1], outline=(255, 140, 40, 255), width=4)
+    dtext(ds, (W - w2) / 2, by0 + 12, sub, FL, 9, (255, 165, 60, 255))
     glowT = T.filter(ImageFilter.GaussianBlur(14)); glowS = S.filter(ImageFilter.GaussianBlur(12))
     # extra lines under the stamp: tagline, works line (accent), email, reserved social row, legal line
     X = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dx = ImageDraw.Draw(X)
@@ -547,7 +582,7 @@ def gen_endcard(sh, n):
         dr = 'rtl' if is_rtl_word(txt) else 'ltr'
         w_ = dx.textlength(txt, font=f, direction=dr); dx.text(((W - w_) / 2, y), txt, font=f, fill=fill, direction=dr)
     def wrap(txt, f, maxw):
-        if '|' in txt: return [ln for x in txt.split('|') for ln in wrap(x.strip(), f, maxw)]
+        if '|' in txt: return [y for x in txt.split('|') for y in wrap(x.strip(), f, maxw)]
         out, cur = [], ''
         for w_ in txt.split():
             t2 = (cur + ' ' + w_).strip()
@@ -556,12 +591,8 @@ def gen_endcard(sh, n):
         return out + ([cur] if cur else [])
     y = by1 + 44
     if sh.get('tag'):
-        # each part of the tagline on one line: shrink first, wrap only below 22 px
-        parts = [x.strip() for x in sh['tag'].split('|')]; tz = 31
-        def pw(t, f): return dx.textlength(t, font=f, direction='rtl' if is_rtl_word(t) else 'ltr')
-        while tz > 22 and max(pw(x, font(tz, 'SemiBold')) for x in parts) > W - 70: tz -= 1
-        ft = font(tz, 'SemiBold')
-        for ln in wrap(sh['tag'], ft, W - 70): cline(y, ln, ft, (236, 230, 216, 255)); y += int(tz * 1.42)
+        ft = font(31, 'SemiBold')
+        for ln in wrap(sh['tag'], ft, W - 110): cline(y, ln, ft, (236, 230, 216, 255)); y += 44
         y += 18
     if sh.get('works'):
         fw = font(40 if sh.get('works_big') else 32, 'ExtraBold')
@@ -571,7 +602,7 @@ def gen_endcard(sh, n):
         cline(y, sh['email'], font(30, 'SemiBold', FONT_LAT), (255, 250, 240, 255)); y += 50
     y += 70   # reserved: social icons row (@modernforest.global) - left empty until the pages are live
     if sh.get('legal'):
-        fl_ = font(21, 'Regular')
+        fl_ = font(21, 'Regular', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets/fonts/OpenSans-Regular.ttf'))  # legal line keeps the Hebrew company name
         cline(H - 70, sh['legal'].replace('״', '"'), fl_, (180, 176, 166, 220))
     xt0 = sh.get("stamp", 0.9) + 0.35
     stamp = sh.get('stamp', 0.9)
@@ -694,8 +725,8 @@ def apply_tr(f, s, j, nxt):
         elif tr == 'flash':
             k = (1 - u) ** 2
             f = cv2.addWeighted(f, 1, np.full_like(f, (150, 200, 255)), 0.55 * k, 0)
-        elif tr == 'dip':   # dips to dark, never to a full black frame
-            f = cv2.convertScaleAbs(f, alpha=0.4 + 0.6 * ease_io(u))
+        elif tr == 'dip':
+            f = cv2.convertScaleAbs(f, alpha=ease_io(u))
         elif tr == 'leak':
             k = math.sin(math.pi * u) * 0.9
             g = (np.clip(1 - np.sqrt(((xx - W * (0.2 + 0.6 * u)) / W) ** 2 + ((yy - H * 0.3) / H) ** 2) * 2.2, 0, 1) ** 2)[..., None]
@@ -712,7 +743,7 @@ def apply_tr(f, s, j, nxt):
                 d = nxt.get('wdir', -1 if RTL else 1)
                 f = mblur(np.roll(f, -int(d * u * W * 0.18), axis=1), 90 * u + 3)
             elif tr2 == 'dip':
-                f = cv2.convertScaleAbs(f, alpha=1 - 0.6 * ease_io(u))
+                f = cv2.convertScaleAbs(f, alpha=1 - ease_io(u))
             elif tr2 == 'blur':
                 f = cv2.GaussianBlur(f, (0, 0), 14 * u + 0.1)
             elif tr2 == 'punch' and r < 3:
@@ -764,7 +795,7 @@ for si, s in enumerate(shots):
         if si == 0 and j < 8: f = cv2.convertScaleAbs(f, alpha=j / 8)
         if si == len(shots) - 1 and n - j <= 18: f = cv2.convertScaleAbs(f, alpha=(n - j) / 18)
         if STILL:
-            cv2.imwrite(f'/tmp/studio_still_{tg:06.2f}.jpg', f, [cv2.IMWRITE_JPEG_QUALITY, 90])
+            cv2.imwrite(f'{os.environ.get("STILL_DIR", "/tmp")}/studio_still_{tg:06.2f}.jpg', f, [cv2.IMWRITE_JPEG_QUALITY, 90])
         else:
             enc.stdin.write(f.tobytes())
         frames += 1

@@ -1,0 +1,386 @@
+{
+ "lang": "el",
+ "rtl": false,
+ "bpm": 80,
+ "shots": [
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-01_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Συνέβη και σε μένα. Και στην καλύτερή μου φίλη."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "καλύτερή",
+      "μου",
+      "φίλη."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-02_1080p_t2.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "dip",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Μετά τη φωτιά μετακομίσαμε σε ένα χωριό. Εκείνη έμενε στο απέναντι σπίτι."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-03_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Κάθε βράδυ – δύο αναλαμπές με τον φακό. Ήταν η δική μας «καληνύχτα»."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-04_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Σε εκείνους τα ξύλα ήταν κολλητά στον τοίχο. Το είπα στον μπαμπά της. Χαμογέλασε: «Μετά το καλοκαίρι θα το φτιάξουμε.»"
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-05_1080p_t2.mp4",
+   "t0": 0.5,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "punch",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Το καλοκαίρι ήρθε νωρίς. Και μαζί του – οι δευτερεύουσες εστίες (καύτρες)."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-05b_1080p_t1.mp4",
+   "t0": 1.0,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Έπεσαν ακριβώς εκεί. Στα καυσόξυλα δίπλα στον τοίχο."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-06_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "whip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Μας εκκένωσαν μέσα στη νύχτα. Κάθε οικογένεια σε άλλο αυτοκίνητο."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-07_1080p_t2.mp4",
+   "t0": 0.5,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Δεν προλάβαμε να αποχαιρετιστούμε."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "αποχαιρετιστούμε."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-12_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "fire_far"
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-08_1080p_t1.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "dip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Η ίδια φωτιά. Ο ίδιος άνεμος. Το σπίτι με την καθαρή αυλή – έμεινε όρθιο."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "έμεινε",
+      "όρθιο."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-09_1080p_t2.mp4",
+   "t0": 0.3,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Εκείνη μετακόμισε σε μια μακρινή πόλη. Κάθε βράδυ αναβόσβηνα τον φακό. Κανείς δεν απαντούσε."
+     ],
+     "atb": 0.4
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 4,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Δεν ήταν η φωτιά που έκαψε το σπίτι της."
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.2
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "Ήταν η έλλειψη προετοιμασίας."
+     ],
+     "accent": [
+      "Ήταν",
+      "η",
+      "έλλειψη",
+      "προετοιμασίας."
+     ],
+     "size": 64,
+     "y": 0.53,
+     "atb": 1.6
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S1_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Δευτερεύουσες εστίες (καύτρες) που πέφτουν σε καθαρό έδαφος σβήνουν."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "σβήνουν."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S2_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Μια αντιπυρική ζώνη επιβραδύνει τη φωτιά – και μπορεί να τεθεί υπό έλεγχο."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "τεθεί",
+      "υπό",
+      "έλεγχο."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-10_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 7,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "leak",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Σήμερα, στη Modern Forest, πηγαίνω από σπίτι σε σπίτι. Και σε κάθε έτοιμο σπίτι – κάποιος απαντά."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "απαντά."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "prices",
+   "beats": 8,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "Τιμές",
+   "title": "Εφάπαξ πληρωμή",
+   "rows": [
+    [
+     "Σύνοψη",
+     "10 €"
+    ],
+    [
+     "Πλήρης αναφορά",
+     "15 €"
+    ],
+    [
+     "Έκθεση ειδικού",
+     "99 €"
+    ],
+    [
+     "Επίσκεψη στον χώρο",
+     "Κατόπιν προσφοράς"
+    ]
+   ],
+   "hi": 2,
+   "badge": "Προτείνεται",
+   "card_t0": 1.0
+  },
+  {
+   "k": "endcard",
+   "beats": 9,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9,
+   "email": "modernforest.global@gmail.com"
+  }
+ ],
+ "fam": "OpenSans"
+}

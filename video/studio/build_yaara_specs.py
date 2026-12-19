@@ -36,7 +36,7 @@ def film(full):
     S.append(v(K + '1-04_1080p_t3.mp4', 1.0, b(5, 4), 'הם נחתו בחצר שלא טופלה. בעשב היבש. בערימת העצים שליד הקיר.', act='hook', amb='embers', tr='punch'))
     S.append(v(K + '1-05_1080p_t3.mp4', 0.6, b(5, 4), 'לאורנים היו ענפים עד הקרקע. האש טיפסה בהם עד הגג.', act='hook', amb='fire', mv='tiltU', amt=0.06))
     S.append(v(K + '1-06_1080p_t2.mp4', 1.4, b(5, 4), None, act='hook', amb='fire_far', tr='whip'))
-    S.append(v(K + '1-07_1080p_t4.mp4', 0.3, b(7, 5), 'ניצלנו.', act='break', amb='wind', tr='dip', amt=0.03))
+    S.append(v(K + '1-07_1080p_t4.mp4', 0.3, b(7, 5), 'ניצלנו.', act='break', amb='wind', tr='blur', amt=0.03))
     S.append(v(K + '1-08_1080p_t3.mp4', 0.0, b(5, 4), 'הבית – לא.', act='break', amb='wind', accent=['לא.'], amt=0.03))
     S.append(dict(CARD))
     S.append(v(K + '1-09_1080p_t2.mp4', 0.0, b(5, 4), 'היום, ב־Modern Forest, אני מלמדת איך להציל את הבית.', act='turn', amb='forest', tr='leak'))
