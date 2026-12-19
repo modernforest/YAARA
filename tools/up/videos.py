@@ -44,7 +44,8 @@ ISR=('he','il','ru')
 def data(v):
   l=LANG[v];t=T[l];pi=_p('intro') if v=='he' else '@@DATA6@@'  # Sylvia: shared image slot 6 (see logo_fix.sylvia_images)
   films=[dict(src='intro_%s.mp4'%l,p=pi,d=DUR.get(l,DUR['_']),t=t[5],s=t[6])]
-  if v=='he':films+=[dict(x,p=_p(x['p'])) for x in HE_EXTRA]
+  # MF_FILMS_HOLD=1: live build without films 1+2 until the final versions arrive
+  if v=='he' and not os.environ.get('MF_FILMS_HOLD'):films+=[dict(x,p=_p(x['p'])) for x in HE_EXTRA]
   c=CT[l]
   for f in films:f['subj']=c[2].format(t=f['t'])
   o=dict(dir='rtl' if l in('he','ar') else 'ltr',nav=t[0],h=t[1],lead=t[2],play=t[3],close=t[4],contact=c[0],again=c[1],films=films,co='',wk=None)
