@@ -48,7 +48,7 @@ body.mfx-flow #mfChoose{display:none!important}
 function addCss(){if(!$i('mfFlowCss')){const s=D.createElement('style');s.id='mfFlowCss';s.textContent=css;D.head.appendChild(s)}}
 /* ---------------- prices ---------------- */
 let AREA=null,DIAM=null;   /* m², m */
-function pkey(){const k=kind();if(k==='pair')return 'pair';if(k==='house'&&AREA!=null&&AREA>1100)return 'large';return 'house'}
+function pkey(){return kind()==='pair'?'pair':'house'}
 function priceFull(){return P[pkey()]}
 window.mfPriceFor=t=>t==='full'?priceFull():null;
 window.mfPayKey=t=>t==='full'?pkey():t;
@@ -64,7 +64,7 @@ function start(force){const host=$i('vMap');if(!host)return;addCss();let s=$i('m
  const L=lead();setBody();
  if(L.k&&!force){s.className='bar';s.innerHTML=`<b>${esc(U.kind)}: ${esc(kname(L.k))} · ${esc(L.n||'')}${L.k==='pair'&&L.n2?' + '+esc(L.n2):''}</b><button type="button" class="chg">${esc(U.chg)}</button>`;s.querySelector('.chg').onclick=()=>start(true);return}
  s.className='';s.innerHTML=`<h2>${esc(U.k_h)}</h2><p class="sub">${esc(U.k_s)}</p><div class="opts">${OPTS.map(o=>`<button type="button" class="opt${o[0]==='project'?' pj':''}" data-k="${o[0]}" aria-pressed="${L.k===o[0]}"><b>${esc(o[1])}</b><span>${esc(o[2])}</span><i>${esc(o[3])}</i></button>`).join('')}</div><div class="det"></div>`;
- if(PLAYM)s.querySelectorAll('.opt i').forEach(i=>i.remove());else{const h0=s.querySelector('[data-k="house"]');h0.appendChild(valLine())}
+ /* no prices before the report is generated */s.querySelectorAll('.opt i').forEach(i=>i.remove());
  s.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{s.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-pressed',x===b));details(s,b.dataset.k)});
  if(L.k)details(s,L.k)}
 function details(s,k){const L=lead();const box=s.querySelector('.det');
@@ -110,9 +110,11 @@ function greyOut(){const s=ST();const m=mask();if(!m||!s||!s.img)return;const cv
 const houseMode=()=>['house','pair'].includes(kind());
 function areaTxt(a){if(C.he)return Math.round(a).toLocaleString('he-IL')+' מ״ר ('+(a/1000).toFixed(2)+' דונם)';return Math.round(a).toLocaleString(DE.lang||undefined)+' m² · '+(a/4046.86).toFixed(2)+' ac'}
 function evalArea(){const s=ST();if(!s||!s.mfParcel||!s.mpp){AREA=null;DIAM=null;return ''}AREA=polyA(s.mfParcel)*s.mpp*s.mpp;DIAM=diam(s.mfParcel)*s.mpp;
- if(selfX(s.mfParcel))return 'multi';
- if(kind()==='pair')return (AREA>2200||DIAM>400)?'pairbig':'';
- if(AREA>3300)return 'multi';return AREA>1100?'big':''}
+ if(selfX(s.mfParcel))return 'x';const M=C.LIM;
+ if(kind()==='pair')return (AREA>M.pair*M.tol||DIAM>M.dist)?'over':'';
+ return AREA>M.house*M.tol?'over':''}
+/* over the size limit: the analysis runs, the report waits for Modern Forest's professional opinion */
+const review=()=>houseMode()&&!!(ST()||{}).mfParcel&&evalArea()==='over';
 function areaBadge(){const s=ST();const m=$i('map');let b=$i('mfAreaB');const on=s&&houseMode()&&s.stage==='edit'&&s.mfMarking;
  if(!on||!m){b&&b.remove();return}if(!b){b=D.createElement('div');b.id='mfAreaB';b.dir=C.dir;b.style.cssText='position:absolute;top:8px;inset-inline-start:8px;z-index:5;pointer-events:none;max-width:70%;padding:6px 10px;border-radius:10px;background:rgba(10,20,14,.82);color:#fff;font:800 14px/1.35 inherit;border:1px solid rgba(255,194,74,.6)';if(getComputedStyle(m).position==='static')m.style.position='relative';m.appendChild(b)}
  const a=s.edge.length>2&&s.mpp?polyA(s.edge)*s.mpp*s.mpp:0;const t='📐 '+(a?U.area+': '+areaTxt(a):(kind()==='pair'?U.markP:U.mark));if(b.textContent!==t)b.textContent=t}
@@ -121,24 +123,24 @@ function areaCard(){try{areaBadge()}catch(_){}const s=ST();const Pn=$i('panel');
  if(st==='ready'&&!s.mfParcel)html=`<h2>📐 ${esc(U.mk_b)}</h2><p class="note" style="margin:0">${esc(kind()==='pair'?U.markP:U.mark)}</p><div class="row"><button class="btn fire wide" id="mfMark">📐 ${esc(U.mk_b)}</button></div>`;
  
  else if(s.mfParcel){const r=evalArea();
-  html=`<div class="big">${esc(U.area)}: ${esc(areaTxt(AREA))}</div>`+(r==='multi'||r==='pairbig'?`<p class="warn2">${esc(r==='multi'?U.multi:U.pairbig)}</p><div class="row"><button class="btn fire" id="mfToProj">${esc(U.toproj)}</button><button class="btn" id="mfRedo">${esc(U.redo)}</button></div>`
-   :`${r==='big'?`<p class="warn2">${esc(U.big)}</p>`:''}${PLAYM?'':`<div>${esc(U.price)}: <b style="color:#ffc24a;font-size:19px">${esc(priceFull())}</b></div>`}<p class="note" style="margin:6px 0 0">${esc(U.grey)}</p><div class="row"><button class="btn" id="mfRedo">${esc(U.redo)}</button></div>`)}
+  html=`<div class="big">${esc(U.area)}: ${esc(areaTxt(AREA))}</div>`+(r==='x'?`<p class="warn2">${esc(U.xself)}</p><div class="row"><button class="btn" id="mfRedo">${esc(U.redo)}</button></div>`
+   :`<p class="note" style="margin:6px 0 0">${esc(U.grey)}</p><div class="row"><button class="btn" id="mfRedo">${esc(U.redo)}</button></div>`)}
  if(!html){old&&old.remove();return}
  let c=old;if(!c){c=D.createElement('div');c.id='mfArea';c.className='card';c.dir=C.dir}
  if(c.parentNode!==Pn||Pn.firstElementChild!==c)Pn.insertAdjacentElement('afterbegin',c);
  if(c.__h!==html){c.innerHTML=html;c.__h=html;
   const mk=$i('mfMark');if(mk)mk.onclick=()=>{s.mfMarking=1;s.edge=[];s.closed=false;go2('edit')};
-  const rd=$i('mfRedo');if(rd)rd.onclick=()=>{s.mfParcel=null;s.mfMarking=1;s.edge=[];s.closed=false;s.ff=null;s.bands=null;s.hyd=[];const R=$i('results');if(R)R.hidden=true;go2('edit');($i('map')||c).scrollIntoView({behavior:'smooth',block:'center'})};
-  const tp=$i('mfToProj');if(tp)tp.onclick=()=>{const L=lead();L.k='project';LS.set('mf_lead',JSON.stringify(L));sendLead(L);start();areaCard();blockGo()}}
+  const rd=$i('mfRedo');if(rd)rd.onclick=()=>{s.mfParcel=null;s.mfMarking=1;s.edge=[];s.closed=false;s.ff=null;s.bands=null;s.hyd=[];const R=$i('results');if(R)R.hidden=true;['mfReady','mfProj'].forEach(i=>{const e=$i(i);e&&e.remove()});go2('edit');($i('map')||c).scrollIntoView({behavior:'smooth',block:'center'})};
+  }
  blockGo()}
 function go2(st){try{go(st)}catch(e){console.warn(e)}}
 /* block analysis while the parcel is missing or too big for the chosen type */
-function blockGo(){const s=ST();if(!s||!houseMode())return;const r=s.mfParcel?evalArea():'none';const bad=r==='none'||r==='multi'||r==='pairbig';['analyze','again'].forEach(id=>{const b=$i(id);if(b){b.disabled=bad;b.style.opacity=bad?.45:''}})}
+function blockGo(){const s=ST();if(!s||!houseMode())return;const r=s.mfParcel?evalArea():'none';const bad=r==='none'||r==='x';['analyze','again'].forEach(id=>{const b=$i(id);if(b){b.disabled=bad;b.style.opacity=bad?.45:''}})}
 /* ---------------- wraps on the app ---------------- */
 function wrap(){let ok=0;
  try{if(typeof finishEdge==='function'&&!finishEdge.__mf){const F0=finishEdge;finishEdge=function(){const s=ST();if(s&&s.mfMarking&&houseMode()){if(s.edge.length<3)return;s.mfMarking=0;s.mfParcel=s.edge.map(q=>q.slice());s.closed=true;const r=evalArea();
     let sm=false;try{sm=!!sample}catch(_){}
-    if(!sm&&!r.match(/multi|pairbig/)){s.ff=null;try{readField()}catch(_){}compute();go2('done');showResults()}else{go2('ready')}setTimeout(areaCard,30);return}
+    if(!sm&&r!=='x'){s.ff=null;try{readField()}catch(_){}compute();go2('done');showResults()}else{go2('ready')}setTimeout(areaCard,30);return}
    return F0.apply(this,arguments)};finishEdge.__mf=1;ok++}}catch(e){}
  try{if(typeof render==='function'&&!render.__mf){const R0=render;render=function(forAI){const r=R0.apply(this,arguments);if(!forAI&&houseMode())try{greyOut()}catch(_){}try{areaBadge()}catch(_){}return r};render.__mf=1;ok++}}catch(e){}
  try{if(typeof compute==='function'&&!compute.__mf){const K0=compute;compute=function(){const r=K0.apply(this,arguments);try{const s=ST();if(houseMode()&&s.mfParcel)s.hyd=(s.hyd||[]).filter(inRegion)}catch(_){}return r};compute.__mf=1;ok++}}catch(e){}
@@ -146,7 +148,7 @@ function wrap(){let ok=0;
    /* house / pair: the analysis keeps the parcel the user marked as its line */
    if(s&&houseMode()&&s.mfParcel&&s.edge!==s.mfParcel&&JSON.stringify(s.edge)!==JSON.stringify(s.mfParcel)){s.edge=s.mfParcel.map(q=>q.slice());s.ff=null;s.closed=true;try{compute()}catch(_){}}
    if(s&&s.ai&&houseMode())try{s.ai.actions=(s.ai.actions||[]).filter(a=>!(a.x>=0&&a.y>=0)||inRegion([a.x*s.W,a.y*s.H]))}catch(_){}
-   try{qRiskAdj()}catch(_){}const r=SR.apply(this,arguments);try{qChapter()}catch(_){}try{if(kind()==='project')project();else{const pj=$i('mfProj');pj&&pj.remove()}}catch(e){}try{render()}catch(_){}return r};showResults.__mf=1;ok++}}catch(e){}
+   try{qRiskAdj()}catch(_){}const r=SR.apply(this,arguments);try{qChapter()}catch(_){}try{if(kind()==='project')project();else if(houseMode()&&s&&s.ai&&!s.ai.__dl)ready();else if(review())project();else{const pj=$i('mfProj');pj&&pj.remove();const rd=$i('mfReady');rd&&rd.remove()}}catch(e){}try{render()}catch(_){}return r};showResults.__mf=1;ok++}}catch(e){}
  try{if(typeof panel==='function'&&!panel.__mf){const P0=panel;panel=function(){const r=P0.apply(this,arguments);try{areaCard();qCard()}catch(_){}return r};panel.__mf=1;ok++}}catch(e){}
  try{if(typeof mfxPdfBlob==='function'&&!mfxPdfBlob.__mf){const B0=mfxPdfBlob;mfxPdfBlob=async function(c){const t=forTxt();if(!t)return B0.apply(this,arguments);
    const pr=CanvasRenderingContext2D.prototype,ft=pr.fillText;
@@ -155,20 +157,25 @@ function wrap(){let ok=0;
  try{if(typeof window.__mfPdfFront==='function'&&!window.__mfPdfFront.__mf){const F0=window.__mfPdfFront;window.__mfPdfFront=function(c,W,ph){const r=F0.apply(this,arguments);const t=forTxt();if(t&&Array.isArray(r))r.forEach(f=>{try{const x=f.getContext('2d');x.save();x.direction=C.dir;x.textAlign='center';x.fillStyle='#7a3b12';x.font='700 '+Math.round(W*.0135)+'px Heebo,Arial,sans-serif';x.fillText(t,W/2,f.height-Math.round(W*.02));x.restore()}catch(_){}});return r};window.__mfPdfFront.__mf=1}}catch(e){}
  return ok}
 function forTxt(){const L=lead();if(!L.n)return '';let n=L.n+(L.ad?', '+L.ad:'');if(L.k==='pair'&&L.n2)n+=' · '+L.n2+(L.ad2?', '+L.ad2:'');if(L.k==='project'&&L.org)n+=' · '+L.org;return fmt(U.pfor,{N:n})}
+/* ---------------- report ready: nothing (no price, no message) until "download the report" ---------------- */
+function ready(){const R=$i('results');if(R)R.hidden=true;const pj=$i('mfProj');pj&&pj.remove();const s=ST();
+ let c=$i('mfReady');if(!c){c=D.createElement('div');c.id='mfReady';c.className='card';c.dir=C.dir;const m=$i('map');const host=(m&&m.closest('.card'))||$i('panel');host.insertAdjacentElement('afterend',c)}
+ c.innerHTML=`<h2>✅ ${esc(U.rdy_h)}</h2><div class="row"><button class="btn fire wide" id="mfDl">📄 ${esc(U.rdy_b)}</button></div>`;c.scrollIntoView({behavior:'smooth',block:'center'});
+ $i('mfDl').onclick=()=>{if(s&&s.ai)s.ai.__dl=1;c.remove();if(review()){project();return}if(R){R.hidden=false;try{pwFix()}catch(_){}const t=R.querySelector('.mf2-tier.best')||R;setTimeout(()=>t.scrollIntoView({behavior:'smooth',block:'center'}),60)}}}
 /* ---------------- project: analysis runs, nothing is shown; the draft goes to Modern Forest ---------------- */
 function draftText(){const s=ST()||{};const a=s.ai||{};const L=[];if(a.risk)L.push('Risk: '+a.risk+'/10'+(a.riskWhy?' – '+a.riskWhy:''));if(a.summary)L.push(a.summary);
  if(a.dangerSide&&a.dangerSide.dir)L.push('Danger side: '+a.dangerSide.dir+(a.dangerSide.why?' – '+a.dangerSide.why:''));
  (a.actions||[]).forEach((x,i)=>L.push((i+1)+'. ['+(x.priority||'')+'] '+(x.type||'')+': '+(x.text||'')+(x.cost?' ('+x.cost+')':'')));
  (a.milestones||[]).forEach(m=>L.push('• '+(m.name||'')+(m.cost?' – '+m.cost:'')));return L.join('\n')}
-async function project(){const R=$i('results');if(R)R.hidden=true;const s=ST()||{};const L=lead();
+async function project(){const R=$i('results');if(R)R.hidden=true;const rd0=$i('mfReady');rd0&&rd0.remove();const s=ST()||{};const L=lead();
  let c=$i('mfProj');if(!c){c=D.createElement('div');c.id='mfProj';c.className='card';c.dir=C.dir;const m=$i('map');const host=(m&&m.closest('.card'))||$i('panel');host.insertAdjacentElement('afterend',c)}
- c.innerHTML=`<h2>✅ ${esc(U.proj_h)}</h2><p>${esc(U.proj_m)}</p>`;c.scrollIntoView({behavior:'smooth',block:'center'});
+ const rv=kind()!=='project';c.innerHTML=`<h2>✅ ${esc(rv?U.rev_h:U.proj_h)}</h2><p>${esc(rv?U.rev_m:U.proj_m)}</p>`;c.scrollIntoView({behavior:'smooth',block:'center'});
  const key=String(s._rid||0)+'|'+(s.town||'');if(c.__sent===key)return;c.__sent=key;
  const F=leadFields(L);F['Town']=s.town||'';if(AREA)F['Area']=areaTxt(AREA);F['Analysis draft']=draftText()||'—';
  let files=[];try{const cv=$i('cv')||D.querySelector('#map canvas');if(cv){const b=await new Promise(r=>cv.toBlob(r,'image/jpeg',.82));if(b&&b.size<4e6)files=[new File([b],'map.jpg',{type:'image/jpeg'})]}}catch(_){}
- let ok=false;try{ok=window.mfLeadQuiet?await window.mfLeadQuiet({kind:'project',subject:'Modern Forest – '+U.proj_subj+' – '+(L.org||s.town||'')+' – '+(L.n||''),fields:F,files}):false}catch(_){}
+ let ok=false;try{ok=window.mfLeadQuiet?await window.mfLeadQuiet({kind:rv?'review':'project',subject:'Modern Forest – '+(rv?U.rev_subj:U.proj_subj)+' – '+(L.org||s.town||'')+' – '+(L.n||''),fields:F,files}):false}catch(_){}
  if(!ok){/* fallback: a ready email with the details only (no analysis) */const body=Object.entries(leadFields(L)).concat([['Town',s.town||'']]).map(([k,v])=>k+': '+v).join('\n');
-  const a=D.createElement('a');a.className='btn fire wide';a.dataset.mft='1';a.href=mailto('Modern Forest – '+U.proj+' – '+(L.org||s.town||'')+' – '+(L.n||''),body);a.textContent='✉️ '+U.proj_b;a.target='_blank';a.rel='noopener';c.appendChild(a);
+  const a=D.createElement('a');a.className='btn fire wide';a.dataset.mft='1';a.href=mailto('Modern Forest – '+(rv?U.rev_subj:U.proj)+' – '+(L.org||s.town||'')+' – '+(L.n||''),body);a.textContent='✉️ '+U.proj_b;a.target='_blank';a.rel='noopener';c.appendChild(a);
   const n=D.createElement('p');n.className='note';n.textContent=U.proj_bs;c.appendChild(n)}}
 /* ---------------- paywall: price by type/area + value line ---------------- */
 function pwFix(){if(PLAYM)return;const R=$i('results');if(!R||R.hidden)return;const best=R.querySelector('.mf2-tier.best');if(!best)return;const pr=priceFull();
@@ -180,7 +187,7 @@ const freeN=()=>tier()==='full'?1:0;
 window.mfLetOK=()=>tier()==='full'||kind()==='letter'||paidN()>0;
 function letPrice(){if(tier()==='full')return ['letX',P.letX];return used()+paidN()===0?['let1',P.let1]:['letN',P.letN]}
 function letInfo(){const f=$i('lForm');if(!f||f.hidden)return;let n=f.querySelector('.mfLetInfo');if(!n){n=D.createElement('p');n.className='mfLetInfo';const g=$i('lGo');g&&g.insertAdjacentElement('beforebegin',n)}
- const left=freeN()+paidN()-used();const t=left>0?(tier()==='full'&&used()===0?U.l_free:fmt(U.l_left,{N:left})):(used()?U.lx_h:U.l1_h)+(PLAYM?'':': '+letPrice()[1]);if(n.textContent!==t)n.textContent=t}
+ const left=freeN()+paidN()-used();const t=left>0?(tier()==='full'&&used()===0?U.l_free:fmt(U.l_left,{N:left})):(used()?U.lx_h:U.l1_h);if(n.textContent!==t)n.textContent=t}
 function letPay(onOk){addCss();const old=$i('mfLetP');if(old)old.remove();const [pk,pr]=letPrice();const L=lead();
  const o=D.createElement('div');o.id='mfLetP';o.dir=C.dir;o.innerHTML=`<div class="box"><h3>✉️ ${esc(used()?U.lx_h:U.l1_h)}</h3><div class="pr">${esc(pr)}</div><p>${esc(U.l_note)}</p><button type="button" class="pay">${esc(U.l_pay)} · ${esc(pr)}</button><details><summary style="cursor:pointer;font-weight:800">${esc(U.l_code)}</summary><div style="display:grid;gap:8px;margin-top:8px"><input type="email" class="m" placeholder="${esc(U.em)}" value="${esc(L.em||LS.get('mf_mail'))}"><input class="c" placeholder="XXXX-XXXX" autocapitalize="characters"><button type="button" class="sec ok">${esc(U.l_ok)}</button><div class="err"></div></div></details><button type="button" class="sec x">✕</button></div>`;
  D.body.appendChild(o);const close=()=>o.remove();o.querySelector('.x').onclick=close;o.addEventListener('click',e=>{if(e.target===o)close()});
