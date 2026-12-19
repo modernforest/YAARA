@@ -24,7 +24,7 @@ S = [
     {'t': 'mid', 'lines': ['חוסר ההיערכות.'], 'accent': ['חוסר', 'ההיערכות.'], 'size': 64, 'y': 0.53, 'atb': 1.6}]},
  v(SH + 'S1_1080p_t3.mp4', 0.6, 4, 'ספוטים (גיצים) שנוחתים על קרקע נקייה – נכבים.', act='product', amb='embers', accent=['נכבים.']),
  v(SH + 'S2_1080p_t3.mp4', 0.4, 5, 'קו חיץ מאט את האש – וניתן להשתלט עליה.', act='product', amb='fire_far', accent=['להשתלט', 'עליה.']),
- v(F + '2-10_1080p_t1.mp4', 0.3, 7, 'היום, ב־Modern Forest, אני עוברת מבית לבית. ובכל בית מוכן – מישהו עונה.', act='turn', amb='forest', tr='leak', accent=['עונה.']),
+ v(F + '2-10_1080p_t1.mp4', 0.3, 8, 'היום, בכל בית שיישם את ההמלצות שלי, גם אחרי שריפה – מישהו מהבהב לי בחזרה.', act='turn', amb='forest', tr='leak', accent=['מהבהב', 'לי', 'בחזרה.']),
  dict(PRICES), dict(END)]
 sp = {'lang': 'he', 'rtl': True, 'bpm': 80, 'shots': S}
 json.dump(sp, open(os.path.join(here, 'he_friend.json'), 'w'), ensure_ascii=False, indent=1)
