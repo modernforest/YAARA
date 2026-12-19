@@ -21,6 +21,7 @@ figure{margin:0}
 figcaption{font-weight:700;margin-bottom:8px;font-size:17px}
 figcaption span{color:var(--mut);font-weight:400;font-size:14px;margin-inline-start:8px}
 video{width:100%;max-height:82vh;aspect-ratio:9/16;background:#000;border-radius:12px;display:block;margin-inline:auto}
+section{max-width:1240px;margin:auto;padding:8px 16px}h2{font-size:22px;margin:16px 0 8px}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:600}.scroll{overflow-x:auto}
 footer{max-width:1240px;margin:auto;padding:8px 16px 28px;color:var(--mut);font-size:14px}
 </style>
 </head>
@@ -31,7 +32,8 @@ footer{max-width:1240px;margin:auto;padding:8px 16px 28px;color:var(--mut);font-
 </header>
 <nav id="langs"></nav>
 <main id="films"></main>
-<footer>מחירים: ₪ בעברית, € בגרסאות האירופיות, $ בשאר. שורת "מבצעת גם את העבודות" – רק בעברית וברוסית.</footer>
+<section id="tbl"><h2>טבלת הסרטונים</h2><div class="scroll"><table><thead><tr><th>שפה</th><th>סרטים</th><th>מחירים</th><th>שורת העבודות</th><th>מצב</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<footer>בדף: עותקים קלים לצפייה (כ־7.5MB). קובצי האיכות המלאה (18MB) שמורים בנפרד.</footer>
 <script>
 {
 const L=[['he','עברית'],['en','English'],['es','Español'],['pt','Português'],['fr','Français'],['it','Italiano'],['de','Deutsch'],['el','Ελληνικά'],['hr','Hrvatski'],['tr','Türkçe'],['ru','Русский'],['ar','العربية'],['ka','ქართული'],['ja','日本語'],['ko','한국어']];
@@ -46,6 +48,8 @@ const show=l=>{
 nav.addEventListener('click',e=>{const b=e.target.closest('button');if(b){location.hash=b.dataset.l}});
 addEventListener('hashchange',()=>show(location.hash.slice(1)));
 show(location.hash.slice(1));
+const EU=['es','pt','fr','it','de','el','hr'];
+document.getElementById('rows').innerHTML=L.map(([c,n])=>`<tr><td>${n}</td><td>${c==='he'?'1, 2, 1 קצר':'1, 2'}</td><td>${c==='he'?'₪29 / ₪49 / ₪99':EU.includes(c)?'10 / 15 / 99 €':'$10 / $15 / $99'}</td><td>${c==='he'||c==='ru'?'כן':'לא'}</td><td>נבדק ✓</td></tr>`).join('');
 }
 </script>
 </body>
