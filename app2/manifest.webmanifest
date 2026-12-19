@@ -1,0 +1,23 @@
+{
+  "name": "יערה · Modern Forest",
+  "short_name": "יערה",
+  "description": "תוכנית הגנה מאש ליישוב סמוך יער – Modern Forest",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A0807",
+  "theme_color": "#0A0807",
+  "icons": [
+    {"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "img/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "תוכנית חדשה", "url": "./#/new"},
+    {"name": "הבית שלך היום", "url": "./#/today"},
+    {"name": "סרטונים", "url": "./#/films"}
+  ]
+}
