@@ -4,28 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>יערה · Modern Forest</title>
-<meta name="theme-color" content="#0A0807">
 <meta name="description" content="יערה של Modern Forest: תוכנית הגנה מאש ליישוב סמוך יער, מתצלום אוויר ועד סדרי עדיפויות, עלויות ומכתבים לרשויות.">
+<meta name="theme-color" content="#0A0807" id="tc">
+<meta name="color-scheme" content="dark light">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="img/icon-192.png">
 <link rel="icon" href="img/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="preload" href="fonts/IBMPlexSansHebrew-400-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/IBMPlexSansHebrew-700-hebrew.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/Karantina-700-hebrew.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/yaara.webp" as="image" fetchpriority="high">
-<link rel="stylesheet" href="css/new.css">
+<script>try{var t=localStorage.getItem('mf2_theme');if(t==='day'){document.documentElement.dataset.theme='day';document.getElementById('tc').content='#F4EEE6'}}catch(e){}</script>
+<link rel="stylesheet" href="css/app.css">
 </head>
 <body>
-<div class="topbar"><img src="img/logo_dark.webp" alt="Modern Forest"><button class="glassb" id="menuB" aria-haspopup="dialog">תפריט</button></div>
-<main class="feed" id="feed" aria-label="יערה"></main>
-<div class="rail" id="rail" aria-hidden="true"></div>
-<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="תפריט"></div>
-<div class="story" id="story" hidden></div>
-<div class="toast" id="toast" role="status"></div>
+<div id="amb" aria-hidden="true"></div>
+<canvas id="emb" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<main id="app" aria-live="polite"></main>
+<nav class="tab" id="nav" aria-label="ניווט ראשי"></nav>
+<div id="layer"></div>
+<noscript><p style="padding:30px;text-align:center">כדי להשתמש ביערה צריך להפעיל JavaScript.</p></noscript>
 <script src="js/data.js"></script>
 <script src="js/engine.js"></script>
-<script>window.UI={MAIL:'modernforest.global@gmail.com',planTier:()=>{const E=window.ENG,S=E.S;return S.demo?'full':E.tier()==='full'?'full':E.tier()==='basic'?'basic':'free'},toast:m=>{const t=document.getElementById('toast');if(t){t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2600)}}};</script>
+<script src="js/ui.js"></script>
 <script src="js/pdf.js"></script>
-<script src="js/new.js"></script>
-<noscript><p style="padding:30px;text-align:center">כדי להשתמש ביערה צריך להפעיל JavaScript.</p></noscript>
-<script>if('serviceWorker' in navigator&&location.protocol!=='file:')addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
+<script src="js/screens.js"></script>
+<script src="js/plan.js"></script>
+<script src="js/letters.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
