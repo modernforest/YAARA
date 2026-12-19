@@ -85,9 +85,10 @@ function waterSlide(a){const w=a.water||{},wa=(a.actions||[]).find(x=>x.type==='
   const alt=(ms.items||[]).find(t=>/רחבת כיבוי/.test(t))||'';
   return `<div class="slide"><div class="bg top" style="background-image:url(${img('a_road')});height:40%"></div><div class="reveal"><div class="k">רשת המים · קשב מיוחד</div>
    <h3>טבעת מים<br>על דרך הביטחון</h3>
-   <p class="txt">הדרישה היא רשת מים בטבעת סביב היישוב, לאורך דרך הביטחון, עם ברזי כיבוי לאורכה. ברוב היישובים זה החלק היקר ביותר בתוכנית, ולכן הוא נבדק לחוד, ומוצע פתרון כשצריך.</p>
+   <p class="txt">הדרישה: טבעת מים עם ברזי כיבוי לאורך דרך הביטחון. ברוב היישובים זה החלק היקר ביותר בתוכנית, ולכן הוא נבדק לחוד.</p>
    <div class="list wl">${w.summary?`<div>מה רואים היום: ${esc(w.summary)}</div>`:''}${(w.gaps||[]).map(g=>`<div>מה חסר: ${esc(g)}</div>`).join('')}${(w.recommendations||[]).map(g=>`<div>${esc(g)}</div>`).join('')}${wa.cost?`<div>עלות משוערת: ${num(wa.cost)}</div>`:''}</div>
    ${alt?`<div class="altbox"><b>אין תקציב לטבעת מלאה?</b><span>${esc(alt.replace(/^אם אין תקציב לרשת מים\s*–\s*/,''))}</span><small>פתרון חלופי, בכפוף לאישור הרשות המוסמכת. בתוכנית ליישוב שלכם הוא נפתח בדוח המלא.</small></div>`:''}
+   <a class="advise" data-act="mf" href="${mailto('ייעוץ למיקום רחבת כיבוי / רשת מים – יערה','שם היישוב:\nמה צריך:\n')}"><b>צריכים עזרה בבחירת המקום?</b><span>נמצא איתכם מיקום שחוסך בעלויות ההקמה ועומד בדרישות כבאות והצלה. אם צריך, נפנה ונתאם בשבילכם גם מול ספק המים. המחיר נקבע לפי ההיקף.</span><em>כתבו לנו במייל ←</em></a>
    ${srcRef('il-principles-10c')}</div></div>`}
 
 /* ================= order (fixed prices) ================= */
