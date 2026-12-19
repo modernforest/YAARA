@@ -45,29 +45,29 @@ document.addEventListener('click',e=>{const b=e.target.closest('#story [data-act
 /* ================= the plan, told as a story ================= */
 const DIRH={N:'מצפון',NE:'מצפון־מזרח',E:'ממזרח',SE:'מדרום־מזרח',S:'מדרום',SW:'מדרום־מערב',W:'ממערב',NW:'מצפון־מערב'};
 const TTL={'קו בתים':'רצועה נקייה לאורך הבתים','פינוי עשבייה':'פינוי עשבייה יבשה','דילול':'דילול היער הצמוד','דרך היקפית':'דרך היקפית','מים':'ברזי כיבוי בהיקף'};
-const BG={'קו בתים':'ring','פינוי עשבייה':'spark','דילול':'crew','דרך היקפית':'walk','מים':'house'};
+const BG={'קו בתים':'a_strip','פינוי עשבייה':'a_grass','דילול':'a_thin','דרך היקפית':'a_road','מים':'a_water'};
 const doneKey='mf2n_done';let done=new Set(E.LS.json(doneKey,[]));
 function plan(startAt=0){const a=S.ai;if(!a){toast('רגע, טוען…');return}const acts=a.actions||[],n=acts.length,sc=E.score()||0,ms=a.milestones||[];
   const ds=a.dangerSide||{};
   const slides=[
-   `<div class="slide" data-k="cover"><div class="bg top" style="background-image:url(${img('point')})"></div><div class="reveal"><div class="k">תוכנית לדוגמה · ${esc(S.town)}</div>
+   `<div class="slide" data-k="cover"><div class="bg top" style="background-image:url(${img('p_cover')})"></div><div class="reveal"><div class="k">תוכנית לדוגמה · ${esc(S.town)}</div>
      <div class="giant" aria-label="מוכנות ${sc} מתוך 100"><span class="cnt" data-to="${sc}">0</span><small>מתוך <bdi class="num">100</bdi> · מוכנות לשריפת יער</small></div>
      <div class="meter" style="--w:${sc}%"><b></b></div>
      <div class="pills"><span class="hot">סיכון <bdi class="num">${esc(a.risk)}/10</bdi></span><span>ביומסה ${esc(a.biomass)}</span><span>${esc(a.species)}</span></div>
      <p class="txt">${esc(a.summary)}</p></div></div>`,
-   `<div class="slide"><div class="bg top" style="background-image:url(${img('roof')})"></div><div class="reveal"><div class="k">מאיפה תגיע האש</div><h3 style="font-size:64px">${esc(DIRH[ds.dir]||'מכיוון היער')}</h3><p class="txt">${esc(ds.why||'')}</p><p class="txt">${esc(a.riskWhy)}</p></div></div>`,
-   ...acts.map((x,i)=>{const c=E.cite(x);return `<div class="slide"><div class="bg top" style="background-image:url(${img(BG[x.type]||'crew')})"></div><div class="reveal">
+   `<div class="slide"><div class="bg top" style="background-image:url(${img('p_danger')})"></div><div class="reveal"><div class="k">מאיפה תגיע האש</div><h3 style="font-size:64px">${esc(DIRH[ds.dir]||'מכיוון היער')}</h3><p class="txt">${esc(ds.why||'')}</p><p class="txt">${esc(a.riskWhy)}</p></div></div>`,
+   ...acts.map((x,i)=>{const c=E.cite(x);return `<div class="slide"><div class="bg top" style="background-image:url(${img(BG[x.type]||'a_thin')})"></div><div class="reveal">
      <div class="k">פעולה <bdi class="num">${i+1}</bdi> מתוך <bdi class="num">${n}</bdi> · ${esc(x.priority)}</div>
      <div class="anum">${i+1}</div><h3>${esc(TTL[x.type]||x.type)}</h3><p class="txt">${num(x.text)}</p>
      <div class="pills"><span class="hot">${esc(x.urgency||x.priority)}</span>${x.when&&!/לא ידוע/.test(x.when)?`<span>${esc(x.when)}</span>`:''}${x.owner&&!/לא ידוע/.test(x.owner)?`<span>${esc(x.owner)}</span>`:''}</div>
      ${c?`<p class="srcb"><b>מקור: ${esc(c.ref)}</b> · ״${esc(c.c.quote)}״</p>`:''}
      <div class="costrow"><div><small>עלות משוערת</small><b>${num(x.cost)}</b></div><button class="done2" data-done="${i}" aria-pressed="${done.has(i)}">${done.has(i)?'✓ בוצע':'סימון: בוצע'}</button></div></div></div>`}),
    `<div class="slide bare"><div class="reveal"><div class="k">הדמיה להמחשה</div><h3>החיץ לא עוצר את האש.<br>הוא מאט אותה.</h3>
-     <div class="ba"><div class="no" style="background-image:url(${img('blaze')})"><span>בלי חיץ: האש מגיעה רציפה עד הבתים</span></div><div class="yes" style="background-image:url(${img('line')})"><span>עם חיץ: האש מאטה, ויש זמן להשתלט עליה</span></div></div>
+     <div class="ba"><div class="no" style="background-image:url(${img('p_danger')})"><span>בלי חיץ: האש מגיעה רציפה עד הבתים</span></div><div class="yes" style="background-image:url(${img('h_break')})"><span>עם חיץ: האש מאטה, ויש זמן להשתלט עליה</span></div></div>
      <p class="txt">ספוטים (גיצים) שנוחתים על קרקע נקייה – נכבים. ככה כוחות הכיבוי מגיעים לאש קטנה יותר.</p></div></div>`,
-   `<div class="slide bare"><div class="reveal"><div class="k">סדר הביצוע</div><h3>מהדחוף לאחרון.<br>המים בסוף.</h3>
+   `<div class="slide"><div class="bg top" style="background-image:url(${img('a_road')});height:44%"></div><div class="reveal"><div class="k">סדר הביצוע</div><h3>מהדחוף לאחרון.<br>המים בסוף.</h3>
      <div class="ms">${ms.map((m,i)=>`<div><i>${i+1}</i><b>${esc(String(m.name).replace(/^שלב \d+\s*–\s*/,''))}</b><small>${esc((m.items||[]).join(' · ').replace(/^(.{110}).+$/,'$1…'))} · ${num(m.cost)} · ${esc(m.time)}</small></div>`).join('')}</div></div></div>`,
-   `<div class="slide"><div class="bg top" style="background-image:url(${img('lamp')})"></div><div class="reveal"><div class="k">הצעד הבא</div><h3>עלות כוללת משוערת</h3>
+   `<div class="slide"><div class="bg top" style="background-image:url(${img('p_next')})"></div><div class="reveal"><div class="k">הצעד הבא</div><h3>עלות כוללת משוערת</h3>
      <div class="anum" style="font-size:64px;margin-top:6px">${num(a.totalCost)}</div><p class="prog2" id="prog2"></p>
      <button class="cta" data-act="order">לתוכנית ליישוב שלכם · <bdi class="num">${esc(P.P.full)}</bdi></button>
      <a class="cta ghost" data-act="mf" href="${mailto('בקשה להצעת מחיר לביצוע – יערה')}" style="text-decoration:none">Modern Forest מבצעת · הצעת מחיר במייל</a></div></div>`];
@@ -81,7 +81,7 @@ function plan(startAt=0){const a=S.ai;if(!a){toast('רגע, טוען…');return
 
 /* ================= order (fixed prices) ================= */
 function order(){const V=P.V,row=(name,price,sub)=>`<a class="orow" href="${mailto('הזמנת '+name+' – יערה','שם היישוב או הכתובת:\n')}" data-act="o"><span><b>${esc(name)}</b><small>${esc(sub)}</small></span><em>${price}</em></a>`;
-  story([`<div class="slide bare"><div class="reveal"><div class="k">תוכנית ליישוב שלכם</div><h3>תשלום חד־פעמי.<br>בלי מנוי.</h3><p class="txt">${esc(V.intro)}</p>
+  story([`<div class="slide"><div class="bg top" style="background-image:url(${img('end')});height:46%"></div><div class="reveal"><div class="k">תוכנית ליישוב שלכם</div><h3>תשלום חד־פעמי.<br>בלי מנוי.</h3><p class="txt">${esc(V.intro)}</p>
     <div class="olist">${row('תקציר','<bdi class="num">'+esc(P.P.basic)+'</bdi>','רק מה שדחוף, לפי סדר עדיפות')}${row('דוח מלא','<bdi class="num">'+esc(P.P.full)+'</bdi>','כל התוכנית, מכתבים לרשויות ורישיון כריתה')}${row('דוח מומחה','<bdi class="num">'+esc(P.P.expert)+'</bdi>',V.vid)}${row('סיור שטח','הצעת מחיר','המייסד מגיע אליכם לשטח')}</div>
     <p class="src">${esc(V.big)}</p><button class="cta ghost" data-act="code">כבר שילמתם? הזינו את הקוד</button></div></div>`],{label:'הזמנה'})}
 document.addEventListener('click',e=>{if(e.target.closest('#story [data-act=code]'))toast('הזנת קוד – בשלב הבא')});
@@ -98,14 +98,14 @@ function film(k){const f=FILMS[k],o=document.createElement('div');o.className='p
 /* ================= home feed ================= */
 function feed(){const sv=C.services.g[0][1];
   const CH=[
-   ['point','התוכנית לדוגמה','יישוב אחד.<br>תוכנית אחת.','מה עושים קודם, כמה זה עולה, ומה המקור הרשמי לכל המלצה.',`<button class="cta" data-f="plan">לצפייה בתוכנית</button>`],
-   ['walk','היישוב שלכם','מתצלום אוויר<br>לתוכנית עבודה','מעלים תצלום של היישוב או של הבית, ומקבלים סדר עדיפויות, עלויות ומקורות.',`<button class="cta" data-f="order">להתחיל · מ־<bdi class="num">${esc(P.P.basic)}</bdi></button>`],
-   ['blaze','קווי חיץ','החיץ לא עוצר<br>את האש','הוא מאט אותה, ונותן לכוחות הכיבוי זמן להשתלט עליה.',`<button class="cta ghost" data-f="fire">איך זה נראה</button>`],
+   ['h_plan','התוכנית לדוגמה','יישוב אחד.<br>תוכנית אחת.','מה עושים קודם, כמה זה עולה, ומה המקור הרשמי לכל המלצה.',`<button class="cta" data-f="plan">לצפייה בתוכנית</button>`],
+   ['h_yours','היישוב שלכם','מתצלום אוויר<br>לתוכנית עבודה','מעלים תצלום של היישוב או של הבית, ומקבלים סדר עדיפויות, עלויות ומקורות.',`<button class="cta" data-f="order">להתחיל · מ־<bdi class="num">${esc(P.P.basic)}</bdi></button>`],
+   ['h_break','קווי חיץ','החיץ לא עוצר<br>את האש','הוא מאט אותה, ונותן לכוחות הכיבוי זמן להשתלט עליה.',`<button class="cta ghost" data-f="fire">איך זה נראה</button>`],
    ['run','הסרטים','שלושה<br>סיפורים','',`<div class="films">${FILMS.map((f,i)=>`<button data-film="${i}" style="background-image:url(${f[1]})" aria-label="${esc(f[2])}, ${f[3]}"><i>▶</i><span>${esc(f[2])}<br><bdi class="num">${f[3]}</bdi></span></button>`).join('')}</div>`],
-   ['crew','Modern Forest מבצעת','לא רק דוחות.<br>גם הביצוע.','',`<div class="list">${sv.slice(0,4).map(t=>`<div>${esc(t)}</div>`).join('')}</div><a class="cta" href="${mailto('בקשה להצעת מחיר לביצוע – יערה')}" style="text-decoration:none">לבקשת הצעת מחיר</a>`],
-   ['write','מכתבים לרשויות','המכתב לרשות,<br>מוכן לשליחה','מכתבים לרשויות ובקשה לרישיון כריתה נפתחים אחרי הזמנה ותשלום על הדוח המלא.',`<button class="cta ghost" data-f="order">איך מזמינים</button>`]];
+   ['h_crew','Modern Forest מבצעת','לא רק דוחות.<br>גם הביצוע.','',`<div class="list">${sv.slice(0,4).map(t=>`<div>${esc(t)}</div>`).join('')}</div><a class="cta" href="${mailto('בקשה להצעת מחיר לביצוע – יערה')}" style="text-decoration:none">לבקשת הצעת מחיר</a>`],
+   ['h_letter','מכתבים לרשויות','המכתב לרשות,<br>מוכן לשליחה','מכתבים לרשויות ובקשה לרישיון כריתה נפתחים אחרי הזמנה ותשלום על הדוח המלא.',`<button class="cta ghost" data-f="order">איך מזמינים</button>`]];
   $('#feed').innerHTML=CH.map(([bg,k,h,p,x],i)=>`<section class="ch" id="ch${i}" aria-label="${esc(k)}"><div class="bg" style="background-image:url(${img(bg)})"></div><div class="reveal"><div class="k">${esc(k)}</div><h2>${h}</h2>${p?`<p>${esc(p)}</p>`:''}${x}</div></section>`).join('')+
-   `<section class="ch end" id="ch${CH.length}" aria-label="Modern Forest"><div class="reveal"><img src="img/logo_dark.webp" alt="Modern Forest"><h2 style="font-size:52px">${esc(C.splash.motto)}</h2><p><a href="mailto:${MAIL}">${esc(MAIL)}</a></p><p class="co2">${esc(C.company.line)}<br><a href="${C.company.privacy}">פרטיות</a> · <a href="${C.company.terms}">תנאי שימוש</a></p></div></section>`;
+   `<section class="ch end" id="ch${CH.length}" aria-label="Modern Forest"><div class="bg" style="background-image:url(${img('end')});height:62%"></div><div class="reveal"><img src="img/logo_dark.webp" alt="Modern Forest"><h2 style="font-size:52px">${esc(C.splash.motto)}</h2><p><a href="mailto:${MAIL}">${esc(MAIL)}</a></p><p class="co2">${esc(C.company.line)}<br><a href="${C.company.privacy}">פרטיות</a> · <a href="${C.company.terms}">תנאי שימוש</a></p></div></section>`;
   const secs=$$('.ch');$('#rail').innerHTML=secs.map(()=>'<i></i>').join('');const rail=$$('#rail i');
   const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');const j=secs.indexOf(en.target);rail.forEach((r,k)=>r.classList.toggle('on',k===j))}else en.target.classList.remove('in')}),{root:$('#feed'),threshold:.55});
   secs.forEach(s=>io.observe(s));
@@ -113,7 +113,7 @@ function feed(){const sv=C.services.g[0][1];
     if(fm)film(+fm.dataset.film);if(!f)return;const a=f.dataset.f;if(a==='plan')plan();else if(a==='order')order();else if(a==='fire')plan(2+((S.ai&&S.ai.actions)||[]).length)})}
 
 /* ================= menu (photo tiles) ================= */
-const TILES=[['point','התוכנית לדוגמה','מוכנות, פעולות, עלויות',()=>plan(),1],['walk','היישוב שלכם','מ־'+P.P.basic,()=>order()],['run','הסרטים','שלושה סיפורים',()=>go(3)],['crew','Modern Forest מבצעת','הצעת מחיר במייל',()=>go(4)],['write','מכתבים לרשויות','אחרי הזמנת הדוח המלא',()=>go(5),0,1],['house','הסיפור של יערה','הפתיחה מההתחלה',()=>opening()],['lamp','צור קשר',MAIL,()=>{location.href=mailto('פנייה – יערה')},1]];
+const TILES=[['h_plan','התוכנית לדוגמה','מוכנות, פעולות, עלויות',()=>plan(),1],['h_yours','היישוב שלכם','מ־'+P.P.basic,()=>order()],['run','הסרטים','שלושה סיפורים',()=>go(3)],['h_crew','Modern Forest מבצעת','הצעת מחיר במייל',()=>go(4)],['h_letter','מכתבים לרשויות','אחרי הזמנת הדוח המלא',()=>go(5),0,1],['house','הסיפור של יערה','הפתיחה מההתחלה',()=>opening()],['end','צור קשר',MAIL,()=>{location.href=mailto('פנייה – יערה')},1]];
 const go=i=>{const el=$('#ch'+i);el&&el.scrollIntoView({behavior:reduce?'auto':'smooth'})};
 function menu(open){const m=$('#menu');if(!open){m.classList.remove('on');$('#menuB').focus();return}
   m.innerHTML=`<div class="mt"><img src="img/logo_dark.webp" alt="Modern Forest"><button class="x" id="mx" aria-label="סגירה">✕</button></div>

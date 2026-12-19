@@ -176,3 +176,4 @@ bdi.num{unicode-bidi:isolate;direction:ltr;white-space:nowrap}
 .giant{flex-direction:column;align-items:flex-start;gap:6px}
 .giant small{line-height:1.35}
 .giant small{letter-spacing:0}.slide .bg.top{height:76%}
+.ch.end{justify-content:flex-end}.ch.end img{height:84px;margin-bottom:14px}
