@@ -1,19 +1,23 @@
 /* ===== MF v3 host: Yaara / Sylvia (runs inside the main app block) ===== */
 try{(function(){if(!window.MFV3||document.documentElement.__mfv3h)return;document.documentElement.__mfv3h=1;
-const {st,save,send,openServices,markPlot,openQ,qCard,qDraw,qPrompt,forLine,stampPages,valueLine,choiceEl,svBtn,projectScreen,fp,PR,t,kname,kprice,inZone,LS,failBox,mailto,contactFields,fileB64,blobB64,IL,SYL,VAR,PLAY,QON,QPH,sheet,xbtn,mk,esc,okMail,okTel,prefill,RTL,T,APPN,MAIL}=window.MFV3;const $=i=>document.getElementById(i);
+const {askContact,contactOk,st,save,send,openServices,markPlot,openQ,qCard,qDraw,qPrompt,forLine,stampPages,valueLine,choiceEl,svBtn,projectScreen,fp,PR,t,kname,kprice,inZone,LS,failBox,mailto,contactFields,fileB64,blobB64,IL,SYL,VAR,PLAY,QON,QPH,sheet,xbtn,mk,esc,okMail,okTel,prefill,RTL,T,APPN,MAIL}=window.MFV3;const $=i=>document.getElementById(i);
 let V3LET=false;const passLock=()=>{V3LET=true;setTimeout(()=>V3LET=false,0)};
 const hasFull=()=>{try{const f=typeof pwTier==='function'?pwTier:null;return f&&f.__v3o?f.__v3o()==='full':(f&&f()==='full')}catch(_){return false}};
 /* pwTier: letters lock passes when v3 allows the letter */
 (function(){if(typeof pwTier!=='function'||pwTier.__v3)return;const f=pwTier;const w=function(){return V3LET?'full':f.apply(this,arguments)};w.__v3=1;w.__v3o=f;pwTier=w})();
 
 /* gate screen: choice before the code, services button */
+let WANT=false;const hasCode=()=>{try{return !!localStorage.getItem('mfCode')}catch(_){return false}};
 function onGate(){const g=$('mfGate');if(!g||g.__v3)return;g.__v3=1;g.classList.add('v3-gate');const b=g.querySelector('.b');if(!b)return;
-  const codeEls=[...b.children].filter(e=>!/^(IMG|H1|P)$/.test(e.tagName));
+  const codeEls=[...b.children].filter(e=>!/^(IMG|H1|P)$/.test(e.tagName));const msg=(($('mfE')||{}).textContent||'').trim();
   const setBuy=()=>{const a=$('mfBuy');const s=st();if(a&&s.kind){a.href=mailto(APPN+' – '+kname(s.kind)+(PLAY()?'':' – '+kprice(s.kind,s.big)),contactFields())}};
-  const after=k=>{ch.remove();codeEls.forEach(e=>e.style.display='');setBuy();chip(b,true);if(k==='project'||k==='letter'){g.remove();route(k)}};
-  const ch=choiceEl(after,true);
-  if(!st().kind){codeEls.forEach(e=>e.style.display='none');b.insertBefore(ch,b.children[2]||null)}else{setBuy();chip(b,true);if(['project','letter'].includes(st().kind)){g.remove();route(st().kind);return}}
-  b.appendChild(svBtn())}
+  if(!WANT&&!msg){/* opening: no code, no details – one tap and the app is open */
+    if(st().kind){g.remove();return}
+    codeEls.forEach(e=>e.style.display='none');[...b.querySelectorAll(':scope > p')].forEach(e=>e.style.display='none');
+    b.insertBefore(choiceEl(k=>{g.remove();mainUI();route(k)},true),b.children[2]||null);b.appendChild(svBtn());return}
+  WANT=false;setBuy();chip(b,true)}
+/* the end of the road: details, then the access code (payment), then the report */
+function payThen(fire){if(hasCode())return fire();WANT=true;try{window.mfGate&&window.mfGate()}catch(_){}const t0=Date.now();const w=()=>{if(hasCode()){setTimeout(fire,300);return}if(!$('mfGate')&&Date.now()-t0>2000)return;if(Date.now()-t0<36e5)setTimeout(w,500)};setTimeout(w,500)}
 function chip(parent,inGate){const old=parent.querySelector(':scope > .v3-chip');old&&old.remove();const s=st();if(!s.kind)return;const c=mk('div','v3 v3-chip');c.dir=RTL?'rtl':'ltr';
   c.innerHTML=`<span><b>${esc(kname(s.kind))}</b>${PLAY()&&s.kind!=='project'?'':' · '+esc(kprice(s.kind,s.big))}</span>`;const b=mk('button','v3-lnk',esc(t('chg')));b.type='button';b.onclick=()=>{save({kind:null});location.reload()};c.appendChild(b);
   if(s.kind==='one'||s.kind==='two'){const vl=valueLine(kprice(s.kind,s.big));if(vl)c.appendChild(vl)}
@@ -30,12 +34,14 @@ function mainUI(){const vm=$('vMap'),stp=$('steps');if(!vm||!stp)return;
 /* analyze: plot first (one/two), questionnaire (abroad), project */
 document.addEventListener('click',async e=>{const b=e.target.closest&&e.target.closest('#analyze');if(!b)return;const s=st();
   if(!s.kind){e.preventDefault();e.stopImmediatePropagation();$('v3Top')?.scrollIntoView({behavior:'smooth',block:'center'});return}
-  if(s.kind!=='one'&&s.kind!=='two')return;
   if(b.__v3go){b.__v3go=0;return}
+  const fire=()=>{b.__v3go=1;b.click()};
+  if(s.kind==='project'){e.preventDefault();e.stopImmediatePropagation();askContact('project',fire);return}
+  if(s.kind!=='one'&&s.kind!=='two')return;
   e.preventDefault();e.stopImmediatePropagation();
   if(!S.img||!S.mpp)return;
-  if(!(S.v3&&S.v3.img===S.img&&S.v3.mpp===S.mpp)){const Z=await markPlot(S.img,S.W,S.H,S.mpp,s.kind);if(!Z)return;if(Z.toProject){mainUI();return}Z.img=S.img;Z.mpp=S.mpp;S.v3=Z;try{render()}catch(_){}}
-  const go=()=>{QPH.filter(Boolean).slice(0,2).forEach(p=>{try{const bin=atob(p.b64),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);S.photos&&S.photos.push(new Blob([u],{type:'image/jpeg'}))}catch(_){}});QPH.length=0;b.__v3go=1;b.click()};
+  if(!(S.v3&&S.v3.img===S.img&&S.v3.mpp===S.mpp)){const Z=await markPlot(S.img,S.W,S.H,S.mpp,s.kind);if(!Z)return;if(Z.toProject){mainUI();askContact('project',fire);return}Z.img=S.img;Z.mpp=S.mpp;S.v3=Z;try{render()}catch(_){}}
+  const go=()=>{QPH.filter(Boolean).slice(0,2).forEach(p=>{try{const bin=atob(p.b64),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);S.photos&&S.photos.push(new Blob([u],{type:'image/jpeg'}))}catch(_){}});QPH.length=0;const k=st().kind;askContact(k,()=>payThen(fire))};
   if(QON()&&!st().qd)openQ(go);else go()},true);
 /* the model call: plot limits + questionnaire; project route sends instead of showing */
 const MAINRX=/"dangerSide"/;
@@ -52,7 +58,7 @@ function wrapSample(){if(typeof sample!=='function'||sample.__v3)return;const f=
     if(main&&(s.kind==='one'||s.kind==='two')){prompt=String(prompt)+zonePrompt()+qPrompt();prompt=prompt.replace('"questions":[','"multiPlot":false,"questions":[')}
     else if(main&&QON())prompt=String(prompt)+qPrompt();
     let code='';try{code=localStorage.getItem('mfCode')||''}catch(_){}
-    if(!main&&!code&&s.kind==='letter')throw new Error('v3 template only');
+    if(!main&&!code)throw new Error('v3 no code yet');
     return f.call(this,prompt,opts)};
   w.limits=f.limits;w.__v3=1;sample=w}
 setInterval(wrapSample,600);wrapSample();
@@ -83,6 +89,7 @@ window.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('
   if(b.id!=='lGo'){if(only)passLock();return}
   if(!full&&!only)return;
   if(only&&!(($('lMore')||{}).value||'').trim()){e.preventDefault();e.stopImmediatePropagation();const m=$('lMore');m&&(m.focus(),m.scrollIntoView({block:'center'}));return}
+  if(only&&!contactOk('letter')){e.preventDefault();e.stopImmediatePropagation();askContact('letter',()=>b.click());return}
   const used=LS.get('mfv3_lk',[]);const key=lkey();if(used.includes(key)){passLock();return}
   const paid=LS.get('mfv3_lp',0),free=full?1:0;if(used.length<free+paid){used.push(key);LS.set('mfv3_lk',used);passLock();return}
   e.preventDefault();e.stopImmediatePropagation();payLetter(full,paid)},true);

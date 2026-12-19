@@ -58,23 +58,27 @@ function choiceEl(onDone,inGate){const w=mk('div','v3 v3-ch'+(inGate?' ingate':'
     [['one','🏠',t('o_one_s')],['two','🏡',t('o_two_s')],['project','🌲',t('o_proj_s')],['letter','✉️',t('o_let_s')]].forEach(([k,ic,sub])=>{
       const b=mk('button','v3-opt'+(k==='project'?' proj':''));b.type='button';b.dataset.k=k;
       b.innerHTML=`<span class="v3-ic">${ic}</span><span class="v3-on">${esc(kname(k))}</span><span class="v3-os">${esc(sub)}</span>${PLAY()&&k!=='project'?'':`<span class="v3-op">${esc(kprice(k))}</span>`}`;
-      b.onclick=()=>s1(k);g.appendChild(b)})};
-  const s1=k=>{const c=st().c||{};w.innerHTML='';const hd=mk('div','v3-pick',`<b>${esc(kname(k))}</b>${PLAY()&&k!=='project'?'':' · '+esc(kprice(k))}`);w.appendChild(hd);
-    w.appendChild(mk('h2','',esc(t('c_h'))));w.appendChild(mk('p','v3-s',esc(t('c_s'))));
-    const fs=[['name','c_name','text','name',1],['tel','c_tel','tel','tel',1],['mail','c_mail','email','email',1],['addr','c_addr','text','street-address',k==='one'||k==='two']];
-    if(k==='two')fs.push(['n2','c_n2','text','off',1],['a2','c_a2','text','off',1]);
-    const f=mk('div','v3-form');fs.forEach(([id,lab,ty,ac,req])=>{const l=mk('label','',esc(t(lab))+(req?' *':''));const i=mk('input');i.type=ty;i.autocomplete=ac;i.dataset.f=id;i.value=c[id]||'';if(id==='addr'||id==='a2')i.placeholder=t('c_addr_ph');if(ty==='tel')i.inputMode='tel';if(ty==='email'){i.inputMode='email';i.dir='ltr'}l.appendChild(i);f.appendChild(l)});w.appendChild(f);
-    const er=mk('p','v3-err');w.appendChild(er);
-    const row=mk('div','v3-row');const go=mk('button','v3-btn','✓ '+esc(t('c_go')));go.type='button';const bk=mk('button','v3-btn sec',esc(t('c_back')));bk.type='button';bk.onclick=s0;row.appendChild(go);row.appendChild(bk);w.appendChild(row);
-    go.onclick=async()=>{const v={};f.querySelectorAll('input').forEach(i=>v[i.dataset.f]=i.value.trim());
-      if(!v.name||!okTel(v.tel)||!okMail(v.mail)){er.textContent=t('c_err');return}
-      if((k==='one'||k==='two')&&(!v.addr||(k==='two'&&(!v.n2||!v.a2)))){er.textContent=t('c_err_a');return}
-      er.textContent='';save({kind:k,c:v,at:Date.now(),big:false,qd:0});prefill();
-      try{localStorage.setItem('mf_mail',v.mail)}catch(_){}
-      const fields=Object.assign({[t('ch_h')]:kname(k)+(PLAY()?'':' · '+kprice(k))},contactFields());
-      send({kind:'choice',subject:kname(k)+' – '+v.name,fields});
-      onDone&&onDone(k)}};
+      b.onclick=()=>{save({kind:k,at:Date.now(),big:false,qd:0,sent:0});onDone&&onDone(k)};g.appendChild(b)})};
   s0();w.restart=s0;return w}
+/* contact details: asked only at the end, right before the report is prepared and payment is requested */
+function contactOk(k){const c=st().c||{};if(!c.name||!okTel(c.tel)||!okMail(c.mail))return false;if((k==='one'||k==='two')&&!c.addr)return false;if(k==='two'&&(!c.n2||!c.a2))return false;return true}
+function contactEl(k,onDone,onBack){const w=mk('div','v3 v3-ch v3-con');w.dir=RTL?'rtl':'ltr';const c=st().c||{};
+  w.appendChild(mk('div','v3-pick',`<b>${esc(kname(k))}</b>${PLAY()&&k!=='project'?'':' · '+esc(kprice(k,st().big))}`));
+  w.appendChild(mk('h2','',esc(t('c_h'))));w.appendChild(mk('p','v3-s',esc(t('c_s'))));
+  const fs=[['name','c_name','text','name',1],['tel','c_tel','tel','tel',1],['mail','c_mail','email','email',1],['addr','c_addr','text','street-address',k==='one'||k==='two']];
+  if(k==='two')fs.push(['n2','c_n2','text','off',1],['a2','c_a2','text','off',1]);
+  const f=mk('div','v3-form');fs.forEach(([id,lab,ty,ac,req])=>{const l=mk('label','',esc(t(lab))+(req?' *':''));const i=mk('input');i.type=ty;i.autocomplete=ac;i.dataset.f=id;i.value=c[id]||'';if(id==='addr'||id==='a2')i.placeholder=t('c_addr_ph');if(ty==='tel')i.inputMode='tel';if(ty==='email'){i.inputMode='email';i.dir='ltr'}l.appendChild(i);f.appendChild(l)});w.appendChild(f);
+  const er=mk('p','v3-err');w.appendChild(er);
+  const row=mk('div','v3-row');const go=mk('button','v3-btn','✓ '+esc(t('c_go')));go.type='button';row.appendChild(go);if(onBack){const bk=mk('button','v3-btn sec',esc(t('c_back')));bk.type='button';bk.onclick=onBack;row.appendChild(bk)}w.appendChild(row);
+  go.onclick=()=>{const v=Object.assign({},c);f.querySelectorAll('input').forEach(i=>v[i.dataset.f]=i.value.trim());
+    if(!v.name||!okTel(v.tel)||!okMail(v.mail)){er.textContent=t('c_err');return}
+    if((k==='one'||k==='two')&&(!v.addr||(k==='two'&&(!v.n2||!v.a2)))){er.textContent=t('c_err_a');return}
+    er.textContent='';save({c:v});prefill();try{localStorage.setItem('mf_mail',v.mail)}catch(_){}
+    onDone&&onDone()};
+  return w}
+/* ask for details if missing, tell Modern Forest once per choice, then continue */
+function askContact(k,then){const done=()=>{const s=st();if(s.sent!==k){save({sent:k});const fields=Object.assign({[t('ch_h')]:kname(k)+(PLAY()?'':' · '+kprice(k,s.big))},contactFields());send({kind:'choice',subject:kname(k)+' – '+((s.c||{}).name||''),fields})}then&&then()};
+  if(contactOk(k))return done();const o=sheet('v3-cons');xbtn(o);o.body.appendChild(contactEl(k,()=>{o.close();done()},()=>o.close()))}
 function prefill(){const c=st().c||{};const set=(id,v)=>{const e=$(id);if(e&&!e.value&&v)e.value=v};
   set('pwMail',c.mail);set('lName',c.name);set('lTel',c.tel);set('lMail',c.mail);set('lAddr',c.addr);set('cName',c.name);set('cTel',c.tel)}
 
@@ -202,7 +206,7 @@ function forLine(){const s=st();if(!(s.kind==='one'||s.kind==='two')||!s.c)retur
 function stampPages(fn){return async function(){const line=forLine();if(!line)return fn.apply(this,arguments);const TB=HTMLCanvasElement.prototype.toBlob;
   HTMLCanvasElement.prototype.toBlob=function(cb,type,q){try{if(type==='image/jpeg'&&this.width>300&&!this.__v3s){this.__v3s=1;const x=this.getContext('2d'),W=this.width,H=this.height,fh=Math.max(18,Math.round(W*.022));x.save();x.fillStyle='#fff';x.fillRect(0,H-fh*1.5,W,fh*1.5);x.fillStyle='#0b3d2a';x.font=`700 ${fh*.62}px Heebo,Inter,Cairo,sans-serif`;x.textAlign='center';x.direction=RTL?'rtl':'ltr';x.fillText(line,W/2,H-fh*.5);x.restore()}}catch(_){}return TB.call(this,cb,type,q)};
   try{return await fn.apply(this,arguments)}finally{HTMLCanvasElement.prototype.toBlob=TB}}}
-window.MFV3=Object.assign(window.MFV3||{},{fileUI,st,buildZone,evalZone,areaText,save,send,flush,openServices,markPlot,openQ,qCard,qDraw,qPrompt,forLine,stampPages,valueLine,choiceEl,svBtn,projectScreen,fp,PR,t,kname,kprice,inZone,LS,failBox,mailto,contactFields,fileB64,blobB64,IL,SYL,VAR,PLAY,QON,QPH,sheet,xbtn,mk,esc,okMail,okTel,prefill,RTL,T,APPN,MAIL,qA});
+window.MFV3=Object.assign(window.MFV3||{},{askContact,contactOk,contactEl,fileUI,st,buildZone,evalZone,areaText,save,send,flush,openServices,markPlot,openQ,qCard,qDraw,qPrompt,forLine,stampPages,valueLine,choiceEl,svBtn,projectScreen,fp,PR,t,kname,kprice,inZone,LS,failBox,mailto,contactFields,fileB64,blobB64,IL,SYL,VAR,PLAY,QON,QPH,sheet,xbtn,mk,esc,okMail,okTel,prefill,RTL,T,APPN,MAIL,qA});
 
 })()}catch(e){console.warn('mfv3',e)}
 /* ===== end v3 core ===== */
