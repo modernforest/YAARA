@@ -109,7 +109,7 @@ def data(v):
   if v=='he':rows=SV_HE
   elif v=='il':rows=SV_AR
   elif v=='ru':rows=SV_RU
-  else:rows=SY[l]
+  else:rows=[r for r in SY[l] if r[0]!='tree']  # abroad: no tree-permit service (permits abroad = a paid letter in the app)
   if v not in ISR:u.pop('fd',None)
   return dict(dir='rtl' if l in('he','ar') else 'ltr',u=u,sv=[dict(id=r[0],t=r[1],s=r[2],x=r[3]) for r in rows],mail='modernforest.global@gmail.com',v=v)
 def js(v):

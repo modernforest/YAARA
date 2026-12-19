@@ -188,24 +188,29 @@ function letPay(onOk){addCss();const old=$i('mfLetP');if(old)old.remove();const 
  o.querySelector('.ok').onclick=async()=>{const m=o.querySelector('.m').value.trim(),c=o.querySelector('.c').value.toUpperCase().replace(/[^A-F0-9]/g,''),er=o.querySelector('.err');er.textContent='';
   if(!okMail(m)){o.querySelector('.m').focus();return}const n=paidN()+1;let want='';try{want=(await pwCodeFor(m,'let'+n)).replace('-','')}catch(_){}
   if(!want||c!==want){er.textContent=U.l_bad;return}LS.set('mf_letp',String(n));LS.set('mf_mail',m);close();letInfo();onOk&&onOk()}}
-D.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#lGo');if(!b)return;if(!window.mfLetOK())return; /* the old gate handles it */
- const v=id=>(($i(id)||{}).value||'').trim();if(!v('lName')||!v('lTown'))return; /* the app shows what is missing; nothing counted */
+D.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest(C.isr?'#lGo':'#lGo,#cGo');if(!b)return;if(!window.mfLetOK())return; /* the old gate handles it */
+ const v=id=>(($i(id)||{}).value||'').trim();
+ if(b.id==='cGo'){if(!v('cTown')||!['s0','s1','s2'].every(id=>$i(id)&&$i(id).files&&$i(id).files.length))return} /* abroad: the permit request is a paid letter */
+ else if(!v('lName')||!v('lTown'))return; /* the app shows what is missing; nothing counted */
  if(freeN()+paidN()-used()>0){LS.set('mf_letu',String(used()+1));setTimeout(letInfo,50);return}
  e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();letPay(()=>b.click())},true);
 function prefillLetters(){const L=lead();if(!L.n)return;[['lName','n'],['lMail','em'],['lTel','ph'],['lAddr','ad']].forEach(([id,k])=>{const e=$i(id);if(e&&!e.value&&L[k])e.value=L[k]})}
 /* the felling-permit request is not a letter */
-function noAppealLetter(){D.querySelectorAll('#lts [data-lt="appeal"],#vCut .lbox,#vCut .mfLetTag').forEach(n=>n.remove())}
+function noAppealLetter(){if(!C.isr)return;D.querySelectorAll('#lts [data-lt="appeal"],#vCut .lbox,#vCut .mfLetTag').forEach(n=>n.remove())}
 /* ---------------- tree-removal permit: a request to Modern Forest, not an auto-written request ---------------- */
-function cutView(){const v=$i('vCut');if(!v||v.__mf)return;const go0=$i('cGo');if(!go0)return;v.__mf=1;
+function cutView(){if(!C.isr)return; /* abroad: the permit request stays a letter (Modern Forest does not handle permits abroad) */const v=$i('vCut');if(!v||v.__mf)return;const go0=$i('cGo');if(!go0)return;v.__mf=1;
  const h=v.querySelector('h1');if(h)h.textContent=U.cut_h;const ld=v.querySelector('.lead');if(ld)ld.textContent=U.cut_l;
  const tel=$i('cTel');if(tel&&!$i('cMail')){const lab=D.createElement('label');lab.innerHTML=`${esc(U.em)}<input id="cMail" type="email" autocomplete="email">`;tel.closest('label').insertAdjacentElement('afterend',lab)}
+ const rsb=$i('reasons');if(rsb&&!$i('cOthC')){const lb=D.createElement('label');lb.className=(rsb.querySelector('label')||{}).className||'';lb.innerHTML=`<input type="checkbox" id="cOthC"> ${esc(U.c_oth||'')}`;rsb.appendChild(lb);
+  const ta=D.createElement('textarea');ta.id='cOth';ta.rows=3;ta.placeholder=U.c_oth_ph||'';ta.hidden=true;ta.style.cssText='width:100%;margin-top:6px';rsb.appendChild(ta);$i('cOthC').onchange=e=>{ta.hidden=!e.target.checked;if(!ta.hidden)ta.focus()}}
+ const mo=$i('cMore');if(mo&&U.c_more){mo.rows=4;const ml=mo.closest('label');if(ml&&ml.firstChild&&ml.firstChild.nodeType===3)ml.firstChild.textContent=U.c_more}
  const nb=D.createElement('button');nb.className=go0.className;nb.id='cReq';nb.type='button';nb.textContent='✉️ '+U.cut_b;go0.replaceWith(nb);
  const L=lead();[['cName','n'],['cTel','ph'],['cMail','em']].forEach(([id,k])=>{const e=$i(id);if(e&&!e.value&&L[k])e.value=L[k]});
  nb.onclick=async()=>{const g=id=>(($i(id)||{}).value||'').trim();const O=$i('cOut');
   const miss=!g('cLoc')&&!g('cTown')||!g('cN')||!g('cName')||!g('cTel')||!okMail(g('cMail'));
   if(miss){O.hidden=false;O.innerHTML=`<p class="warn">${esc(U.cut_req)}</p>`;return}
   const F={};const rg=v.querySelector('#region .on');if(rg){const rl=rg.closest('.card')&&rg.closest('.card').querySelector('label');F[(rl&&rl.textContent.trim())||'region']=rg.dataset.r||rg.textContent.trim()}v.querySelectorAll('label').forEach(l=>{const i=l.querySelector('input:not([type=file]):not([type=checkbox]):not([type=radio]),textarea,select');const k=(l.firstChild&&l.firstChild.nodeType===3?l.firstChild.textContent:'').trim();if(i&&k&&i.value.trim())F[k]=i.value.trim()});
-  const rs=[...v.querySelectorAll('#reasons input:checked')].map(c=>c.closest('label')?c.closest('label').textContent.trim():c.value);if(rs.length){const rh=v.querySelector('#reasons')&&v.querySelector('#reasons').closest('.card');const t=rh&&rh.querySelector('h2')?rh.querySelector('h2').textContent.replace(/^\s*\d+\.\s*/,'').trim():'✓';F[t]=rs.join(' | ')}
+  const rs=[...v.querySelectorAll('#reasons input:checked')].map(c=>c.id==='cOthC'?(U.c_oth+': '+g('cOth')):(c.closest('label')?c.closest('label').textContent.trim():c.value));if(rs.length){const rh=v.querySelector('#reasons')&&v.querySelector('#reasons').closest('.card');const t=rh&&rh.querySelector('h2')?rh.querySelector('h2').textContent.replace(/^\s*\d+\.\s*/,'').trim():'✓';F[t]=rs.join(' | ')}
   const files=[...v.querySelectorAll('input[type=file]')].flatMap(i=>[...(i.files||[])]);
   nb.disabled=true;const how=await (window.mfLead?window.mfLead({kind:'service:tree',subject:'Modern Forest – '+U.cut_subj+' – '+(g('cTown')||g('cLoc'))+' – '+g('cName'),fields:F,files}):Promise.resolve('none'));nb.disabled=false;
   O.hidden=false;O.innerHTML=`<div class="card"><p style="font-size:17px;font-weight:800;line-height:1.5">✅ ${esc(U.cut_done)}</p></div>`;O.scrollIntoView({behavior:'smooth',block:'center'})}}
