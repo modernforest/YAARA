@@ -61,7 +61,9 @@ const TIERS=[
  {k:'basic',n:'תקציר',p:'₪29 · $10 · 10 €'},
  {k:'full',n:'דוח מלא',p:'₪49 · $15 · 15 €'},
  {k:'expert',n:'דוח מומחה',p:'₪99 · $99 · 99 €'},
- {k:'visit',n:'סיור שטח',p:'הצעת מחיר'}];
+ {k:'visit',n:'סיור שטח',p:'הצעת מחיר'},
+ {k:'L1',n:'מכתב 1',p:'₪8/₪15 · $2/$4'},{k:'L2',n:'מכתב 2',p:'₪8/₪10 · $2/$3'},{k:'L3',n:'מכתב 3',p:'₪8/₪10 · $2/$3'},{k:'L4',n:'מכתב 4',p:'₪8/₪10 · $2/$3'},{k:'L5',n:'מכתב 5',p:'₪8/₪10 · $2/$3'}];
+const LM={he:'תודה! קוד הפתיחה למכתב: {C}\nבאפליקציה, במסך המכתבים, לחצו "קיבלתי קוד" והזינו את המייל {M} ואת הקוד.',en:'Thank you! Your letter unlock code: {C}\nIn the app, on the letters screen, tap "I have a code" and enter the email {M} and the code.'};
 const MSG={
  he:{basic:'תודה! קוד הפתיחה שלכם לתקציר: {C}\nפתחו את האפליקציה, הגיעו למסך התוצאות, לחצו "כבר שילמתי – יש לי קוד פתיחה", והזינו את המייל {M} ואת הקוד.',
   full:'תודה! קוד הפתיחה שלכם לדוח המלא: {C}\nפתחו את האפליקציה, הגיעו למסך התוצאות, לחצו "כבר שילמתי – יש לי קוד פתיחה", והזינו את המייל {M} ואת הקוד. הקוד פותח גם את המכתבים לרשויות.',
@@ -83,7 +85,7 @@ async function draw(){document.querySelectorAll('#tiers button').forEach(b=>b.se
  try{localStorage.setItem('mfcodes',JSON.stringify({tier,lang}))}catch(_){}
  const m=$('mail').value.trim();$('ok').textContent='';
  if(!okMail(m)){code='';$('code').textContent='––––-––––';$('msg').value='';return}
- code=await make(m,tier);$('code').textContent=code;$('msg').value=MSG[lang][tier].replace('{C}',code).replace('{M}',m.toLowerCase())}
+ code=await make(m,tier);$('code').textContent=code;$('msg').value=(MSG[lang][tier]||LM[lang]).replace('{C}',code).replace('{M}',m.toLowerCase())}
 async function copy(t,label){try{await navigator.clipboard.writeText(t);$('ok').textContent='✓ '+label}catch(_){$('ok').textContent='סמנו את הטקסט והעתיקו ידנית'}}
 $('tiers').onclick=e=>{const b=e.target.closest('button');if(b){tier=b.dataset.k;draw()}};
 $('lang').onclick=e=>{const b=e.target.closest('button');if(b){lang=b.dataset.l;draw()}};
