@@ -1,0 +1,392 @@
+{
+ "lang": "it",
+ "bpm": 80,
+ "rtl": false,
+ "shots": [
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-01_1080p_t3.mp4",
+   "t0": 0.2,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.04,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Avevo otto anni. Vivevamo in una casa isolata, nel cuore del bosco."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-02_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "dip",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Il cortile non veniva curato da anni. Nessuno ci pensava."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-03a_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "L’incendio scoppiò in un bosco vicino. Papà disse che non c’era da preoccuparsi."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-03_1080p_t4.mp4",
+   "t0": 1.2,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "embers",
+   "embers": 18,
+   "ember_op": 0.5,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Cadevano dal cielo, ardenti."
+     ],
+     "atb": 0.4,
+     "kick": "Poi arrivarono le faville",
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-04_1080p_t3.mp4",
+   "t0": 1.0,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "punch",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Caddero nel cortile trascurato. Nell’erba secca. Nella catasta di legna accanto al muro."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-05_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 5,
+   "mv": "tiltU",
+   "amt": 0.06,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "I pini avevano rami fino a terra. Il fuoco ci salì sopra fino al tetto."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-06_1080p_t2.mp4",
+   "t0": 1.4,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "whip",
+   "amb": "fire_far"
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-07_1080p_t4.mp4",
+   "t0": 0.3,
+   "beats": 7,
+   "mv": "push",
+   "amt": 0.03,
+   "act": "break",
+   "tr": "dip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Ci salvammo."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-08_1080p_t3.mp4",
+   "t0": 0.0,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.03,
+   "act": "break",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "La casa no."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "no."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 4,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Non è stato il fuoco a bruciare la nostra casa."
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.2,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "È stata la mancanza di preparazione."
+     ],
+     "accent": [
+      "È",
+      "stata",
+      "la",
+      "mancanza",
+      "di",
+      "preparazione."
+     ],
+     "size": 64,
+     "y": 0.53,
+     "atb": 1.6
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-09_1080p_t2.mp4",
+   "t0": 0.0,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "leak",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Oggi, con Modern Forest, insegno a salvare la casa."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-10_1080p_t3.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "cut",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Allontanare la legna dal muro. Pulire il cortile. Spalcare gli alberi."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S1_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Le faville che cadono su terreno pulito – si spengono."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "spengono."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S2_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Una fascia tagliafuoco rallenta il fuoco – e lo si può tenere sotto controllo."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "sotto",
+      "controllo."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-11_1080p_t3.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "dip",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Oggi vivo anch’io nel bosco. In una casa preparata."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "preparata."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "prices",
+   "beats": 8,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "Prezzi",
+   "title": "pagamento unico · per comunità",
+   "rows": [
+    [
+     "Sintesi",
+     "10 €"
+    ],
+    [
+     "Report completo",
+     "15 €"
+    ],
+    [
+     "Report dell’esperto",
+     "99 €"
+    ],
+    [
+     "Sopralluogo",
+     "Preventivo su richiesta"
+    ]
+   ],
+   "hi": 2,
+   "badge": "Consigliato",
+   "card_t0": 1.0
+  },
+  {
+   "k": "endcard",
+   "beats": 9,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9,
+   "logo_img": "assets/logo/vector/mf_logo_transparent_on-dark.png",
+   "email": "modernforest.global@gmail.com",
+   "tag": "Consulenza e pianificazione antincendio | per proprietà ai margini del bosco e aree boscate"
+  }
+ ]
+}

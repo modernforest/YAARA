@@ -1,0 +1,391 @@
+{
+ "lang": "pt",
+ "bpm": 80,
+ "rtl": false,
+ "shots": [
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-01_1080p_t3.mp4",
+   "t0": 0.2,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.04,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Eu tinha oito anos. Vivíamos numa casa isolada, no meio da floresta."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-02_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "dip",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Há anos que ninguém limpava o quintal. Ninguém pensava nisso."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-03a_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "O incêndio começou numa floresta próxima. O pai disse que não havia motivo para preocupação."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-03_1080p_t4.mp4",
+   "t0": 1.2,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "embers",
+   "embers": 18,
+   "ember_op": 0.5,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Caíam do céu, a arder."
+     ],
+     "atb": 0.4,
+     "kick": "Depois chegaram os focos secundários (projeções)",
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-04_1080p_t3.mp4",
+   "t0": 1.0,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "punch",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Caíram no quintal por limpar. Na erva seca. Na lenha encostada à parede."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-05_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 5,
+   "mv": "tiltU",
+   "amt": 0.06,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Os pinheiros tinham ramos até ao chão. O fogo subiu por eles até ao telhado."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-06_1080p_t2.mp4",
+   "t0": 1.4,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "whip",
+   "amb": "fire_far"
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-07_1080p_t4.mp4",
+   "t0": 0.3,
+   "beats": 7,
+   "mv": "push",
+   "amt": 0.03,
+   "act": "break",
+   "tr": "dip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Salvámo-nos."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-08_1080p_t3.mp4",
+   "t0": 0.0,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.03,
+   "act": "break",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "A casa, não."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "não."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 4,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Não foi o fogo que queimou a nossa casa."
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.2,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "Foi a falta de preparação."
+     ],
+     "accent": [
+      "Foi",
+      "a",
+      "falta",
+      "de",
+      "preparação."
+     ],
+     "size": 64,
+     "y": 0.53,
+     "atb": 1.6
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-09_1080p_t2.mp4",
+   "t0": 0.0,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "leak",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Hoje, na Modern Forest, ensino a salvar a casa."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-10_1080p_t3.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "cut",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Afastar a lenha da parede. Limpar o quintal. Desramar as árvores."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S1_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Os focos secundários (projeções) que caem em chão limpo – apagam-se."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "apagam-se."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S2_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Uma faixa de gestão de combustível abranda o fogo – e ele pode ser controlado."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "ser",
+      "controlado."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-11_1080p_t3.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "dip",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Hoje também vivo na floresta. Numa casa preparada."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "preparada."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "prices",
+   "beats": 8,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "Preços",
+   "title": "pagamento único · por comunidade",
+   "rows": [
+    [
+     "Resumo",
+     "10 €"
+    ],
+    [
+     "Relatório completo",
+     "15 €"
+    ],
+    [
+     "Relatório do especialista",
+     "99 €"
+    ],
+    [
+     "Visita ao local",
+     "Orçamento por pedido"
+    ]
+   ],
+   "hi": 2,
+   "badge": "Recomendado",
+   "card_t0": 1.0
+  },
+  {
+   "k": "endcard",
+   "beats": 9,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9,
+   "logo_img": "assets/logo/vector/mf_logo_transparent_on-dark.png",
+   "email": "modernforest.global@gmail.com",
+   "tag": "Consultoria e planeamento de proteção contra incêndios | para casas junto à floresta e áreas arborizadas"
+  }
+ ]
+}

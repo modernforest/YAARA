@@ -1,0 +1,393 @@
+{
+ "lang": "ko",
+ "bpm": 80,
+ "rtl": false,
+ "font": "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc",
+ "font_index": 1,
+ "shots": [
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-01_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "나에게도 일어난 일이다. 그리고 내 가장 친한 친구에게도."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "친한",
+      "친구에게도."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-02_1080p_t2.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "dip",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "화재 후 우리는 마을로 이사했다. 그녀는 맞은편 집에 살았다."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-03_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "매일 밤 – 손전등으로 두 번 깜빡. 그게 우리의 “잘 자”였다."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-04_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "그 집은 나무가 벽에 바짝 붙어 있었다. 그녀의 아빠에게 말했다. 그는 웃었다. “여름 지나면 정리할게.”"
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-05_1080p_t2.mp4",
+   "t0": 0.5,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "punch",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "여름이 일찍 왔다. 그리고 함께 – 불티도."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-05b_1080p_t1.mp4",
+   "t0": 1.0,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "불티는 바로 거기에 떨어졌다. 벽 옆 장작더미 위에."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-06_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "whip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "한밤중에 대피했다. 가족마다 다른 차를 타고."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-07_1080p_t2.mp4",
+   "t0": 0.5,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "작별 인사도 하지 못했다."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "못했다."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-12_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "fire_far"
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-08_1080p_t1.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "dip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "같은 불. 같은 바람. 마당이 깨끗한 집은 – 남았다."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "남았다."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-09_1080p_t2.mp4",
+   "t0": 0.3,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "그녀는 먼 도시로 떠났다. 매일 밤 나는 깜빡였다. 아무도 답하지 않았다."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 4,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "그녀의 집을 태운 것은 불이 아니었다."
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.2,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "대비가 없었던 것이다."
+     ],
+     "accent": [
+      "대비가",
+      "없었던",
+      "것이다."
+     ],
+     "size": 64,
+     "y": 0.53,
+     "atb": 1.6
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S1_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "깨끗한 땅에 떨어진 불티는 – 꺼진다."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "꺼진다."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S2_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "방화대는 불을 늦춘다 – 그래서 불을 통제할 수 있다."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "수",
+      "있다."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-10_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 7,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "leak",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "지금 나는 Modern Forest에서 집집마다 찾아간다. 준비된 집마다 – 누군가 답한다."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "답한다."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "prices",
+   "beats": 8,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "요금",
+   "title": "1회 결제 · 마을당",
+   "rows": [
+    [
+     "요약",
+     "$10"
+    ],
+    [
+     "전체 보고서",
+     "$15"
+    ],
+    [
+     "전문가 보고서",
+     "$99"
+    ],
+    [
+     "현장 방문",
+     "견적 문의"
+    ]
+   ],
+   "hi": 2,
+   "badge": "추천",
+   "card_t0": 1.0
+  },
+  {
+   "k": "endcard",
+   "beats": 9,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9,
+   "logo_img": "assets/logo/vector/mf_logo_transparent_on-dark.png",
+   "email": "modernforest.global@gmail.com",
+   "tag": "산불 방재 컨설팅과 계획 | 숲과 맞닿은 주택과 산림 지역을 위해"
+  }
+ ]
+}

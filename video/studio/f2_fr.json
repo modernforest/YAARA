@@ -1,0 +1,393 @@
+{
+ "lang": "fr",
+ "bpm": 80,
+ "rtl": false,
+ "shots": [
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-01_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Ça m’est arrivé à moi aussi. Et à ma meilleure amie."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "meilleure",
+      "amie."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-02_1080p_t2.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "dip",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Après l’incendie, nous avons déménagé dans un village. Elle habitait la maison d’en face."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-03_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Chaque soir, deux clignotements de lampe torche. C’était notre «bonne nuit»."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-04_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Chez eux, les arbres touchaient le mur. Je l’ai dit à son père. Il a souri. «On s’en occupera après l’été.»"
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-05_1080p_t2.mp4",
+   "t0": 0.5,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "punch",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "L’été est arrivé tôt. Et avec lui – les braises."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-05b_1080p_t1.mp4",
+   "t0": 1.0,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Elles sont tombées exactement là. Dans le tas de bois contre le mur."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-06_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "whip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "On nous a évacués en pleine nuit. Chaque famille dans une voiture différente."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-07_1080p_t2.mp4",
+   "t0": 0.5,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Nous n’avons pas pu nous dire au revoir."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "revoir."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-12_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "fire_far"
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-08_1080p_t1.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "dip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Le même feu. Le même vent. La maison au jardin propre – est restée debout."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "debout."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-09_1080p_t2.mp4",
+   "t0": 0.3,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Elle est partie dans une ville lointaine. Chaque soir, je clignotais. Personne ne répondait."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 4,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Ce n’est pas le feu qui a brûlé sa maison."
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.2,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "C’est le manque de préparation."
+     ],
+     "accent": [
+      "C’est",
+      "le",
+      "manque",
+      "de",
+      "préparation."
+     ],
+     "size": 64,
+     "y": 0.53,
+     "atb": 1.6
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S1_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Les braises qui tombent sur un sol propre – s’éteignent."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "s’éteignent."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S2_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Une coupure de combustible ralentit le feu – et on peut le maîtriser."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "le",
+      "maîtriser."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-10_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 7,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "leak",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "Aujourd’hui, chez Modern Forest, je vais de maison en maison. Et dans chaque maison prête – quelqu’un répond."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "répond."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "prices",
+   "beats": 8,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "Tarifs",
+   "title": "paiement unique · par commune",
+   "rows": [
+    [
+     "Résumé",
+     "10 €"
+    ],
+    [
+     "Rapport complet",
+     "15 €"
+    ],
+    [
+     "Rapport d’expert",
+     "99 €"
+    ],
+    [
+     "Visite sur place",
+     "Sur devis"
+    ]
+   ],
+   "hi": 2,
+   "badge": "Recommandé",
+   "card_t0": 1.0
+  },
+  {
+   "k": "endcard",
+   "beats": 9,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9,
+   "logo_img": "assets/logo/vector/mf_logo_transparent_on-dark.png",
+   "email": "modernforest.global@gmail.com",
+   "tag": "Conseil et planification de la protection contre les incendies | pour les biens en lisière de forêt et les zones boisées"
+  }
+ ]
+}

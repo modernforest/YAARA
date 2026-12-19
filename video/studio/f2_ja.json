@@ -1,0 +1,376 @@
+{
+ "lang": "ja",
+ "bpm": 80,
+ "rtl": false,
+ "font": "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc",
+ "font_index": 0,
+ "cjk": true,
+ "shots": [
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-01_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "それは私にも起きた。そして、私の親友にも。"
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-02_1080p_t2.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "dip",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "火事のあと、私たちは村に引っ越した。彼女は向かいの家に住んでいた。"
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-03_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "毎晩、懐中電灯で2回の点滅。それが私たちの「おやすみ」だった。"
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-04_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "彼女の家では木が壁にくっついていた。彼女のお父さんに言った。彼は笑った。「夏が終わったら片付けるよ」"
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-05_1080p_t2.mp4",
+   "t0": 0.5,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "punch",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "夏は早く来た。そして一緒に—火の粉も。"
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-05b_1080p_t1.mp4",
+   "t0": 1.0,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "火の粉はまさにそこに落ちた。壁際の薪の山に。"
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-06_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "whip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "真夜中に避難させられた。家族ごとに別々の車で。"
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-07_1080p_t2.mp4",
+   "t0": 0.5,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "お別れも言えなかった。"
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-12_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "fire_far"
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-08_1080p_t1.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "dip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "同じ火。同じ風。庭がきれいだった家は—残った。"
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-09_1080p_t2.mp4",
+   "t0": 0.3,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "break",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "彼女は遠い町へ引っ越した。毎晩、私は点滅させた。誰も応えなかった。"
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 4,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "彼女の家を燃やしたのは火ではない。"
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.2,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "備えがなかったことだ。"
+     ],
+     "accent": [],
+     "size": 64,
+     "y": 0.53,
+     "atb": 1.6
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S1_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 4,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "きれいな地面に落ちた火の粉は—消える。"
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S2_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "防火帯は延焼を遅らせる—そして火を制御できる。"
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/friend/2-10_1080p_t1.mp4",
+   "t0": 0.3,
+   "beats": 7,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "leak",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "今、Modern Forestで一軒一軒を回っている。備えのできた家では—必ず誰かが応えてくれる。"
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "prices",
+   "beats": 8,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "料金",
+   "title": "1回払い・1地域ごと",
+   "rows": [
+    [
+     "要約版",
+     "$10"
+    ],
+    [
+     "完全版レポート",
+     "$15"
+    ],
+    [
+     "専門家レポート",
+     "$99"
+    ],
+    [
+     "現地訪問",
+     "お見積もり"
+    ]
+   ],
+   "hi": 2,
+   "badge": "おすすめ",
+   "card_t0": 1.0
+  },
+  {
+   "k": "endcard",
+   "beats": 9,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9,
+   "logo_img": "assets/logo/vector/mf_logo_transparent_on-dark.png",
+   "email": "modernforest.global@gmail.com",
+   "tag": "森林火災対策のコンサルティングと計画 | 森に隣接する物件と森林地のために"
+  }
+ ]
+}

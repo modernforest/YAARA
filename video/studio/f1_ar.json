@@ -1,0 +1,390 @@
+{
+ "lang": "ar",
+ "bpm": 80,
+ "rtl": true,
+ "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+ "shots": [
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-01_1080p_t3.mp4",
+   "t0": 0.2,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.04,
+   "act": "story",
+   "tr": "cut",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "كنتُ في الثامنة. عشنا في بيت منعزل، في عمق الغابة."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-02_1080p_t2.mp4",
+   "t0": 0.2,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "dip",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "لم يُنظَّف الفناء منذ سنوات. لم يفكّر أحد في ذلك."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-03a_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "story",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "اندلع الحريق في غابة قريبة. قال أبي إنه لا داعي للقلق."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-03_1080p_t4.mp4",
+   "t0": 1.2,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "embers",
+   "embers": 18,
+   "ember_op": 0.5,
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "سقطت من السماء، مشتعلة."
+     ],
+     "atb": 0.4,
+     "kick": "ثم وصلت البؤر الثانوية (الجمرات)",
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-04_1080p_t3.mp4",
+   "t0": 1.0,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "punch",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "سقطت في الفناء المهمل. في العشب اليابس. في كومة الحطب بجانب الجدار."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-05_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 5,
+   "mv": "tiltU",
+   "amt": 0.06,
+   "act": "hook",
+   "tr": "cut",
+   "amb": "fire",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "كانت أغصان الصنوبر تصل إلى الأرض. تسلّقتها النار حتى السقف."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-06_1080p_t2.mp4",
+   "t0": 1.4,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "hook",
+   "tr": "whip",
+   "amb": "fire_far"
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-07_1080p_t4.mp4",
+   "t0": 0.3,
+   "beats": 7,
+   "mv": "push",
+   "amt": 0.03,
+   "act": "break",
+   "tr": "dip",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "نجونا."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-08_1080p_t3.mp4",
+   "t0": 0.0,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.03,
+   "act": "break",
+   "tr": "cut",
+   "amb": "wind",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "أما البيت – فلا."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "فلا."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 4,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "ليست النار ما أحرق بيتنا،"
+     ],
+     "size": 50,
+     "y": 0.43,
+     "atb": 0.2,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "بل غياب الاستعداد."
+     ],
+     "accent": [
+      "بل",
+      "غياب",
+      "الاستعداد."
+     ],
+     "size": 64,
+     "y": 0.53,
+     "atb": 1.6
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-09_1080p_t2.mp4",
+   "t0": 0.0,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "leak",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "اليوم أعلّم في Modern Forest كيف ننقذ البيت."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-10_1080p_t3.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "cut",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "نُبعد الحطب عن الجدار. ننظّف الفناء. نقلّم الأغصان السفلية."
+     ],
+     "atb": 0.4,
+     "accent": []
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S1_1080p_t3.mp4",
+   "t0": 0.6,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "embers",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "البؤر الثانوية (الجمرات) التي تسقط على أرض نظيفة – تنطفئ."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "تنطفئ."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/shared/S2_1080p_t3.mp4",
+   "t0": 0.4,
+   "beats": 6,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "product",
+   "tr": "cut",
+   "amb": "fire_far",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "نطاق الحماية يُبطئ النار – ويمكن السيطرة عليها."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "السيطرة",
+      "عليها."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "v",
+   "vert": true,
+   "src": "kling/yaara/1-11_1080p_t3.mp4",
+   "t0": 0.3,
+   "beats": 5,
+   "mv": "push",
+   "amt": 0.05,
+   "act": "turn",
+   "tr": "dip",
+   "amb": "forest",
+   "text": [
+    {
+     "t": "line",
+     "lines": [
+      "اليوم أسكن أنا أيضاً في الغابة. في بيت مستعدّ."
+     ],
+     "atb": 0.4,
+     "accent": [
+      "مستعدّ."
+     ]
+    }
+   ]
+  },
+  {
+   "k": "prices",
+   "beats": 8,
+   "tr": "blur",
+   "act": "prices",
+   "snd": "rise",
+   "kick": "الأسعار",
+   "title": "دفعة واحدة · لكل بلدة",
+   "rows": [
+    [
+     "ملخّص",
+     "$10"
+    ],
+    [
+     "التقرير الكامل",
+     "$15"
+    ],
+    [
+     "تقرير الخبير",
+     "$99"
+    ],
+    [
+     "زيارة ميدانية",
+     "عرض سعر حسب الطلب"
+    ]
+   ],
+   "hi": 2,
+   "badge": "موصى به",
+   "card_t0": 1.0
+  },
+  {
+   "k": "endcard",
+   "beats": 9,
+   "tr": "flash",
+   "act": "end",
+   "stamp": 0.9,
+   "logo_img": "assets/logo/vector/mf_logo_transparent_on-dark.png",
+   "email": "modernforest.global@gmail.com",
+   "tag": "استشارات وتخطيط للحماية من الحرائق | للعقارات المحاذية للغابات والمناطق المشجّرة"
+  }
+ ]
+}

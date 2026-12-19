@@ -316,7 +316,7 @@
     ]
    ],
    "hi": 2,
-   "badge": "EXPERT",
+   "badge": "מומלץ",
    "extra": "Modern Forest מבצעת גם את העבודות",
    "card_t0": 1.0
   },
@@ -326,7 +326,7 @@
    "tr": "flash",
    "act": "end",
    "stamp": 0.9,
-   "tag": "ייעוץ ותכנון להגנה מאש | לנכסים גובלי יער ולשטחים מיוערים",
+   "logo_img": "assets/logo/vector/mf_logo_transparent_on-dark_he.png",
    "works": "Modern Forest | מבצעת גם את העבודות",
    "works_big": true,
    "email": "modernforest.global@gmail.com",

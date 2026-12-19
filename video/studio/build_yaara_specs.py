@@ -18,10 +18,10 @@ CARD = {'k': 'black', 'beats': 4, 'tr': 'dip', 'act': 'close', 'snd': 'hit', 'te
     {'t': 'mid', 'lines': ['לא האש שרפה לנו את הבית.'], 'size': 50, 'y': 0.43, 'atb': 0.2},
     {'t': 'mid', 'lines': ['חוסר ההיערכות.'], 'accent': ['חוסר', 'ההיערכות.'], 'size': 64, 'y': 0.53, 'atb': 1.6}]}
 PRICES = {'k': 'prices', 'beats': 8, 'tr': 'blur', 'act': 'prices', 'snd': 'rise', 'kick': 'המחירון', 'title': 'תשלום חד־פעמי',
-          'rows': [['תקציר', '₪29'], ['דוח מלא', '₪49'], ['דוח מומחה', '₪99'], ['סיור שטח', 'הצעת מחיר']], 'hi': 2, 'badge': 'EXPERT',
+          'rows': [['תקציר', '₪29'], ['דוח מלא', '₪49'], ['דוח מומחה', '₪99'], ['סיור שטח', 'הצעת מחיר']], 'hi': 2, 'badge': 'מומלץ',
           'extra': 'Modern Forest מבצעת גם את העבודות', 'card_t0': 1.0}
 END = {'k': 'endcard', 'beats': 9, 'tr': 'flash', 'act': 'end', 'stamp': 0.9,
-       'tag': 'ייעוץ ותכנון להגנה מאש | לנכסים גובלי יער ולשטחים מיוערים',
+       'logo_img': 'assets/logo/vector/mf_logo_transparent_on-dark_he.png',   # official logo, Hebrew line included
        'works': 'Modern Forest | מבצעת גם את העבודות', 'works_big': True,
        'email': 'modernforest.global@gmail.com',
        'legal': 'Modern Forest מבית א.א.י.נ.ך מסחר בע״מ · ח.פ. 516402872'}

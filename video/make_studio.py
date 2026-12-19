@@ -5,7 +5,7 @@ are driven by motion (whip, punch, flash, dip). The typography is animated word 
 behind a mask. The script writes the picture (<out>.v.mp4) and an event list
 (<out>.ev.json) that make_studio_audio.py turns into the soundtrack.
 usage: make_studio.py <spec.json> <out.mp4> [--still t1,t2,...] [--fast]"""
-import json, sys, subprocess, math, glob, os
+import re, json, sys, subprocess, math, glob, os
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -115,8 +115,19 @@ def split_words(s):
     out = []
     for w in s.split():
         if w in ('–', '-', '—') and out: out[-1] += ' ' + w
+        # Hebrew prefix + maqaf + latin word ("ב־Modern"): split, so the latin words stay one
+        # left-to-right run ("Modern Forest") and the prefix sits glued to its right side
+        elif RTL and re.match(r'^[\u0590-\u05ff]+־[A-Za-z]', w):
+            i = w.index('־') + 1; out += [w[:i], w[i:]]
+        # latin word with trailing punctuation inside RTL text: the mark belongs to the RTL flow,
+        # so it is drawn on the left side of the latin run ("Modern Forest" + ",")
+        elif RTL and re.match(r'^[A-Za-z][A-Za-z0-9]*[,.:;!?]$', w):
+            out += [w[:-1], w[-1]]
         else: out.append(w)
     return out
+
+def glued(txt): return txt.endswith('־')   # a prefix token: no space between it and the next word
+def ismark(txt): return txt in (',', '.', ':', ';', '!', '?')
 
 class Text:
     """kinetic text block. kind: 'line' (lower third), 'big' (slam), 'mid' (centre statement), 'kick' only"""
@@ -143,9 +154,13 @@ class Text:
             for wtxt in split_words(ln):
                 g = AMBER if (wtxt in accent or wtxt.strip('.,:;!?') in accent) else GREEN if wtxt in green else WHITE
                 wd = Word(wtxt, f, g)
-                if row and cw + sp + wd.w > maxw:
-                    lines.append((row, cw)); row, cw = [], 0
-                cw += (sp if row else 0) + wd.w; row.append(wd)
+                gap = 0 if (row and (glued(row[-1].txt) or (RTL and ismark(wtxt)))) else sp
+                if row and cw + gap + wd.w > maxw and not (RTL and ismark(wtxt)):
+                    carry = [row.pop()] if glued(row[-1].txt) and len(row) > 1 else []
+                    if carry: cw -= carry[0].w + sp
+                    lines.append((row, cw)); row, cw = carry, sum(c.w for c in carry)
+                    gap = 0 if row else sp
+                cw += (gap if row else 0) + wd.w; row.append(wd)
             if row: lines.append((row, cw))
         lh = int(size * (1.22 if not CJK else 1.3))
         kick = d.get('kick')
@@ -181,8 +196,9 @@ class Text:
             else:
                 seq = row
             xs = []
-            for wd in seq:
-                xs.append(x); x += wd.w + sp
+            for q, wd in enumerate(seq):
+                if q and RTL and glued(wd.txt): x -= sp      # prefix touches the latin run on its left
+                xs.append(x); x += wd.w + (0 if RTL and ismark(wd.txt) else sp)   # mark touches the run on its right
             order = row  # reading order
             pos = dict(zip([id(w) for w in seq], xs))
             for wd in order:
@@ -417,10 +433,12 @@ def gen_prices(sh, n):
         amber = Image.merge('RGB', [Image.new('L', L.size, 255), gr.point(lambda v: int(214 - v * 0.33)), gr.point(lambda v: int(110 - v * 0.2))])
         L.paste(amber, (0, 0), Lg)
         if sel and sh.get('badge'):
-            bt = sh['badge']; bw = d.textlength(bt, font=fB) + 28
+            bt = sh['badge']   # localized badge; latin badges keep the Montserrat look
+            fb_ = fB if FONT_LAT_ONLY(bt) else font(20, 'ExtraBold'); bdr = 'rtl' if is_rtl_word(bt) else 'ltr'
+            bw = d.textlength(bt, font=fb_, direction=bdr) + 28
             bx = 20 + cw_ - bw - 24 if not RTL else 44
             d.rounded_rectangle([bx, 6, bx + bw, 38], radius=16, fill=(255, 180, 70, 255))
-            d.text((bx + 14, 9), bt, font=fB, fill=(28, 16, 4, 255))
+            d.text((bx + 14, 9 if fb_ is fB else 6), bt, font=fb_, fill=(28, 16, 4, 255), direction=bdr)
         a = np.asarray(L).astype(np.float32) / 255
         cards.append(a)
     title = Text({'t': 'mid', 'kick': sh.get('kick'), 'lines': [sh['title']], 'size': 44, 'y': 0.17}, 0.0, n / FPS)
@@ -497,16 +515,23 @@ def gen_endcard(sh, n):
     bg = bg_glow(0.5, 0.47, (20, 60, 120), (8, 10, 12), 1.9)
     card = Image.fromarray(bg.astype(np.uint8)[..., ::-1]).convert('RGBA')
     T = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(T)
-    lg = Image.open('assets/logo/mf_white.png').convert('RGBA'); lw = 600; lh = int(lg.height * lw / lg.width)
     xtra = any(sh.get(k) for k in ('tag', 'works', 'email', 'legal'))
-    if xtra: lw = 520; lh = int(lg.height * lw / lg.width)
-    lg = lg.resize((lw, lh), Image.LANCZOS); cy = int(H * (0.36 if xtra else 0.47)); ly = cy - lh + 40
-    T.alpha_composite(lg, ((W - lw) // 2, ly))
-    sub = 'CONTROLLING NATURE'; w2 = tw(d, sub, FL, 9)
-    bx0, bx1 = (W - w2) / 2 - 24, (W + w2) / 2 + 24; by0, by1 = ly + lh + 34, ly + lh + 98
     S = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(S)
-    ds.rectangle([bx0, by0, bx1, by1], outline=(255, 140, 40, 255), width=4)
-    dtext(ds, (W - w2) / 2, by0 + 12, sub, FL, 9, (255, 165, 60, 255))
+    if sh.get('logo_img'):
+        # the official logo as is (symbol, MODERN FOREST, CONTROLLING NATURE, Hebrew line in the he file)
+        lg = Image.open(sh['logo_img']).convert('RGBA'); lw = 640; lh = int(lg.height * lw / lg.width)
+        lg = lg.resize((lw, lh), Image.LANCZOS); ly = int(H * 0.12); cy = ly + lh // 2
+        T.alpha_composite(lg, ((W - lw) // 2, ly))
+        by0 = by1 = ly + lh - 10
+    else:
+        lg = Image.open('assets/logo/mf_white.png').convert('RGBA'); lw = 600; lh = int(lg.height * lw / lg.width)
+        if xtra: lw = 520; lh = int(lg.height * lw / lg.width)
+        lg = lg.resize((lw, lh), Image.LANCZOS); cy = int(H * (0.36 if xtra else 0.47)); ly = cy - lh + 40
+        T.alpha_composite(lg, ((W - lw) // 2, ly))
+        sub = 'CONTROLLING NATURE'; w2 = tw(d, sub, FL, 9)
+        bx0, bx1 = (W - w2) / 2 - 24, (W + w2) / 2 + 24; by0, by1 = ly + lh + 34, ly + lh + 98
+        ds.rectangle([bx0, by0, bx1, by1], outline=(255, 140, 40, 255), width=4)
+        dtext(ds, (W - w2) / 2, by0 + 12, sub, FL, 9, (255, 165, 60, 255))
     glowT = T.filter(ImageFilter.GaussianBlur(14)); glowS = S.filter(ImageFilter.GaussianBlur(12))
     # extra lines under the stamp: tagline, works line (accent), email, reserved social row, legal line
     X = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dx = ImageDraw.Draw(X)
@@ -514,7 +539,7 @@ def gen_endcard(sh, n):
         dr = 'rtl' if is_rtl_word(txt) else 'ltr'
         w_ = dx.textlength(txt, font=f, direction=dr); dx.text(((W - w_) / 2, y), txt, font=f, fill=fill, direction=dr)
     def wrap(txt, f, maxw):
-        if '|' in txt: return [x.strip() for x in txt.split('|')]
+        if '|' in txt: return [ln for x in txt.split('|') for ln in wrap(x.strip(), f, maxw)]
         out, cur = [], ''
         for w_ in txt.split():
             t2 = (cur + ' ' + w_).strip()
@@ -657,8 +682,8 @@ def apply_tr(f, s, j, nxt):
         elif tr == 'flash':
             k = (1 - u) ** 2
             f = cv2.addWeighted(f, 1, np.full_like(f, (150, 200, 255)), 0.55 * k, 0)
-        elif tr == 'dip':
-            f = cv2.convertScaleAbs(f, alpha=ease_io(u))
+        elif tr == 'dip':   # dips to dark, never to a full black frame
+            f = cv2.convertScaleAbs(f, alpha=0.4 + 0.6 * ease_io(u))
         elif tr == 'leak':
             k = math.sin(math.pi * u) * 0.9
             g = (np.clip(1 - np.sqrt(((xx - W * (0.2 + 0.6 * u)) / W) ** 2 + ((yy - H * 0.3) / H) ** 2) * 2.2, 0, 1) ** 2)[..., None]
@@ -675,7 +700,7 @@ def apply_tr(f, s, j, nxt):
                 d = nxt.get('wdir', -1 if RTL else 1)
                 f = mblur(np.roll(f, -int(d * u * W * 0.18), axis=1), 90 * u + 3)
             elif tr2 == 'dip':
-                f = cv2.convertScaleAbs(f, alpha=1 - ease_io(u))
+                f = cv2.convertScaleAbs(f, alpha=1 - 0.6 * ease_io(u))
             elif tr2 == 'blur':
                 f = cv2.GaussianBlur(f, (0, 0), 14 * u + 0.1)
             elif tr2 == 'punch' and r < 3:
