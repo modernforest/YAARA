@@ -1,52 +1,305 @@
 {
-"start":"Fragen beantworten",
-"card_h":"Ihr Haus im Detail",
-"card_s":"{a} von {n} beantwortet · Sie können Fragen überspringen und später zurückkehren",
-"intro":"Jede Frage hilft uns, Ihr Haus gezielter zu schützen. Je mehr Sie uns sagen, desto genauer wird Ihr Bericht.",
-"est":"Eine Schätzung genügt – geben Sie einfach Ihre beste Einschätzung an.",
-"unk":"Weiß nicht",
-"prog":"Frage {i} von {n}",
-"back":"Zurück","skip":"Überspringen","next":"Weiter","done":"Fertig","close":"Schließen",
-"ph_h":"Fotos Ihres Hauses",
-"ph_s":"Machen Sie die Fotos aus 10–20 m Entfernung. Sie fließen in die Analyse und den Bericht ein.",
-"ph":["Vorderseite","Rückseite","Linke Seite","Rechte Seite","Dach und Dachrinnen","Bewuchs direkt am Haus","Blick Richtung Wald","Zufahrtsweg"],
-"drone":"Empfohlen: ein kurzes Drohnenvideo rund um das Haus. Senden Sie es uns nach dem Bericht per E-Mail.",
-"chap":"Was wir über Ihr Haus wissen",
-"unk_note":"Unbekannt – wir sind vom ungünstigeren Fall ausgegangen. Wenn Sie es herausfinden, aktualisieren wir das.",
-"unk_list":"Noch unbekannt",
-"sec":{"acc":"Lage und Zufahrt","hist":"Brände in der Vergangenheit","veg":"Bewuchs","ter":"Gelände und Wind","house":"Das Haus","water":"Wasser","com":"Nachbarschaft und Vorschriften"},
-"q":[
-{"id":"fire","t":"Wie viele Minuten ist die nächste Feuerwache von Ihrem Haus entfernt?","o":["Unter 10 Minuten","10–20 Minuten","20–40 Minuten","Über 40 Minuten"]},
-{"id":"road","t":"Wie breit ist die Zufahrtsstraße zu Ihrem Haus?","o":["Zwei Autos kommen bequem aneinander vorbei","Nur ein Auto gleichzeitig","Ein schmaler Feldweg"]},
-{"id":"exit","t":"Gibt es einen zweiten Weg aus Ihrem Gebiet hinaus?","o":["Ja, eine asphaltierte Straße","Nur einen Feldweg","Nein, nur einen Weg hinein und hinaus"]},
-{"id":"gate","t":"Gibt es auf dem Weg zu Ihrem Haus ein abgeschlossenes Tor?","o":["Kein Tor","Ja, und die Feuerwehr hat Schlüssel oder Code","Ja, und die Feuerwehr hat weder Schlüssel noch Code"]},
-{"id":"fires","t":"Wann gab es zuletzt einen Waldbrand in Ihrer Nähe?","o":["Noch nie, soweit ich weiß","Vor mehr als 10 Jahren","In den letzten 10 Jahren","In den letzten 5 Jahren","In den letzten 2 Jahren"]},
-{"id":"fdist","t":"Wie nah ist dieser Brand gekommen?","o":["Mehr als 5 km entfernt","1–5 km entfernt","Weniger als 1 km entfernt","Bis in die Nachbarschaft","Bis an mein Haus"]},
-{"id":"vtype","t":"Was wächst rund um Ihr Haus?","o":["Rasen und Garten","Sträucher und Gebüsch","Kiefern oder andere Nadelbäume","Mischwald","Trockenes Gras und Felder"]},
-{"id":"dens","t":"Wie dicht ist der Bewuchs rund um das Haus?","o":["Locker, mit Lücken zwischen den Pflanzen","Mittel","Dicht und durchgehend"]},
-{"id":"litter","t":"Liegt trockenes Material am Boden – Nadeln, Laub, Äste?","o":["Fast nichts","Etwas","Eine dicke Schicht"]},
-{"id":"over","t":"Hängen Äste über Ihr Dach?","o":["Nein","Einige","Viele"]},
-{"id":"near","t":"Wie weit ist der nächste Baum oder große Strauch vom Haus entfernt?","o":["Mehr als 10 m","5–10 m","2–5 m","Weniger als 2 m"]},
-{"id":"neigh","t":"Wie sieht der Bewuchs in den Gärten Ihrer Nachbarn aus?","o":["Gut gepflegt","Mittel","Dicht und verwildert"]},
-{"id":"slope","t":"Wo am Hang liegt Ihr Haus?","o":["Auf ebenem Gelände","Am Fuß eines Hangs","Mitten am Hang","Oben am Hang oder auf einem Grat"]},
-{"id":"wind","t":"Aus welcher Richtung kommt der Wind in der Waldbrandsaison meistens?","o":["Norden","Osten","Süden","Westen","Wechselt häufig"]},
-{"id":"wall","t":"Woraus bestehen die Außenwände?","o":["Stein, Beton oder Mauersteine","Ziegel oder Putz","Holz oder Holzverkleidung","Metall oder gemischt"]},
-{"id":"roof","t":"Woraus besteht das Dach?","o":["Ziegel, Metall oder Beton","Bitumenschindeln","Holzschindeln","Reet oder Kunststoff"]},
-{"id":"gutter","t":"Wie sind Ihre Dachrinnen beschaffen?","o":["Keine Dachrinnen","Sauber, mit Laubschutz","Offen, manchmal voller Laub"]},
-{"id":"vents","t":"Haben die Lüftungsöffnungen von Dach und Dachboden ein feines Metallgitter (3 mm oder kleiner)?","o":["Ja, feines Metallgitter","Grobes Gitter","Kein Gitter"]},
-{"id":"glaze","t":"Welche Fenster hat das Haus?","o":["Doppelverglasung","Teils doppelt, teils einfach verglast","Einfachverglasung"]},
-{"id":"deck","t":"Gibt es eine Holzterrasse, eine Pergola oder einen Holzzaun?","o":["Nein","Ja, aber ohne Kontakt zum Haus","Ja, direkt am Haus"]},
-{"id":"wood","t":"Lagern Brennholz oder andere Brennstoffe in der Nähe des Hauses?","o":["Nein","Ja, mehr als 10 m entfernt","Ja, direkt am Haus"]},
-{"id":"gas","t":"Gibt es einen Gas- oder Heizöltank?","o":["Nein","Ja, mehr als 10 m vom Haus entfernt","Ja, nahe am Haus"]},
-{"id":"nbd","t":"Wie weit ist das nächste Nachbarhaus entfernt?","o":["Mehr als 30 m","10–30 m","Weniger als 10 m"]},
-{"id":"hose","t":"Reicht ein Gartenschlauch an alle Seiten des Hauses?","o":["Ja, an alle Seiten","Nur an einige Seiten","Es gibt keinen Schlauch"]},
-{"id":"press","t":"Wie ist der Wasserdruck am Außenwasserhahn?","o":["Stark","Mittel","Schwach"]},
-{"id":"sprk","t":"Haben Sie Sprinkler?","o":["Auf dem Dach und im Garten","Nur im Garten","Keine"]},
-{"id":"hyd","t":"Wie weit ist der nächste Hydrant entfernt?","o":["Weniger als 100 m","100–300 m","Mehr als 300 m oder keiner"]},
-{"id":"tank","t":"Gibt es einen Pool oder einen Wassertank?","o":["Mehr als 20 m³","5–20 m³","Weniger als 5 m³","Nichts davon"]},
-{"id":"pump","t":"Haben Sie eine Pumpe oder einen Generator, die ohne Netzstrom funktionieren?","o":["Beides","Eines davon","Keines von beiden"]},
-{"id":"req","t":"Verlangen örtliche Vorschriften oder Ihre Versicherung Brandschutzmaßnahmen rund um das Haus?","o":["Ja, und ich erfülle sie","Ja, aber ich erfülle sie noch nicht","Keine Vorgaben"]},
-{"id":"team","t":"Gibt es vor Ort ein Notfallteam oder eine Freiwilligengruppe?","o":["Ja, und sie ist aktiv","Gibt es, aber kaum aktiv","Nein"]},
-{"id":"evac","t":"Gibt es einen Evakuierungsplan für Ihr Gebiet?","o":["Ja, und er wurde geübt","Ja, aber nur auf dem Papier","Nein"]}
-]
+ "start": "Fragen beantworten",
+ "card_h": "Ihr Haus im Detail",
+ "card_s": "{a} von {n} beantwortet · Sie können Fragen überspringen und später zurückkehren",
+ "intro": "Jede Frage hilft uns, Ihr Haus gezielter zu schützen. Je mehr Sie uns sagen, desto genauer wird Ihr Bericht.",
+ "est": "Eine Schätzung genügt – geben Sie einfach Ihre beste Einschätzung an.",
+ "unk": "Weiß nicht",
+ "prog": "Frage {i} von {n}",
+ "back": "Zurück",
+ "skip": "Überspringen",
+ "next": "Weiter",
+ "done": "Fertig",
+ "close": "Schließen",
+ "ph_h": "Fotos Ihres Hauses",
+ "ph_s": "Machen Sie die Fotos aus 10–20 m Entfernung. Sie fließen in die Analyse und den Bericht ein.",
+ "ph": [
+  "Vorderseite",
+  "Rückseite",
+  "Linke Seite",
+  "Rechte Seite",
+  "Dach und Dachrinnen",
+  "Bewuchs direkt am Haus",
+  "Blick Richtung Wald",
+  "Zufahrtsweg"
+ ],
+ "drone": "Empfohlen: ein kurzes Drohnenvideo rund um das Haus. Senden Sie es uns nach dem Bericht per E-Mail.",
+ "chap": "Was wir über Ihr Haus wissen",
+ "unk_note": "Unbekannt – wir sind vom ungünstigeren Fall ausgegangen. Wenn Sie es herausfinden, aktualisieren wir das.",
+ "unk_list": "Noch unbekannt",
+ "sec": {
+  "acc": "Lage und Zufahrt",
+  "hist": "Brände in der Vergangenheit",
+  "veg": "Bewuchs",
+  "ter": "Gelände und Wind",
+  "house": "Das Haus",
+  "water": "Wasser",
+  "com": "Nachbarschaft und Vorschriften"
+ },
+ "q": [
+  {
+   "id": "fire",
+   "t": "Wie viele Minuten ist die nächste Feuerwache von Ihrem Haus entfernt?",
+   "o": [
+    "Unter 10 Minuten",
+    "10–20 Minuten",
+    "20–40 Minuten",
+    "Über 40 Minuten"
+   ]
+  },
+  {
+   "id": "road",
+   "t": "Wie breit ist die Zufahrtsstraße zu Ihrem Haus?",
+   "o": [
+    "Zwei Autos kommen bequem aneinander vorbei",
+    "Nur ein Auto gleichzeitig",
+    "Ein schmaler Feldweg"
+   ]
+  },
+  {
+   "id": "exit",
+   "t": "Gibt es einen zweiten Weg aus Ihrem Gebiet hinaus?",
+   "o": [
+    "Ja, eine asphaltierte Straße",
+    "Nur einen Feldweg",
+    "Nein, nur einen Weg hinein und hinaus"
+   ]
+  },
+  {
+   "id": "fires",
+   "t": "Wann gab es zuletzt einen Waldbrand in Ihrer Nähe?",
+   "o": [
+    "Noch nie, soweit ich weiß",
+    "Vor mehr als 10 Jahren",
+    "In den letzten 10 Jahren",
+    "In den letzten 5 Jahren",
+    "In den letzten 2 Jahren"
+   ]
+  },
+  {
+   "id": "fdist",
+   "t": "Wie nah ist dieser Brand gekommen?",
+   "o": [
+    "Mehr als 5 km entfernt",
+    "1–5 km entfernt",
+    "Weniger als 1 km entfernt",
+    "Bis in die Nachbarschaft",
+    "Bis an mein Haus"
+   ]
+  },
+  {
+   "id": "vtype",
+   "t": "Was wächst rund um Ihr Haus?",
+   "o": [
+    "Rasen und Garten",
+    "Sträucher und Gebüsch",
+    "Kiefern oder andere Nadelbäume",
+    "Mischwald",
+    "Trockenes Gras und Felder"
+   ]
+  },
+  {
+   "id": "dens",
+   "t": "Wie dicht ist der Bewuchs rund um das Haus?",
+   "o": [
+    "Locker, mit Lücken zwischen den Pflanzen",
+    "Mittel",
+    "Dicht und durchgehend"
+   ]
+  },
+  {
+   "id": "litter",
+   "t": "Liegt trockenes Material am Boden – Nadeln, Laub, Äste?",
+   "o": [
+    "Fast nichts",
+    "Etwas",
+    "Eine dicke Schicht"
+   ]
+  },
+  {
+   "id": "over",
+   "t": "Hängen Äste über Ihr Dach?",
+   "o": [
+    "Nein",
+    "Einige",
+    "Viele"
+   ]
+  },
+  {
+   "id": "near",
+   "t": "Wie weit ist der nächste Baum oder große Strauch vom Haus entfernt?",
+   "o": [
+    "Mehr als 10 m",
+    "5–10 m",
+    "2–5 m",
+    "Weniger als 2 m"
+   ]
+  },
+  {
+   "id": "neigh",
+   "t": "Wie sieht der Bewuchs in den Gärten Ihrer Nachbarn aus?",
+   "o": [
+    "Gut gepflegt",
+    "Mittel",
+    "Dicht und verwildert"
+   ]
+  },
+  {
+   "id": "slope",
+   "t": "Wo am Hang liegt Ihr Haus?",
+   "o": [
+    "Auf ebenem Gelände",
+    "Am Fuß eines Hangs",
+    "Mitten am Hang",
+    "Oben am Hang oder auf einem Grat"
+   ]
+  },
+  {
+   "id": "wall",
+   "t": "Woraus bestehen die Außenwände?",
+   "o": [
+    "Stein, Beton oder Mauersteine",
+    "Ziegel oder Putz",
+    "Holz oder Holzverkleidung",
+    "Metall oder gemischt"
+   ]
+  },
+  {
+   "id": "roof",
+   "t": "Woraus besteht das Dach?",
+   "o": [
+    "Ziegel, Metall oder Beton",
+    "Bitumenschindeln",
+    "Holzschindeln",
+    "Reet oder Kunststoff"
+   ]
+  },
+  {
+   "id": "gutter",
+   "t": "Wie sind Ihre Dachrinnen beschaffen?",
+   "o": [
+    "Keine Dachrinnen",
+    "Sauber, mit Laubschutz",
+    "Offen, manchmal voller Laub"
+   ]
+  },
+  {
+   "id": "deck",
+   "t": "Gibt es eine Holzterrasse, eine Pergola oder einen Holzzaun?",
+   "o": [
+    "Nein",
+    "Ja, aber ohne Kontakt zum Haus",
+    "Ja, direkt am Haus"
+   ]
+  },
+  {
+   "id": "wood",
+   "t": "Lagern Brennholz oder andere Brennstoffe in der Nähe des Hauses?",
+   "o": [
+    "Nein",
+    "Ja, mehr als 10 m entfernt",
+    "Ja, direkt am Haus"
+   ]
+  },
+  {
+   "id": "gas",
+   "t": "Gibt es einen Gas- oder Heizöltank?",
+   "o": [
+    "Nein",
+    "Ja, mehr als 10 m vom Haus entfernt",
+    "Ja, nahe am Haus"
+   ]
+  },
+  {
+   "id": "nbd",
+   "t": "Wie weit ist das nächste Nachbarhaus entfernt?",
+   "o": [
+    "Mehr als 30 m",
+    "10–30 m",
+    "Weniger als 10 m"
+   ]
+  },
+  {
+   "id": "hose",
+   "t": "Reicht ein Gartenschlauch an alle Seiten des Hauses?",
+   "o": [
+    "Ja, an alle Seiten",
+    "Nur an einige Seiten",
+    "Es gibt keinen Schlauch"
+   ]
+  },
+  {
+   "id": "press",
+   "t": "Wie ist der Wasserdruck am Außenwasserhahn?",
+   "o": [
+    "Stark",
+    "Mittel",
+    "Schwach"
+   ]
+  },
+  {
+   "id": "sprk",
+   "t": "Haben Sie Sprinkler?",
+   "o": [
+    "Auf dem Dach und im Garten",
+    "Nur im Garten",
+    "Keine"
+   ]
+  },
+  {
+   "id": "hyd",
+   "t": "Wie weit ist der nächste Hydrant entfernt?",
+   "o": [
+    "Weniger als 100 m",
+    "100–300 m",
+    "Mehr als 300 m oder keiner"
+   ]
+  },
+  {
+   "id": "tank",
+   "t": "Gibt es einen Pool oder einen Wassertank?",
+   "o": [
+    "Mehr als 20 m³",
+    "5–20 m³",
+    "Weniger als 5 m³",
+    "Nichts davon"
+   ]
+  },
+  {
+   "id": "pump",
+   "t": "Haben Sie eine Pumpe oder einen Generator, die ohne Netzstrom funktionieren?",
+   "o": [
+    "Beides",
+    "Eines davon",
+    "Keines von beiden"
+   ]
+  },
+  {
+   "id": "req",
+   "t": "Verlangen örtliche Vorschriften oder Ihre Versicherung Brandschutzmaßnahmen rund um das Haus?",
+   "o": [
+    "Ja, und ich erfülle sie",
+    "Ja, aber ich erfülle sie noch nicht",
+    "Keine Vorgaben"
+   ]
+  },
+  {
+   "id": "team",
+   "t": "Gibt es vor Ort ein Notfallteam oder eine Freiwilligengruppe?",
+   "o": [
+    "Ja, und sie ist aktiv",
+    "Gibt es, aber kaum aktiv",
+    "Nein"
+   ]
+  },
+  {
+   "id": "evac",
+   "t": "Gibt es einen Evakuierungsplan für Ihr Gebiet?",
+   "o": [
+    "Ja, und er wurde geübt",
+    "Ja, aber nur auf dem Papier",
+    "Nein"
+   ]
+  }
+ ]
 }

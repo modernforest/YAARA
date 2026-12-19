@@ -1,52 +1,305 @@
 {
-"start":"Répondre aux questions",
-"card_h":"Votre maison en détail",
-"card_s":"{a} sur {n} répondues · vous pouvez passer et revenir plus tard",
-"intro":"Chaque question nous aide à protéger votre maison plus précisément. Plus vous nous en dites, plus votre rapport sera précis.",
-"est":"Une estimation suffit – indiquez simplement votre meilleure idée.",
-"unk":"Je ne sais pas",
-"prog":"Question {i} sur {n}",
-"back":"Retour","skip":"Passer","next":"Suivant","done":"Terminé","close":"Fermer",
-"ph_h":"Photos de votre maison",
-"ph_s":"Prenez les photos à 10–20 m de distance. Elles servent à l'analyse et au rapport.",
-"ph":["Façade avant","Façade arrière","Côté gauche","Côté droit","Toit et gouttières","Végétation près de la maison","Vue vers la forêt","Chemin d'accès"],
-"drone":"Conseillé : une courte vidéo par drone autour de la maison. Envoyez-la-nous par e-mail après réception du rapport.",
-"chap":"Ce que nous savons de votre maison",
-"unk_note":"Inconnu – nous avons retenu le cas le plus défavorable. Si vous obtenez l'information, nous mettrons à jour.",
-"unk_list":"Encore inconnu",
-"sec":{"acc":"Emplacement et accès","hist":"Historique des incendies","veg":"Végétation","ter":"Terrain et vent","house":"La maison","water":"Eau","com":"Voisinage et règles"},
-"q":[
-{"id":"fire","t":"À combien de minutes de votre maison se trouve la caserne de pompiers la plus proche ?","o":["Moins de 10 minutes","10–20 minutes","20–40 minutes","Plus de 40 minutes"]},
-{"id":"road","t":"Quelle est la largeur de la route qui mène à votre maison ?","o":["Deux voitures se croisent facilement","Une seule voiture à la fois","Un chemin de terre étroit"]},
-{"id":"exit","t":"Existe-t-il une deuxième sortie pour quitter votre secteur ?","o":["Oui, une route goudronnée","Seulement un chemin de terre","Non, une seule entrée et sortie"]},
-{"id":"gate","t":"Y a-t-il un portail fermé à clé sur le chemin de votre maison ?","o":["Pas de portail","Oui, et les pompiers ont la clé ou le code","Oui, et les pompiers n'ont ni clé ni code"]},
-{"id":"fires","t":"À quand remonte le dernier feu de forêt près de chez vous ?","o":["Jamais, à ma connaissance","Il y a plus de 10 ans","Au cours des 10 dernières années","Au cours des 5 dernières années","Au cours des 2 dernières années"]},
-{"id":"fdist","t":"Jusqu'où ce feu s'est-il approché ?","o":["À plus de 5 km","À 1–5 km","À moins de 1 km","Il a atteint le quartier","Il a atteint ma maison"]},
-{"id":"vtype","t":"Qu'est-ce qui pousse autour de votre maison ?","o":["Pelouse et jardin","Arbustes et broussailles","Pins ou autres conifères","Forêt mixte","Herbes sèches et champs"]},
-{"id":"dens","t":"Quelle est la densité de la végétation autour de la maison ?","o":["Clairsemée, avec des espaces entre les plantes","Moyenne","Dense et continue"]},
-{"id":"litter","t":"Y a-t-il des débris secs au sol – aiguilles, feuilles, branches ?","o":["Presque pas","Un peu","Une couche épaisse"]},
-{"id":"over","t":"Des branches d'arbres surplombent-elles votre toit ?","o":["Non","Quelques-unes","Beaucoup"]},
-{"id":"near","t":"À quelle distance de la maison se trouve l'arbre ou le grand arbuste le plus proche ?","o":["Plus de 10 m","5–10 m","2–5 m","Moins de 2 m"]},
-{"id":"neigh","t":"Comment est la végétation dans les jardins de vos voisins ?","o":["Bien entretenue","Moyenne","Dense et négligée"]},
-{"id":"slope","t":"Où se situe votre maison sur la pente ?","o":["Sur un terrain plat","En bas d'une pente","À mi-pente","En haut d'une pente ou sur une crête"]},
-{"id":"wind","t":"D'où vient généralement le vent pendant la saison des feux ?","o":["Nord","Est","Sud","Ouest","Il change souvent"]},
-{"id":"wall","t":"En quoi sont les murs extérieurs ?","o":["Pierre, béton ou parpaing","Brique ou enduit","Bois ou bardage bois","Métal ou mixte"]},
-{"id":"roof","t":"En quoi est le toit ?","o":["Tuiles, métal ou béton","Bardeaux bitumés","Bardeaux de bois","Chaume ou plastique"]},
-{"id":"gutter","t":"Comment sont vos gouttières ?","o":["Pas de gouttières","Propres, avec une grille anti-feuilles","Ouvertes, parfois pleines de feuilles"]},
-{"id":"vents","t":"Les aérations du toit et des combles ont-elles une grille métallique fine (3 mm ou moins) ?","o":["Oui, une grille métallique fine","Une grille à grosses mailles","Pas de grille"]},
-{"id":"glaze","t":"Quel type de fenêtres a la maison ?","o":["Double vitrage","En partie double, en partie simple vitrage","Simple vitrage"]},
-{"id":"deck","t":"Y a-t-il une terrasse en bois, une pergola ou une clôture ?","o":["Non","Oui, mais sans contact avec la maison","Oui, accolée à la maison"]},
-{"id":"wood","t":"Du bois de chauffage ou un autre combustible est-il stocké près de la maison ?","o":["Non","Oui, à plus de 10 m","Oui, contre la maison"]},
-{"id":"gas","t":"Y a-t-il une citerne de gaz ou de fioul ?","o":["Non","Oui, à plus de 10 m de la maison","Oui, près de la maison"]},
-{"id":"nbd","t":"À quelle distance se trouve la maison voisine la plus proche ?","o":["Plus de 30 m","10–30 m","Moins de 10 m"]},
-{"id":"hose","t":"Un tuyau d'arrosage peut-il atteindre tous les côtés de la maison ?","o":["Oui, tous les côtés","Seulement certains côtés","Il n'y a pas de tuyau"]},
-{"id":"press","t":"Comment est la pression de l'eau au robinet extérieur ?","o":["Forte","Moyenne","Faible"]},
-{"id":"sprk","t":"Avez-vous des arroseurs ?","o":["Sur le toit et dans le jardin","Dans le jardin seulement","Aucun"]},
-{"id":"hyd","t":"À quelle distance se trouve la borne d'incendie la plus proche ?","o":["Moins de 100 m","100–300 m","Plus de 300 m, ou aucune"]},
-{"id":"tank","t":"Y a-t-il une piscine ou une réserve d'eau ?","o":["Plus de 20 m³","5–20 m³","Moins de 5 m³","Aucune"]},
-{"id":"pump","t":"Avez-vous une pompe ou un groupe électrogène qui fonctionne sans le réseau électrique ?","o":["Les deux","L'un des deux","Aucun des deux"]},
-{"id":"req","t":"La réglementation locale ou votre assureur exige-t-il des mesures de protection contre le feu autour de la maison ?","o":["Oui, et je les respecte","Oui, mais je ne les respecte pas encore","Aucune obligation"]},
-{"id":"team","t":"Existe-t-il une équipe d'intervention locale ou un groupe de bénévoles ?","o":["Oui, et elle est active","Elle existe, mais n'est pas vraiment active","Non"]},
-{"id":"evac","t":"Existe-t-il un plan d'évacuation pour votre secteur ?","o":["Oui, et il a été exercé","Oui, mais seulement sur le papier","Non"]}
-]
+ "start": "Répondre aux questions",
+ "card_h": "Votre maison en détail",
+ "card_s": "{a} sur {n} répondues · vous pouvez passer et revenir plus tard",
+ "intro": "Chaque question nous aide à protéger votre maison plus précisément. Plus vous nous en dites, plus votre rapport sera précis.",
+ "est": "Une estimation suffit – indiquez simplement votre meilleure idée.",
+ "unk": "Je ne sais pas",
+ "prog": "Question {i} sur {n}",
+ "back": "Retour",
+ "skip": "Passer",
+ "next": "Suivant",
+ "done": "Terminé",
+ "close": "Fermer",
+ "ph_h": "Photos de votre maison",
+ "ph_s": "Prenez les photos à 10–20 m de distance. Elles servent à l'analyse et au rapport.",
+ "ph": [
+  "Façade avant",
+  "Façade arrière",
+  "Côté gauche",
+  "Côté droit",
+  "Toit et gouttières",
+  "Végétation près de la maison",
+  "Vue vers la forêt",
+  "Chemin d'accès"
+ ],
+ "drone": "Conseillé : une courte vidéo par drone autour de la maison. Envoyez-la-nous par e-mail après réception du rapport.",
+ "chap": "Ce que nous savons de votre maison",
+ "unk_note": "Inconnu – nous avons retenu le cas le plus défavorable. Si vous obtenez l'information, nous mettrons à jour.",
+ "unk_list": "Encore inconnu",
+ "sec": {
+  "acc": "Emplacement et accès",
+  "hist": "Historique des incendies",
+  "veg": "Végétation",
+  "ter": "Terrain et vent",
+  "house": "La maison",
+  "water": "Eau",
+  "com": "Voisinage et règles"
+ },
+ "q": [
+  {
+   "id": "fire",
+   "t": "À combien de minutes de votre maison se trouve la caserne de pompiers la plus proche ?",
+   "o": [
+    "Moins de 10 minutes",
+    "10–20 minutes",
+    "20–40 minutes",
+    "Plus de 40 minutes"
+   ]
+  },
+  {
+   "id": "road",
+   "t": "Quelle est la largeur de la route qui mène à votre maison ?",
+   "o": [
+    "Deux voitures se croisent facilement",
+    "Une seule voiture à la fois",
+    "Un chemin de terre étroit"
+   ]
+  },
+  {
+   "id": "exit",
+   "t": "Existe-t-il une deuxième sortie pour quitter votre secteur ?",
+   "o": [
+    "Oui, une route goudronnée",
+    "Seulement un chemin de terre",
+    "Non, une seule entrée et sortie"
+   ]
+  },
+  {
+   "id": "fires",
+   "t": "À quand remonte le dernier feu de forêt près de chez vous ?",
+   "o": [
+    "Jamais, à ma connaissance",
+    "Il y a plus de 10 ans",
+    "Au cours des 10 dernières années",
+    "Au cours des 5 dernières années",
+    "Au cours des 2 dernières années"
+   ]
+  },
+  {
+   "id": "fdist",
+   "t": "Jusqu'où ce feu s'est-il approché ?",
+   "o": [
+    "À plus de 5 km",
+    "À 1–5 km",
+    "À moins de 1 km",
+    "Il a atteint le quartier",
+    "Il a atteint ma maison"
+   ]
+  },
+  {
+   "id": "vtype",
+   "t": "Qu'est-ce qui pousse autour de votre maison ?",
+   "o": [
+    "Pelouse et jardin",
+    "Arbustes et broussailles",
+    "Pins ou autres conifères",
+    "Forêt mixte",
+    "Herbes sèches et champs"
+   ]
+  },
+  {
+   "id": "dens",
+   "t": "Quelle est la densité de la végétation autour de la maison ?",
+   "o": [
+    "Clairsemée, avec des espaces entre les plantes",
+    "Moyenne",
+    "Dense et continue"
+   ]
+  },
+  {
+   "id": "litter",
+   "t": "Y a-t-il des débris secs au sol – aiguilles, feuilles, branches ?",
+   "o": [
+    "Presque pas",
+    "Un peu",
+    "Une couche épaisse"
+   ]
+  },
+  {
+   "id": "over",
+   "t": "Des branches d'arbres surplombent-elles votre toit ?",
+   "o": [
+    "Non",
+    "Quelques-unes",
+    "Beaucoup"
+   ]
+  },
+  {
+   "id": "near",
+   "t": "À quelle distance de la maison se trouve l'arbre ou le grand arbuste le plus proche ?",
+   "o": [
+    "Plus de 10 m",
+    "5–10 m",
+    "2–5 m",
+    "Moins de 2 m"
+   ]
+  },
+  {
+   "id": "neigh",
+   "t": "Comment est la végétation dans les jardins de vos voisins ?",
+   "o": [
+    "Bien entretenue",
+    "Moyenne",
+    "Dense et négligée"
+   ]
+  },
+  {
+   "id": "slope",
+   "t": "Où se situe votre maison sur la pente ?",
+   "o": [
+    "Sur un terrain plat",
+    "En bas d'une pente",
+    "À mi-pente",
+    "En haut d'une pente ou sur une crête"
+   ]
+  },
+  {
+   "id": "wall",
+   "t": "En quoi sont les murs extérieurs ?",
+   "o": [
+    "Pierre, béton ou parpaing",
+    "Brique ou enduit",
+    "Bois ou bardage bois",
+    "Métal ou mixte"
+   ]
+  },
+  {
+   "id": "roof",
+   "t": "En quoi est le toit ?",
+   "o": [
+    "Tuiles, métal ou béton",
+    "Bardeaux bitumés",
+    "Bardeaux de bois",
+    "Chaume ou plastique"
+   ]
+  },
+  {
+   "id": "gutter",
+   "t": "Comment sont vos gouttières ?",
+   "o": [
+    "Pas de gouttières",
+    "Propres, avec une grille anti-feuilles",
+    "Ouvertes, parfois pleines de feuilles"
+   ]
+  },
+  {
+   "id": "deck",
+   "t": "Y a-t-il une terrasse en bois, une pergola ou une clôture ?",
+   "o": [
+    "Non",
+    "Oui, mais sans contact avec la maison",
+    "Oui, accolée à la maison"
+   ]
+  },
+  {
+   "id": "wood",
+   "t": "Du bois de chauffage ou un autre combustible est-il stocké près de la maison ?",
+   "o": [
+    "Non",
+    "Oui, à plus de 10 m",
+    "Oui, contre la maison"
+   ]
+  },
+  {
+   "id": "gas",
+   "t": "Y a-t-il une citerne de gaz ou de fioul ?",
+   "o": [
+    "Non",
+    "Oui, à plus de 10 m de la maison",
+    "Oui, près de la maison"
+   ]
+  },
+  {
+   "id": "nbd",
+   "t": "À quelle distance se trouve la maison voisine la plus proche ?",
+   "o": [
+    "Plus de 30 m",
+    "10–30 m",
+    "Moins de 10 m"
+   ]
+  },
+  {
+   "id": "hose",
+   "t": "Un tuyau d'arrosage peut-il atteindre tous les côtés de la maison ?",
+   "o": [
+    "Oui, tous les côtés",
+    "Seulement certains côtés",
+    "Il n'y a pas de tuyau"
+   ]
+  },
+  {
+   "id": "press",
+   "t": "Comment est la pression de l'eau au robinet extérieur ?",
+   "o": [
+    "Forte",
+    "Moyenne",
+    "Faible"
+   ]
+  },
+  {
+   "id": "sprk",
+   "t": "Avez-vous des arroseurs ?",
+   "o": [
+    "Sur le toit et dans le jardin",
+    "Dans le jardin seulement",
+    "Aucun"
+   ]
+  },
+  {
+   "id": "hyd",
+   "t": "À quelle distance se trouve la borne d'incendie la plus proche ?",
+   "o": [
+    "Moins de 100 m",
+    "100–300 m",
+    "Plus de 300 m, ou aucune"
+   ]
+  },
+  {
+   "id": "tank",
+   "t": "Y a-t-il une piscine ou une réserve d'eau ?",
+   "o": [
+    "Plus de 20 m³",
+    "5–20 m³",
+    "Moins de 5 m³",
+    "Aucune"
+   ]
+  },
+  {
+   "id": "pump",
+   "t": "Avez-vous une pompe ou un groupe électrogène qui fonctionne sans le réseau électrique ?",
+   "o": [
+    "Les deux",
+    "L'un des deux",
+    "Aucun des deux"
+   ]
+  },
+  {
+   "id": "req",
+   "t": "La réglementation locale ou votre assureur exige-t-il des mesures de protection contre le feu autour de la maison ?",
+   "o": [
+    "Oui, et je les respecte",
+    "Oui, mais je ne les respecte pas encore",
+    "Aucune obligation"
+   ]
+  },
+  {
+   "id": "team",
+   "t": "Existe-t-il une équipe d'intervention locale ou un groupe de bénévoles ?",
+   "o": [
+    "Oui, et elle est active",
+    "Elle existe, mais n'est pas vraiment active",
+    "Non"
+   ]
+  },
+  {
+   "id": "evac",
+   "t": "Existe-t-il un plan d'évacuation pour votre secteur ?",
+   "o": [
+    "Oui, et il a été exercé",
+    "Oui, mais seulement sur le papier",
+    "Non"
+   ]
+  }
+ ]
 }

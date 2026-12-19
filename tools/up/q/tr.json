@@ -1,52 +1,305 @@
 {
-"start":"Soruları yanıtlayın",
-"card_h":"Evinizin ayrıntıları",
-"card_s":"{n} sorudan {a} tanesi yanıtlandı · Atlayıp daha sonra dönebilirsiniz",
-"intro":"Buradaki her soru, evinizi daha doğru şekilde korumamıza yardımcı olur. Ne kadar çok bilgi verirseniz raporunuz o kadar isabetli olur.",
-"est":"Tahmini bir yanıt da yeterli – en iyi tahmininizi yazın.",
-"unk":"Bilmiyorum",
-"prog":"Soru {i} / {n}",
-"back":"Geri","skip":"Atla","next":"İleri","done":"Bitti","close":"Kapat",
-"ph_h":"Evinizin fotoğrafları",
-"ph_s":"Fotoğrafları 10–20 m uzaklıktan çekin. Bu fotoğraflar değerlendirmede ve raporda kullanılır.",
-"ph":["Ön cephe","Arka cephe","Sol cephe","Sağ cephe","Çatı ve yağmur olukları","Evin hemen yanındaki bitki örtüsü","Ormana doğru görünüm","Eve giden yol"],
-"drone":"Önerimiz: Evin çevresinde kısa bir drone videosu çekin. Raporu aldıktan sonra bize e-postayla gönderebilirsiniz.",
-"chap":"Eviniz hakkında bildiklerimiz",
-"unk_note":"Bilinmiyor – daha kötü durumu esas aldık. Öğrendiğinizde bilgiyi güncelleriz.",
-"unk_list":"Henüz bilinmeyenler",
-"sec":{"acc":"Konum ve ulaşım","hist":"Yangın geçmişi","veg":"Bitki örtüsü","ter":"Arazi ve rüzgâr","house":"Ev","water":"Su","com":"Çevre ve kurallar"},
-"q":[
-{"id":"fire","t":"En yakın itfaiye istasyonu evinize kaç dakika uzaklıkta?","o":["10 dakikadan az","10–20 dakika","20–40 dakika","40 dakikadan fazla"]},
-{"id":"road","t":"Evinize giden yol ne kadar geniş?","o":["İki araç rahatça geçebilir","Aynı anda yalnızca bir araç geçebilir","Dar bir toprak yol"]},
-{"id":"exit","t":"Bölgenizden çıkmak için ikinci bir yol var mı?","o":["Evet, asfalt bir yol","Yalnızca bir toprak yol","Hayır, giriş ve çıkış tek yoldan"]},
-{"id":"gate","t":"Evinize giden yolda kilitli bir kapı veya bariyer var mı?","o":["Kapı yok","Evet, itfaiyede anahtarı veya şifresi var","Evet, itfaiyede anahtarı veya şifresi yok"]},
-{"id":"fires","t":"Yakınınızdaki son orman yangını ne zaman oldu?","o":["Bildiğim kadarıyla hiç olmadı","10 yıldan daha önce","Son 10 yıl içinde","Son 5 yıl içinde","Son 2 yıl içinde"]},
-{"id":"fdist","t":"O yangın ne kadar yaklaştı?","o":["5 km'den daha uzakta kaldı","1–5 km uzakta kaldı","1 km'den daha yakına geldi","Mahalleye ulaştı","Evime ulaştı"]},
-{"id":"vtype","t":"Evinizin çevresinde neler yetişiyor?","o":["Çim ve bahçe","Çalılık ve maki","Çam veya başka iğne yapraklı ağaçlar","Karışık orman","Kuru ot ve tarla"]},
-{"id":"dens","t":"Evin çevresindeki bitki örtüsü ne kadar sık?","o":["Seyrek, bitkiler arasında boşluk var","Orta","Sık ve kesintisiz"]},
-{"id":"litter","t":"Yerde kuru yaprak, çam iğnesi veya dal birikintisi var mı?","o":["Neredeyse hiç yok","Biraz var","Kalın bir tabaka var"]},
-{"id":"over","t":"Ağaç dalları çatınızın üzerine sarkıyor mu?","o":["Hayır","Birkaç dal","Çok sayıda dal"]},
-{"id":"near","t":"En yakın ağaç veya büyük çalı evden ne kadar uzakta?","o":["10 m'den fazla","5–10 m","2–5 m","2 m'den az"]},
-{"id":"neigh","t":"Komşularınızın bahçelerindeki bitki örtüsü ne durumda?","o":["Bakımlı","Orta","Sık ve bakımsız"]},
-{"id":"slope","t":"Eviniz yamacın neresinde?","o":["Düz arazide","Yamacın eteğinde","Yamacın ortasında","Yamacın tepesinde veya sırtta"]},
-{"id":"wind","t":"Yangın mevsiminde rüzgâr genellikle hangi yönden eser?","o":["Kuzey","Doğu","Güney","Batı","Sık sık değişir"]},
-{"id":"wall","t":"Dış duvarlar neyden yapılmış?","o":["Taş, beton veya briket","Tuğla veya sıva","Ahşap veya ahşap kaplama","Metal veya karışık"]},
-{"id":"roof","t":"Çatı neyden yapılmış?","o":["Kiremit, metal veya beton","Asfalt shingle","Ahşap shingle","Saz veya plastik"]},
-{"id":"gutter","t":"Yağmur oluklarınız ne durumda?","o":["Oluk yok","Temiz ve yaprak filtreli","Açık, bazen yaprakla doluyor"]},
-{"id":"vents","t":"Çatı ve tavan arası havalandırma açıklıklarında ince metal tel (3 mm veya daha küçük) var mı?","o":["Evet, ince metal tel","Kalın gözlü tel","Tel yok"]},
-{"id":"glaze","t":"Evde ne tür pencereler var?","o":["Çift cam","Bazıları çift, bazıları tek cam","Tek cam"]},
-{"id":"deck","t":"Ahşap bir teras, pergola veya çit var mı?","o":["Hayır","Evet, ama eve değmiyor","Evet, eve bitişik"]},
-{"id":"wood","t":"Evin yakınında odun veya başka yakıt depolanıyor mu?","o":["Hayır","Evet, 10 m'den daha uzakta","Evet, evin duvarına dayalı"]},
-{"id":"gas","t":"Gaz veya yakıt tankı var mı?","o":["Hayır","Evet, evden 10 m'den daha uzakta","Evet, eve yakın"]},
-{"id":"nbd","t":"En yakın komşu evi ne kadar uzakta?","o":["30 m'den fazla","10–30 m","10 m'den az"]},
-{"id":"hose","t":"Bahçe hortumu evin her tarafına ulaşıyor mu?","o":["Evet, her tarafına","Yalnızca bazı taraflarına","Hortum yok"]},
-{"id":"press","t":"Dış musluktaki su basıncı nasıl?","o":["Güçlü","Orta","Zayıf"]},
-{"id":"sprk","t":"Yağmurlama (sprinkler) sisteminiz var mı?","o":["Çatıda ve bahçede","Yalnızca bahçede","Yok"]},
-{"id":"hyd","t":"En yakın yangın hidrantı ne kadar uzakta?","o":["100 m'den az","100–300 m","300 m'den fazla veya hiç yok"]},
-{"id":"tank","t":"Havuz veya su deposu var mı?","o":["20 m³'ten fazla","5–20 m³","5 m³'ten az","Yok"]},
-{"id":"pump","t":"Elektrik kesildiğinde de çalışan bir pompa veya jeneratörünüz var mı?","o":["İkisi de var","Biri var","İkisi de yok"]},
-{"id":"req","t":"Yerel kurallar veya sigorta şirketiniz evin çevresinde yangın önlemi alınmasını şart koşuyor mu?","o":["Evet ve bunları karşılıyorum","Evet ama henüz karşılamıyorum","Böyle bir şart yok"]},
-{"id":"team","t":"Bölgenizde bir acil durum ekibi veya gönüllü grubu var mı?","o":["Evet ve aktif","Var ama pek aktif değil","Hayır"]},
-{"id":"evac","t":"Bölgeniz için bir tahliye planı var mı?","o":["Evet ve tatbikatı yapıldı","Evet ama yalnızca kâğıt üzerinde","Hayır"]}
-]
+ "start": "Soruları yanıtlayın",
+ "card_h": "Evinizin ayrıntıları",
+ "card_s": "{n} sorudan {a} tanesi yanıtlandı · Atlayıp daha sonra dönebilirsiniz",
+ "intro": "Buradaki her soru, evinizi daha doğru şekilde korumamıza yardımcı olur. Ne kadar çok bilgi verirseniz raporunuz o kadar isabetli olur.",
+ "est": "Tahmini bir yanıt da yeterli – en iyi tahmininizi yazın.",
+ "unk": "Bilmiyorum",
+ "prog": "Soru {i} / {n}",
+ "back": "Geri",
+ "skip": "Atla",
+ "next": "İleri",
+ "done": "Bitti",
+ "close": "Kapat",
+ "ph_h": "Evinizin fotoğrafları",
+ "ph_s": "Fotoğrafları 10–20 m uzaklıktan çekin. Bu fotoğraflar değerlendirmede ve raporda kullanılır.",
+ "ph": [
+  "Ön cephe",
+  "Arka cephe",
+  "Sol cephe",
+  "Sağ cephe",
+  "Çatı ve yağmur olukları",
+  "Evin hemen yanındaki bitki örtüsü",
+  "Ormana doğru görünüm",
+  "Eve giden yol"
+ ],
+ "drone": "Önerimiz: Evin çevresinde kısa bir drone videosu çekin. Raporu aldıktan sonra bize e-postayla gönderebilirsiniz.",
+ "chap": "Eviniz hakkında bildiklerimiz",
+ "unk_note": "Bilinmiyor – daha kötü durumu esas aldık. Öğrendiğinizde bilgiyi güncelleriz.",
+ "unk_list": "Henüz bilinmeyenler",
+ "sec": {
+  "acc": "Konum ve ulaşım",
+  "hist": "Yangın geçmişi",
+  "veg": "Bitki örtüsü",
+  "ter": "Arazi ve rüzgâr",
+  "house": "Ev",
+  "water": "Su",
+  "com": "Çevre ve kurallar"
+ },
+ "q": [
+  {
+   "id": "fire",
+   "t": "En yakın itfaiye istasyonu evinize kaç dakika uzaklıkta?",
+   "o": [
+    "10 dakikadan az",
+    "10–20 dakika",
+    "20–40 dakika",
+    "40 dakikadan fazla"
+   ]
+  },
+  {
+   "id": "road",
+   "t": "Evinize giden yol ne kadar geniş?",
+   "o": [
+    "İki araç rahatça geçebilir",
+    "Aynı anda yalnızca bir araç geçebilir",
+    "Dar bir toprak yol"
+   ]
+  },
+  {
+   "id": "exit",
+   "t": "Bölgenizden çıkmak için ikinci bir yol var mı?",
+   "o": [
+    "Evet, asfalt bir yol",
+    "Yalnızca bir toprak yol",
+    "Hayır, giriş ve çıkış tek yoldan"
+   ]
+  },
+  {
+   "id": "fires",
+   "t": "Yakınınızdaki son orman yangını ne zaman oldu?",
+   "o": [
+    "Bildiğim kadarıyla hiç olmadı",
+    "10 yıldan daha önce",
+    "Son 10 yıl içinde",
+    "Son 5 yıl içinde",
+    "Son 2 yıl içinde"
+   ]
+  },
+  {
+   "id": "fdist",
+   "t": "O yangın ne kadar yaklaştı?",
+   "o": [
+    "5 km'den daha uzakta kaldı",
+    "1–5 km uzakta kaldı",
+    "1 km'den daha yakına geldi",
+    "Mahalleye ulaştı",
+    "Evime ulaştı"
+   ]
+  },
+  {
+   "id": "vtype",
+   "t": "Evinizin çevresinde neler yetişiyor?",
+   "o": [
+    "Çim ve bahçe",
+    "Çalılık ve maki",
+    "Çam veya başka iğne yapraklı ağaçlar",
+    "Karışık orman",
+    "Kuru ot ve tarla"
+   ]
+  },
+  {
+   "id": "dens",
+   "t": "Evin çevresindeki bitki örtüsü ne kadar sık?",
+   "o": [
+    "Seyrek, bitkiler arasında boşluk var",
+    "Orta",
+    "Sık ve kesintisiz"
+   ]
+  },
+  {
+   "id": "litter",
+   "t": "Yerde kuru yaprak, çam iğnesi veya dal birikintisi var mı?",
+   "o": [
+    "Neredeyse hiç yok",
+    "Biraz var",
+    "Kalın bir tabaka var"
+   ]
+  },
+  {
+   "id": "over",
+   "t": "Ağaç dalları çatınızın üzerine sarkıyor mu?",
+   "o": [
+    "Hayır",
+    "Birkaç dal",
+    "Çok sayıda dal"
+   ]
+  },
+  {
+   "id": "near",
+   "t": "En yakın ağaç veya büyük çalı evden ne kadar uzakta?",
+   "o": [
+    "10 m'den fazla",
+    "5–10 m",
+    "2–5 m",
+    "2 m'den az"
+   ]
+  },
+  {
+   "id": "neigh",
+   "t": "Komşularınızın bahçelerindeki bitki örtüsü ne durumda?",
+   "o": [
+    "Bakımlı",
+    "Orta",
+    "Sık ve bakımsız"
+   ]
+  },
+  {
+   "id": "slope",
+   "t": "Eviniz yamacın neresinde?",
+   "o": [
+    "Düz arazide",
+    "Yamacın eteğinde",
+    "Yamacın ortasında",
+    "Yamacın tepesinde veya sırtta"
+   ]
+  },
+  {
+   "id": "wall",
+   "t": "Dış duvarlar neyden yapılmış?",
+   "o": [
+    "Taş, beton veya briket",
+    "Tuğla veya sıva",
+    "Ahşap veya ahşap kaplama",
+    "Metal veya karışık"
+   ]
+  },
+  {
+   "id": "roof",
+   "t": "Çatı neyden yapılmış?",
+   "o": [
+    "Kiremit, metal veya beton",
+    "Asfalt shingle",
+    "Ahşap shingle",
+    "Saz veya plastik"
+   ]
+  },
+  {
+   "id": "gutter",
+   "t": "Yağmur oluklarınız ne durumda?",
+   "o": [
+    "Oluk yok",
+    "Temiz ve yaprak filtreli",
+    "Açık, bazen yaprakla doluyor"
+   ]
+  },
+  {
+   "id": "deck",
+   "t": "Ahşap bir teras, pergola veya çit var mı?",
+   "o": [
+    "Hayır",
+    "Evet, ama eve değmiyor",
+    "Evet, eve bitişik"
+   ]
+  },
+  {
+   "id": "wood",
+   "t": "Evin yakınında odun veya başka yakıt depolanıyor mu?",
+   "o": [
+    "Hayır",
+    "Evet, 10 m'den daha uzakta",
+    "Evet, evin duvarına dayalı"
+   ]
+  },
+  {
+   "id": "gas",
+   "t": "Gaz veya yakıt tankı var mı?",
+   "o": [
+    "Hayır",
+    "Evet, evden 10 m'den daha uzakta",
+    "Evet, eve yakın"
+   ]
+  },
+  {
+   "id": "nbd",
+   "t": "En yakın komşu evi ne kadar uzakta?",
+   "o": [
+    "30 m'den fazla",
+    "10–30 m",
+    "10 m'den az"
+   ]
+  },
+  {
+   "id": "hose",
+   "t": "Bahçe hortumu evin her tarafına ulaşıyor mu?",
+   "o": [
+    "Evet, her tarafına",
+    "Yalnızca bazı taraflarına",
+    "Hortum yok"
+   ]
+  },
+  {
+   "id": "press",
+   "t": "Dış musluktaki su basıncı nasıl?",
+   "o": [
+    "Güçlü",
+    "Orta",
+    "Zayıf"
+   ]
+  },
+  {
+   "id": "sprk",
+   "t": "Yağmurlama (sprinkler) sisteminiz var mı?",
+   "o": [
+    "Çatıda ve bahçede",
+    "Yalnızca bahçede",
+    "Yok"
+   ]
+  },
+  {
+   "id": "hyd",
+   "t": "En yakın yangın hidrantı ne kadar uzakta?",
+   "o": [
+    "100 m'den az",
+    "100–300 m",
+    "300 m'den fazla veya hiç yok"
+   ]
+  },
+  {
+   "id": "tank",
+   "t": "Havuz veya su deposu var mı?",
+   "o": [
+    "20 m³'ten fazla",
+    "5–20 m³",
+    "5 m³'ten az",
+    "Yok"
+   ]
+  },
+  {
+   "id": "pump",
+   "t": "Elektrik kesildiğinde de çalışan bir pompa veya jeneratörünüz var mı?",
+   "o": [
+    "İkisi de var",
+    "Biri var",
+    "İkisi de yok"
+   ]
+  },
+  {
+   "id": "req",
+   "t": "Yerel kurallar veya sigorta şirketiniz evin çevresinde yangın önlemi alınmasını şart koşuyor mu?",
+   "o": [
+    "Evet ve bunları karşılıyorum",
+    "Evet ama henüz karşılamıyorum",
+    "Böyle bir şart yok"
+   ]
+  },
+  {
+   "id": "team",
+   "t": "Bölgenizde bir acil durum ekibi veya gönüllü grubu var mı?",
+   "o": [
+    "Evet ve aktif",
+    "Var ama pek aktif değil",
+    "Hayır"
+   ]
+  },
+  {
+   "id": "evac",
+   "t": "Bölgeniz için bir tahliye planı var mı?",
+   "o": [
+    "Evet ve tatbikatı yapıldı",
+    "Evet ama yalnızca kâğıt üzerinde",
+    "Hayır"
+   ]
+  }
+ ]
 }

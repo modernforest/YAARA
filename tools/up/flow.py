@@ -455,13 +455,13 @@ PROJ_SY={
 }
 
 # Extended questionnaire (Sylvia outside Israel): weights per option, higher = worse; "don't know" = the worst.
-QW={'fire':[0,1,2,3],'road':[0,2,3],'exit':[0,2,3],'gate':[0,1,3],'fires':[0,1,2,2,3],'fdist':[0,1,2,3,3],
+QW={'fire':[0,1,2,3],'road':[0,2,3],'exit':[0,2,3],'fires':[0,1,2,2,3],'fdist':[0,1,2,3,3],
  'vtype':[0,2,3,2,2],'dens':[0,1,3],'litter':[0,1,3],'over':[0,2,3],'near':[0,1,2,3],'neigh':[0,1,3],
- 'slope':[0,1,2,3],'wind':[1,1,1,1,2],'wall':[0,1,3,1],'roof':[0,1,3,3],'gutter':[0,0,3],'vents':[0,2,3],'glaze':[0,1,2],
+ 'slope':[0,1,2,3],'wall':[0,1,3,1],'roof':[0,1,3,3],'gutter':[0,0,3],
  'deck':[0,1,3],'wood':[0,1,3],'gas':[0,1,3],'nbd':[0,1,2],'hose':[0,2,3],'press':[0,1,3],'sprk':[0,1,3],'hyd':[0,1,3],
  'tank':[0,1,2,3],'pump':[0,1,3],'req':[0,2,1],'team':[0,2,3],'evac':[0,1,3]}
-QS={'acc':['fire','road','exit','gate'],'hist':['fires','fdist'],'veg':['vtype','dens','litter','over','near','neigh'],'ter':['slope','wind'],
- 'house':['wall','roof','gutter','vents','glaze','deck','wood','gas','nbd'],'water':['hose','press','sprk','hyd','tank','pump'],'com':['req','team','evac']}
+QS={'acc':['fire','road','exit'],'hist':['fires','fdist'],'veg':['vtype','dens','litter','over','near','neigh'],'ter':['slope'],
+ 'house':['wall','roof','gutter','deck','wood','gas','nbd'],'water':['hose','press','sprk','hyd','tank','pump'],'com':['req','team','evac']}
 def qdata(v):
   if v in ISR:return None
   l=LANG[v];f=os.path.join(D,'q',l+'.json')

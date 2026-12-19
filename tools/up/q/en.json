@@ -1,52 +1,305 @@
 {
-"start":"Answer the questions",
-"card_h":"Your home in detail",
-"card_s":"{a} of {n} answered · you can skip and come back",
-"intro":"Every question here helps us protect your home more accurately. The more you tell us, the more precise your report.",
-"est":"An estimate is fine – just give your best guess.",
-"unk":"Don't know",
-"prog":"Question {i} of {n}",
-"back":"Back","skip":"Skip","next":"Next","done":"Done","close":"Close",
-"ph_h":"Photos of your home",
-"ph_s":"Take the photos from 10–20 m away. They go into the analysis and the report.",
-"ph":["Front side","Back side","Left side","Right side","Roof and gutters","Vegetation next to the house","View toward the forest","Access road"],
-"drone":"Recommended: a short drone video around the house. Send it to us by email after the report.",
-"chap":"What we know about your home",
-"unk_note":"Unknown – we assumed the worse case. If you find out, we will update.",
-"unk_list":"Still unknown",
-"sec":{"acc":"Location and access","hist":"Fire history","veg":"Vegetation","ter":"Terrain and wind","house":"The house","water":"Water","com":"Community and rules"},
-"q":[
-{"id":"fire","t":"How many minutes from your house is the nearest fire station?","o":["Under 10 minutes","10–20 minutes","20–40 minutes","Over 40 minutes"]},
-{"id":"road","t":"How wide is the access road to your house?","o":["Two cars pass easily","Only one car at a time","A narrow dirt track"]},
-{"id":"exit","t":"Is there a second way out of your area?","o":["Yes, a paved road","Only a dirt track","No, one way in and out"]},
-{"id":"gate","t":"Is there a locked gate on the way to your house?","o":["No gate","Yes, and fire crews have the key or code","Yes, and fire crews have no key or code"]},
-{"id":"fires","t":"When was the last wildfire near you?","o":["Never, as far as I know","More than 10 years ago","In the last 10 years","In the last 5 years","In the last 2 years"]},
-{"id":"fdist","t":"How close did that fire come?","o":["More than 5 km away","1–5 km away","Less than 1 km away","It reached the neighborhood","It reached my house"]},
-{"id":"vtype","t":"What grows around your house?","o":["Lawn and garden","Shrubs and scrub","Pine or other conifers","Mixed forest","Dry grass and fields"]},
-{"id":"dens","t":"How dense is the vegetation around the house?","o":["Open, with gaps between plants","Medium","Dense and continuous"]},
-{"id":"litter","t":"Is there dry litter on the ground – needles, leaves, branches?","o":["Almost none","Some","A thick layer"]},
-{"id":"over","t":"Do tree branches hang over your roof?","o":["No","A few","Many"]},
-{"id":"near","t":"How far is the nearest tree or large shrub from the house?","o":["More than 10 m","5–10 m","2–5 m","Less than 2 m"]},
-{"id":"neigh","t":"How is the vegetation in your neighbors' yards?","o":["Well kept","Medium","Dense and neglected"]},
-{"id":"slope","t":"Where is your house on the slope?","o":["On flat ground","At the bottom of a slope","Mid-slope","At the top of a slope or on a ridge"]},
-{"id":"wind","t":"Where does the wind usually come from in the fire season?","o":["North","East","South","West","It changes a lot"]},
-{"id":"wall","t":"What are the outer walls made of?","o":["Stone, concrete or block","Brick or plaster","Wood or wood cladding","Metal or mixed"]},
-{"id":"roof","t":"What is the roof made of?","o":["Tiles, metal or concrete","Asphalt shingles","Wood shingles","Thatch or plastic"]},
-{"id":"gutter","t":"What are your gutters like?","o":["No gutters","Clean, with a leaf guard","Open, sometimes full of leaves"]},
-{"id":"vents","t":"Do the roof and attic vents have fine metal mesh (3 mm or less)?","o":["Yes, fine metal mesh","Coarse mesh","No mesh"]},
-{"id":"glaze","t":"What kind of windows does the house have?","o":["Double glazing","Some double, some single","Single glazing"]},
-{"id":"deck","t":"Is there a wooden deck, pergola or fence?","o":["No","Yes, but not touching the house","Yes, attached to the house"]},
-{"id":"wood","t":"Is firewood or other fuel stored near the house?","o":["No","Yes, more than 10 m away","Yes, against the house"]},
-{"id":"gas","t":"Is there a gas or fuel tank?","o":["No","Yes, more than 10 m from the house","Yes, close to the house"]},
-{"id":"nbd","t":"How far is the nearest neighbor's house?","o":["More than 30 m","10–30 m","Less than 10 m"]},
-{"id":"hose","t":"Does a garden hose reach all sides of the house?","o":["Yes, all sides","Only some sides","There is no hose"]},
-{"id":"press","t":"How is the water pressure at the outside tap?","o":["Strong","Medium","Weak"]},
-{"id":"sprk","t":"Do you have sprinklers?","o":["On the roof and in the garden","In the garden only","None"]},
-{"id":"hyd","t":"How far is the nearest fire hydrant?","o":["Less than 100 m","100–300 m","More than 300 m, or none"]},
-{"id":"tank","t":"Is there a pool or water tank?","o":["More than 20 m³","5–20 m³","Less than 5 m³","None"]},
-{"id":"pump","t":"Do you have a pump or generator that works without grid power?","o":["Both","One of them","Neither"]},
-{"id":"req","t":"Do local rules or your insurer require fire protection around the house?","o":["Yes, and I meet them","Yes, but I don't meet them yet","No requirements"]},
-{"id":"team","t":"Is there a local emergency team or volunteer group?","o":["Yes, and it is active","It exists, but not really active","No"]},
-{"id":"evac","t":"Is there an evacuation plan for your area?","o":["Yes, and it has been practiced","Yes, on paper only","No"]}
-]
+ "start": "Answer the questions",
+ "card_h": "Your home in detail",
+ "card_s": "{a} of {n} answered · you can skip and come back",
+ "intro": "Every question here helps us protect your home more accurately. The more you tell us, the more precise your report.",
+ "est": "An estimate is fine – just give your best guess.",
+ "unk": "Don't know",
+ "prog": "Question {i} of {n}",
+ "back": "Back",
+ "skip": "Skip",
+ "next": "Next",
+ "done": "Done",
+ "close": "Close",
+ "ph_h": "Photos of your home",
+ "ph_s": "Take the photos from 10–20 m away. They go into the analysis and the report.",
+ "ph": [
+  "Front side",
+  "Back side",
+  "Left side",
+  "Right side",
+  "Roof and gutters",
+  "Vegetation next to the house",
+  "View toward the forest",
+  "Access road"
+ ],
+ "drone": "Recommended: a short drone video around the house. Send it to us by email after the report.",
+ "chap": "What we know about your home",
+ "unk_note": "Unknown – we assumed the worse case. If you find out, we will update.",
+ "unk_list": "Still unknown",
+ "sec": {
+  "acc": "Location and access",
+  "hist": "Fire history",
+  "veg": "Vegetation",
+  "ter": "Terrain and wind",
+  "house": "The house",
+  "water": "Water",
+  "com": "Community and rules"
+ },
+ "q": [
+  {
+   "id": "fire",
+   "t": "How many minutes from your house is the nearest fire station?",
+   "o": [
+    "Under 10 minutes",
+    "10–20 minutes",
+    "20–40 minutes",
+    "Over 40 minutes"
+   ]
+  },
+  {
+   "id": "road",
+   "t": "How wide is the access road to your house?",
+   "o": [
+    "Two cars pass easily",
+    "Only one car at a time",
+    "A narrow dirt track"
+   ]
+  },
+  {
+   "id": "exit",
+   "t": "Is there a second way out of your area?",
+   "o": [
+    "Yes, a paved road",
+    "Only a dirt track",
+    "No, one way in and out"
+   ]
+  },
+  {
+   "id": "fires",
+   "t": "When was the last wildfire near you?",
+   "o": [
+    "Never, as far as I know",
+    "More than 10 years ago",
+    "In the last 10 years",
+    "In the last 5 years",
+    "In the last 2 years"
+   ]
+  },
+  {
+   "id": "fdist",
+   "t": "How close did that fire come?",
+   "o": [
+    "More than 5 km away",
+    "1–5 km away",
+    "Less than 1 km away",
+    "It reached the neighborhood",
+    "It reached my house"
+   ]
+  },
+  {
+   "id": "vtype",
+   "t": "What grows around your house?",
+   "o": [
+    "Lawn and garden",
+    "Shrubs and scrub",
+    "Pine or other conifers",
+    "Mixed forest",
+    "Dry grass and fields"
+   ]
+  },
+  {
+   "id": "dens",
+   "t": "How dense is the vegetation around the house?",
+   "o": [
+    "Open, with gaps between plants",
+    "Medium",
+    "Dense and continuous"
+   ]
+  },
+  {
+   "id": "litter",
+   "t": "Is there dry litter on the ground – needles, leaves, branches?",
+   "o": [
+    "Almost none",
+    "Some",
+    "A thick layer"
+   ]
+  },
+  {
+   "id": "over",
+   "t": "Do tree branches hang over your roof?",
+   "o": [
+    "No",
+    "A few",
+    "Many"
+   ]
+  },
+  {
+   "id": "near",
+   "t": "How far is the nearest tree or large shrub from the house?",
+   "o": [
+    "More than 10 m",
+    "5–10 m",
+    "2–5 m",
+    "Less than 2 m"
+   ]
+  },
+  {
+   "id": "neigh",
+   "t": "How is the vegetation in your neighbors' yards?",
+   "o": [
+    "Well kept",
+    "Medium",
+    "Dense and neglected"
+   ]
+  },
+  {
+   "id": "slope",
+   "t": "Where is your house on the slope?",
+   "o": [
+    "On flat ground",
+    "At the bottom of a slope",
+    "Mid-slope",
+    "At the top of a slope or on a ridge"
+   ]
+  },
+  {
+   "id": "wall",
+   "t": "What are the outer walls made of?",
+   "o": [
+    "Stone, concrete or block",
+    "Brick or plaster",
+    "Wood or wood cladding",
+    "Metal or mixed"
+   ]
+  },
+  {
+   "id": "roof",
+   "t": "What is the roof made of?",
+   "o": [
+    "Tiles, metal or concrete",
+    "Asphalt shingles",
+    "Wood shingles",
+    "Thatch or plastic"
+   ]
+  },
+  {
+   "id": "gutter",
+   "t": "What are your gutters like?",
+   "o": [
+    "No gutters",
+    "Clean, with a leaf guard",
+    "Open, sometimes full of leaves"
+   ]
+  },
+  {
+   "id": "deck",
+   "t": "Is there a wooden deck, pergola or fence?",
+   "o": [
+    "No",
+    "Yes, but not touching the house",
+    "Yes, attached to the house"
+   ]
+  },
+  {
+   "id": "wood",
+   "t": "Is firewood or other fuel stored near the house?",
+   "o": [
+    "No",
+    "Yes, more than 10 m away",
+    "Yes, against the house"
+   ]
+  },
+  {
+   "id": "gas",
+   "t": "Is there a gas or fuel tank?",
+   "o": [
+    "No",
+    "Yes, more than 10 m from the house",
+    "Yes, close to the house"
+   ]
+  },
+  {
+   "id": "nbd",
+   "t": "How far is the nearest neighbor's house?",
+   "o": [
+    "More than 30 m",
+    "10–30 m",
+    "Less than 10 m"
+   ]
+  },
+  {
+   "id": "hose",
+   "t": "Does a garden hose reach all sides of the house?",
+   "o": [
+    "Yes, all sides",
+    "Only some sides",
+    "There is no hose"
+   ]
+  },
+  {
+   "id": "press",
+   "t": "How is the water pressure at the outside tap?",
+   "o": [
+    "Strong",
+    "Medium",
+    "Weak"
+   ]
+  },
+  {
+   "id": "sprk",
+   "t": "Do you have sprinklers?",
+   "o": [
+    "On the roof and in the garden",
+    "In the garden only",
+    "None"
+   ]
+  },
+  {
+   "id": "hyd",
+   "t": "How far is the nearest fire hydrant?",
+   "o": [
+    "Less than 100 m",
+    "100–300 m",
+    "More than 300 m, or none"
+   ]
+  },
+  {
+   "id": "tank",
+   "t": "Is there a pool or water tank?",
+   "o": [
+    "More than 20 m³",
+    "5–20 m³",
+    "Less than 5 m³",
+    "None"
+   ]
+  },
+  {
+   "id": "pump",
+   "t": "Do you have a pump or generator that works without grid power?",
+   "o": [
+    "Both",
+    "One of them",
+    "Neither"
+   ]
+  },
+  {
+   "id": "req",
+   "t": "Do local rules or your insurer require fire protection around the house?",
+   "o": [
+    "Yes, and I meet them",
+    "Yes, but I don't meet them yet",
+    "No requirements"
+   ]
+  },
+  {
+   "id": "team",
+   "t": "Is there a local emergency team or volunteer group?",
+   "o": [
+    "Yes, and it is active",
+    "It exists, but not really active",
+    "No"
+   ]
+  },
+  {
+   "id": "evac",
+   "t": "Is there an evacuation plan for your area?",
+   "o": [
+    "Yes, and it has been practiced",
+    "Yes, on paper only",
+    "No"
+   ]
+  }
+ ]
 }

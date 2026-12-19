@@ -1,52 +1,305 @@
 {
-"start":"Responder às perguntas",
-"card_h":"A sua casa em pormenor",
-"card_s":"{a} de {n} respondidas · pode saltar perguntas e voltar mais tarde",
-"intro":"Cada pergunta ajuda-nos a proteger a sua casa com mais rigor. Quanto mais informação nos der, mais preciso será o relatório.",
-"est":"Uma estimativa chega – indique o valor que lhe parecer mais provável.",
-"unk":"Não sei",
-"prog":"Pergunta {i} de {n}",
-"back":"Voltar","skip":"Saltar","next":"Seguinte","done":"Concluir","close":"Fechar",
-"ph_h":"Fotografias da sua casa",
-"ph_s":"Tire as fotografias a 10–20 m de distância. Serão usadas na análise e no relatório.",
-"ph":["Fachada da frente","Traseiras","Lado esquerdo","Lado direito","Telhado e caleiras","Vegetação junto à casa","Vista para a floresta","Acesso à casa"],
-"drone":"Recomendado: um vídeo curto feito com drone à volta da casa. Envie-o por e-mail depois de receber o relatório.",
-"chap":"O que sabemos sobre a sua casa",
-"unk_note":"Desconhecido – considerámos o pior cenário. Se vier a saber, atualizamos.",
-"unk_list":"Ainda por saber",
-"sec":{"acc":"Localização e acesso","hist":"Historial de incêndios","veg":"Vegetação","ter":"Terreno e vento","house":"A casa","water":"Água","com":"Comunidade e regras"},
-"q":[
-{"id":"fire","t":"A quantos minutos da sua casa fica o quartel de bombeiros mais próximo?","o":["Menos de 10 minutos","10–20 minutos","20–40 minutos","Mais de 40 minutos"]},
-{"id":"road","t":"Qual é a largura do caminho de acesso à sua casa?","o":["Dois carros cruzam-se sem dificuldade","Só passa um carro de cada vez","Um caminho de terra estreito"]},
-{"id":"exit","t":"Existe uma segunda saída da zona onde vive?","o":["Sim, uma estrada alcatroada","Apenas um caminho de terra","Não, há uma única entrada e saída"]},
-{"id":"gate","t":"Há algum portão fechado à chave no caminho para a sua casa?","o":["Não há portão","Sim, e os bombeiros têm a chave ou o código","Sim, e os bombeiros não têm a chave nem o código"]},
-{"id":"fires","t":"Quando foi o último incêndio florestal perto de si?","o":["Nunca, que eu saiba","Há mais de 10 anos","Nos últimos 10 anos","Nos últimos 5 anos","Nos últimos 2 anos"]},
-{"id":"fdist","t":"A que distância chegou esse incêndio?","o":["A mais de 5 km","A 1–5 km","A menos de 1 km","Chegou à vizinhança","Chegou à minha casa"]},
-{"id":"vtype","t":"Que vegetação existe à volta da sua casa?","o":["Relva e jardim","Arbustos e mato","Pinheiros ou outras coníferas","Floresta mista","Erva seca e terrenos agrícolas"]},
-{"id":"dens","t":"Qual é a densidade da vegetação à volta da casa?","o":["Aberta, com espaços entre as plantas","Média","Densa e contínua"]},
-{"id":"litter","t":"Há material seco no chão – caruma, folhas, ramos?","o":["Quase nenhum","Algum","Uma camada espessa"]},
-{"id":"over","t":"Há ramos de árvores por cima do telhado?","o":["Não","Alguns","Muitos"]},
-{"id":"near","t":"A que distância da casa fica a árvore ou o arbusto grande mais próximo?","o":["A mais de 10 m","A 5–10 m","A 2–5 m","A menos de 2 m"]},
-{"id":"neigh","t":"Como está a vegetação nos terrenos dos vizinhos?","o":["Bem cuidada","Razoável","Densa e ao abandono"]},
-{"id":"slope","t":"Onde fica a sua casa em relação à encosta?","o":["Em terreno plano","No fundo de uma encosta","A meio da encosta","No cimo de uma encosta ou num cume"]},
-{"id":"wind","t":"De onde costuma soprar o vento na época de incêndios?","o":["Norte","Este","Sul","Oeste","Muda muito"]},
-{"id":"wall","t":"De que material são as paredes exteriores?","o":["Pedra, betão ou bloco","Tijolo ou reboco","Madeira ou revestimento de madeira","Metal ou materiais mistos"]},
-{"id":"roof","t":"De que material é o telhado?","o":["Telha, metal ou betão","Telhas asfálticas","Telhas de madeira","Colmo ou plástico"]},
-{"id":"gutter","t":"Como são as caleiras?","o":["Não há caleiras","Limpas, com proteção contra folhas","Abertas, por vezes cheias de folhas"]},
-{"id":"vents","t":"As aberturas de ventilação do telhado e do sótão têm rede metálica fina (3 mm ou menos)?","o":["Sim, rede metálica fina","Rede de malha larga","Sem rede"]},
-{"id":"glaze","t":"Que tipo de janelas tem a casa?","o":["Vidro duplo","Umas com vidro duplo, outras com vidro simples","Vidro simples"]},
-{"id":"deck","t":"Existe um deck, pérgula ou vedação de madeira?","o":["Não","Sim, mas sem contacto com a casa","Sim, encostado à casa"]},
-{"id":"wood","t":"Há lenha ou outro combustível guardado perto da casa?","o":["Não","Sim, a mais de 10 m","Sim, encostado à casa"]},
-{"id":"gas","t":"Existe algum depósito de gás ou de combustível?","o":["Não","Sim, a mais de 10 m da casa","Sim, perto da casa"]},
-{"id":"nbd","t":"A que distância fica a casa vizinha mais próxima?","o":["A mais de 30 m","A 10–30 m","A menos de 10 m"]},
-{"id":"hose","t":"Uma mangueira de jardim chega a todos os lados da casa?","o":["Sim, a todos os lados","Só a alguns lados","Não há mangueira"]},
-{"id":"press","t":"Como é a pressão da água na torneira exterior?","o":["Forte","Média","Fraca"]},
-{"id":"sprk","t":"Tem aspersores?","o":["No telhado e no jardim","Só no jardim","Nenhum"]},
-{"id":"hyd","t":"A que distância fica a boca de incêndio mais próxima?","o":["A menos de 100 m","A 100–300 m","A mais de 300 m, ou não há"]},
-{"id":"tank","t":"Existe uma piscina ou um reservatório de água?","o":["Mais de 20 m³","5–20 m³","Menos de 5 m³","Nenhum"]},
-{"id":"pump","t":"Tem uma bomba ou um gerador que funcione sem eletricidade da rede?","o":["Ambos","Um deles","Nenhum"]},
-{"id":"req","t":"As regras locais ou a seguradora exigem medidas de proteção contra incêndios à volta da casa?","o":["Sim, e cumpro-as","Sim, mas ainda não as cumpro","Não há exigências"]},
-{"id":"team","t":"Existe uma equipa local de emergência ou um grupo de voluntários?","o":["Sim, e está ativo","Existe, mas pouco ativo","Não"]},
-{"id":"evac","t":"Existe um plano de evacuação para a sua zona?","o":["Sim, e já foi treinado","Sim, mas só no papel","Não"]}
-]
+ "start": "Responder às perguntas",
+ "card_h": "A sua casa em pormenor",
+ "card_s": "{a} de {n} respondidas · pode saltar perguntas e voltar mais tarde",
+ "intro": "Cada pergunta ajuda-nos a proteger a sua casa com mais rigor. Quanto mais informação nos der, mais preciso será o relatório.",
+ "est": "Uma estimativa chega – indique o valor que lhe parecer mais provável.",
+ "unk": "Não sei",
+ "prog": "Pergunta {i} de {n}",
+ "back": "Voltar",
+ "skip": "Saltar",
+ "next": "Seguinte",
+ "done": "Concluir",
+ "close": "Fechar",
+ "ph_h": "Fotografias da sua casa",
+ "ph_s": "Tire as fotografias a 10–20 m de distância. Serão usadas na análise e no relatório.",
+ "ph": [
+  "Fachada da frente",
+  "Traseiras",
+  "Lado esquerdo",
+  "Lado direito",
+  "Telhado e caleiras",
+  "Vegetação junto à casa",
+  "Vista para a floresta",
+  "Acesso à casa"
+ ],
+ "drone": "Recomendado: um vídeo curto feito com drone à volta da casa. Envie-o por e-mail depois de receber o relatório.",
+ "chap": "O que sabemos sobre a sua casa",
+ "unk_note": "Desconhecido – considerámos o pior cenário. Se vier a saber, atualizamos.",
+ "unk_list": "Ainda por saber",
+ "sec": {
+  "acc": "Localização e acesso",
+  "hist": "Historial de incêndios",
+  "veg": "Vegetação",
+  "ter": "Terreno e vento",
+  "house": "A casa",
+  "water": "Água",
+  "com": "Comunidade e regras"
+ },
+ "q": [
+  {
+   "id": "fire",
+   "t": "A quantos minutos da sua casa fica o quartel de bombeiros mais próximo?",
+   "o": [
+    "Menos de 10 minutos",
+    "10–20 minutos",
+    "20–40 minutos",
+    "Mais de 40 minutos"
+   ]
+  },
+  {
+   "id": "road",
+   "t": "Qual é a largura do caminho de acesso à sua casa?",
+   "o": [
+    "Dois carros cruzam-se sem dificuldade",
+    "Só passa um carro de cada vez",
+    "Um caminho de terra estreito"
+   ]
+  },
+  {
+   "id": "exit",
+   "t": "Existe uma segunda saída da zona onde vive?",
+   "o": [
+    "Sim, uma estrada alcatroada",
+    "Apenas um caminho de terra",
+    "Não, há uma única entrada e saída"
+   ]
+  },
+  {
+   "id": "fires",
+   "t": "Quando foi o último incêndio florestal perto de si?",
+   "o": [
+    "Nunca, que eu saiba",
+    "Há mais de 10 anos",
+    "Nos últimos 10 anos",
+    "Nos últimos 5 anos",
+    "Nos últimos 2 anos"
+   ]
+  },
+  {
+   "id": "fdist",
+   "t": "A que distância chegou esse incêndio?",
+   "o": [
+    "A mais de 5 km",
+    "A 1–5 km",
+    "A menos de 1 km",
+    "Chegou à vizinhança",
+    "Chegou à minha casa"
+   ]
+  },
+  {
+   "id": "vtype",
+   "t": "Que vegetação existe à volta da sua casa?",
+   "o": [
+    "Relva e jardim",
+    "Arbustos e mato",
+    "Pinheiros ou outras coníferas",
+    "Floresta mista",
+    "Erva seca e terrenos agrícolas"
+   ]
+  },
+  {
+   "id": "dens",
+   "t": "Qual é a densidade da vegetação à volta da casa?",
+   "o": [
+    "Aberta, com espaços entre as plantas",
+    "Média",
+    "Densa e contínua"
+   ]
+  },
+  {
+   "id": "litter",
+   "t": "Há material seco no chão – caruma, folhas, ramos?",
+   "o": [
+    "Quase nenhum",
+    "Algum",
+    "Uma camada espessa"
+   ]
+  },
+  {
+   "id": "over",
+   "t": "Há ramos de árvores por cima do telhado?",
+   "o": [
+    "Não",
+    "Alguns",
+    "Muitos"
+   ]
+  },
+  {
+   "id": "near",
+   "t": "A que distância da casa fica a árvore ou o arbusto grande mais próximo?",
+   "o": [
+    "A mais de 10 m",
+    "A 5–10 m",
+    "A 2–5 m",
+    "A menos de 2 m"
+   ]
+  },
+  {
+   "id": "neigh",
+   "t": "Como está a vegetação nos terrenos dos vizinhos?",
+   "o": [
+    "Bem cuidada",
+    "Razoável",
+    "Densa e ao abandono"
+   ]
+  },
+  {
+   "id": "slope",
+   "t": "Onde fica a sua casa em relação à encosta?",
+   "o": [
+    "Em terreno plano",
+    "No fundo de uma encosta",
+    "A meio da encosta",
+    "No cimo de uma encosta ou num cume"
+   ]
+  },
+  {
+   "id": "wall",
+   "t": "De que material são as paredes exteriores?",
+   "o": [
+    "Pedra, betão ou bloco",
+    "Tijolo ou reboco",
+    "Madeira ou revestimento de madeira",
+    "Metal ou materiais mistos"
+   ]
+  },
+  {
+   "id": "roof",
+   "t": "De que material é o telhado?",
+   "o": [
+    "Telha, metal ou betão",
+    "Telhas asfálticas",
+    "Telhas de madeira",
+    "Colmo ou plástico"
+   ]
+  },
+  {
+   "id": "gutter",
+   "t": "Como são as caleiras?",
+   "o": [
+    "Não há caleiras",
+    "Limpas, com proteção contra folhas",
+    "Abertas, por vezes cheias de folhas"
+   ]
+  },
+  {
+   "id": "deck",
+   "t": "Existe um deck, pérgula ou vedação de madeira?",
+   "o": [
+    "Não",
+    "Sim, mas sem contacto com a casa",
+    "Sim, encostado à casa"
+   ]
+  },
+  {
+   "id": "wood",
+   "t": "Há lenha ou outro combustível guardado perto da casa?",
+   "o": [
+    "Não",
+    "Sim, a mais de 10 m",
+    "Sim, encostado à casa"
+   ]
+  },
+  {
+   "id": "gas",
+   "t": "Existe algum depósito de gás ou de combustível?",
+   "o": [
+    "Não",
+    "Sim, a mais de 10 m da casa",
+    "Sim, perto da casa"
+   ]
+  },
+  {
+   "id": "nbd",
+   "t": "A que distância fica a casa vizinha mais próxima?",
+   "o": [
+    "A mais de 30 m",
+    "A 10–30 m",
+    "A menos de 10 m"
+   ]
+  },
+  {
+   "id": "hose",
+   "t": "Uma mangueira de jardim chega a todos os lados da casa?",
+   "o": [
+    "Sim, a todos os lados",
+    "Só a alguns lados",
+    "Não há mangueira"
+   ]
+  },
+  {
+   "id": "press",
+   "t": "Como é a pressão da água na torneira exterior?",
+   "o": [
+    "Forte",
+    "Média",
+    "Fraca"
+   ]
+  },
+  {
+   "id": "sprk",
+   "t": "Tem aspersores?",
+   "o": [
+    "No telhado e no jardim",
+    "Só no jardim",
+    "Nenhum"
+   ]
+  },
+  {
+   "id": "hyd",
+   "t": "A que distância fica a boca de incêndio mais próxima?",
+   "o": [
+    "A menos de 100 m",
+    "A 100–300 m",
+    "A mais de 300 m, ou não há"
+   ]
+  },
+  {
+   "id": "tank",
+   "t": "Existe uma piscina ou um reservatório de água?",
+   "o": [
+    "Mais de 20 m³",
+    "5–20 m³",
+    "Menos de 5 m³",
+    "Nenhum"
+   ]
+  },
+  {
+   "id": "pump",
+   "t": "Tem uma bomba ou um gerador que funcione sem eletricidade da rede?",
+   "o": [
+    "Ambos",
+    "Um deles",
+    "Nenhum"
+   ]
+  },
+  {
+   "id": "req",
+   "t": "As regras locais ou a seguradora exigem medidas de proteção contra incêndios à volta da casa?",
+   "o": [
+    "Sim, e cumpro-as",
+    "Sim, mas ainda não as cumpro",
+    "Não há exigências"
+   ]
+  },
+  {
+   "id": "team",
+   "t": "Existe uma equipa local de emergência ou um grupo de voluntários?",
+   "o": [
+    "Sim, e está ativo",
+    "Existe, mas pouco ativo",
+    "Não"
+   ]
+  },
+  {
+   "id": "evac",
+   "t": "Existe um plano de evacuação para a sua zona?",
+   "o": [
+    "Sim, e já foi treinado",
+    "Sim, mas só no papel",
+    "Não"
+   ]
+  }
+ ]
 }
