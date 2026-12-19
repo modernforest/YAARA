@@ -29,9 +29,10 @@ function pickCard(){const c=mk('button','v3 v3-pickc');c.type='button';c.dir='rt
 
 /* ---------- 2. plot boundary before the analysis ---------- */
 A.pre=fn=>{const k=kind();if(!k)return A.choose(()=>A.pre(fn));if(k==='letter')return toLetters();
-  if((k==='one'||k==='two')&&!zoneOk()){if(!S.img||!S.mpp)return fn();
-    M.markPlot(S.img,S.W,S.H,S.mpp,k).then(Z=>{if(!Z)return;refresh();if(Z.toProject)return fn();Z.img=S.img;Z.mpp=S.mpp;S.v3=Z;fn()});return}
-  fn()};
+  const end=kk=>M.askContact(kk,fn);/* details only now, right before the report and the payment */
+  if((k==='one'||k==='two')&&!zoneOk()&&S.img&&S.mpp){
+    M.markPlot(S.img,S.W,S.H,S.mpp,k).then(Z=>{if(!Z)return;refresh();if(Z.toProject)return end('project');Z.img=S.img;Z.mpp=S.mpp;S.v3=Z;end(k)});return}
+  end(k)};
 A.prompt=P=>{const k=kind(),Z=S.v3;if(!(k==='one'||k==='two')||!zoneOk())return P;const W=S.W,H=S.H,n=p=>[+(p[0]/W).toFixed(3),+(p[1]/H).toFixed(3)],two=k==='two';
   const add=`\nמגבלת שטח – חובה: זה דוח ל${two?'שני בתים סמוכים':'בית אחד'}, לא ליישוב. מצולע המגרש (0–1): ${JSON.stringify(Z.poly.map(n))}. ${two?'הבתים':'הבית'}: ${JSON.stringify(Z.houses.map(n))}. שטח המגרש ${Math.round(Z.A)} מ״ר. אזור הניתוח: המגרש, שוליים של ${Z.margin} מ׳ ורצועה אחת ברוחב ${Z.stripW} מ׳ לכיוון הסכנה ${Z.danger?`(לכיוון x=${(Z.danger[0]/W).toFixed(2)}, y=${(Z.danger[1]/H).toFixed(2)})`:'(לא סומן – קבע מהתצלום)'}, עד 250 מ׳ מהבית. מה שמחוץ לאזור מסומן באפור בתמונה – אל תיתן שם שום המלצה ושום פעולה. "קו הבתים" (edge) הוא קו סגור סביב הבית${two?'ים':''} בלבד, לא סביב היישוב. הפעולות: סביב הבית ובתוך המגרש והרצועה. אם השטח המסומן כולל יותר ממגרש מגורים אחד (בית נוסף${two?' מלבד שני הבתים המסומנים':' מלבד הבית המסומן'}), החזר "multiPlot":true; אחרת "multiPlot":false.`;
   return String(P).replace('{"edge":','{"multiPlot":false,"edge":')+add};
@@ -60,6 +61,7 @@ const lkey=()=>ltype()+'|'+val('lName')+'|'+val('lTown')+'|'+val('lTo');
 addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#lGo');if(!b)return;if(b.__v3ok){b.__v3ok=0;return}
   const full=hasFull(),only=kind()==='letter';if(!full&&!only)return;
   if(only&&!val('lMore')){e.preventDefault();e.stopImmediatePropagation();const m=document.getElementById('lMore');if(m){m.focus();m.scrollIntoView({block:'center'})}return}
+  if(only&&!M.contactOk('letter')){e.preventDefault();e.stopImmediatePropagation();M.askContact('letter',()=>b.click());return}
   const used=LS.get('mfv3_lk',[]),key=lkey();if(used.includes(key))return;
   const paid=LS.get('mfv3_lp',0),free=full?1:0;if(used.length<free+paid){used.push(key);LS.set('mfv3_lk',used);return}
   e.preventDefault();e.stopImmediatePropagation();payLetter(full,paid,b)},true);

@@ -75,7 +75,7 @@ function step1(){const m=C.mfx;
    <div class="card mt"><label class="f">${esc(m.town)}<input class="in" id="wTown" value="${esc(S.town&&!S.demo?S.town:'')}" autocomplete="address-level2"></label>
     <label class="f">${esc(m.src_lbl)}<select class="in" id="wSrc">${m.opts.map((o,k)=>`<option value="${k===4?'ge':k}">${esc(o)}</option>`).join('')}</select></label><p class="note mt">${esc(m.rights.replace(/[«»\u2066\u2069]/g,''))}</p></div>
    <div class="pad mt"><button class="btn ghost wide" data-go="/demo">${i('map')}רוצים לראות קודם? תוכנית לדוגמה</button></div><p class="err pad" id="wErr" role="alert"></p></section>`;
-  const take=f=>{if(!f)return;if(!/^image\//.test(f.type)){$('#wErr').textContent='צריך קובץ תמונה';return}needCode(()=>take2(f))};const take2=async f=>{if(!/^image\//.test(f.type)){$('#wErr').textContent='צריך קובץ תמונה';return}$('#drop').innerHTML='<div class="sk" style="height:180px"></div>';
+  const take=f=>{if(!f)return;if(!/^image\//.test(f.type)){$('#wErr').textContent='צריך קובץ תמונה';return}take2(f)};const take2=async f=>{if(!/^image\//.test(f.type)){$('#wErr').textContent='צריך קובץ תמונה';return}$('#drop').innerHTML='<div class="sk" style="height:180px"></div>';
     try{await E.loadImage(f);S.town=$('#wTown').value.trim();S.src=$('#wSrc').value;U.go('/new/2')}catch(_){$('#wErr').textContent='לא הצלחתי לפתוח את התמונה. נסו קובץ אחר.';U.render()}};
   ['f1','f2'].forEach(id=>$('#'+id).onchange=e=>take(e.target.files[0]));
   const d=$('#drop');['dragover','dragenter'].forEach(ev=>d.addEventListener(ev,e=>{e.preventDefault();d.classList.add('over')}));['dragleave','drop'].forEach(ev=>d.addEventListener(ev,e=>{e.preventDefault();d.classList.remove('over')}));d.addEventListener('drop',e=>take(e.dataTransfer.files[0]));

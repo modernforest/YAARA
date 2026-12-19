@@ -197,8 +197,8 @@ function newPlan(){const m=C.mfx;$('#story').hidden=true;if(window.V3A&&V3A.need
    <label class="fl"><span>${esc(m.src_lbl)}</span><select id="wSrc">${m.opts.map((x,k)=>`<option value="${k===4?'ge':k}">${esc(x)}</option>`).join('')}</select></label>
    <p class="fine">${esc(m.rights.replace(/[«»\u2066\u2069]/g,''))}</p><p class="err" id="wErr" role="alert"></p>`,{bg:'h_yours',label:'תוכנית חדשה',cls:'vivid'});
   q('[data-demo]',o).onclick=()=>{o.close();showDemo()};
-  const take=f=>{if(!f)return;if(!/^image\//.test(f.type)){q('#wErr',o).textContent='צריך קובץ תמונה';return}filled(q('#f1L',o),fileURL(f));needCode(async()=>{
-    try{await E.loadImage(f);S.town=q('#wTown',o).value.trim();S.src=q('#wSrc',o).value;o.close();scaleScene()}catch(_){q('#wErr',o).textContent='לא הצלחתי לפתוח את התמונה. נסו קובץ אחר.'}})};
+  const take=f=>{if(!f)return;if(!/^image\//.test(f.type)){q('#wErr',o).textContent='צריך קובץ תמונה';return}filled(q('#f1L',o),fileURL(f));(async()=>{
+    try{await E.loadImage(f);S.town=q('#wTown',o).value.trim();S.src=q('#wSrc',o).value;o.close();scaleScene()}catch(_){q('#wErr',o).textContent='לא הצלחתי לפתוח את התמונה. נסו קובץ אחר.'}})()};
   ['f1','f2'].forEach(id=>q('#'+id,o).onchange=e=>take(e.target.files[0]));
   const d=q('#f1L',o);['dragover','dragenter'].forEach(ev=>d.addEventListener(ev,e=>{e.preventDefault();d.classList.add('over')}));['dragleave','drop'].forEach(ev=>d.addEventListener(ev,e=>{e.preventDefault();d.classList.remove('over')}));d.addEventListener('drop',e=>take(e.dataTransfer.files[0]))}
 function canvasPt(cv,e){const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*S.W/r.width,(e.clientY-r.top)*S.H/r.height]}
