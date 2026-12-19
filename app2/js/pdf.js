@@ -12,9 +12,9 @@ async function pages(){const T=U.planTier(),a=S.ai||{},sc=E.score(),logo=await l
   const isPad=s=>/רחבת כיבוי/.test(String(s||''));
   const page=()=>{c=document.createElement('canvas');c.width=PW;c.height=PH;x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,PW,PH);x.direction='rtl';x.textAlign='right';
     x.fillStyle='#FF6B2C';x.fillRect(0,0,PW,10);if(logo)x.drawImage(logo,M-10,34,170,170*logo.naturalHeight/logo.naturalWidth);
-    x.fillStyle='#1C130E';x.font=`700 40px ${F}`;x.fillText('תוכנית הגנה מאש – '+(S.town||'היישוב'),PW-M,82);x.fillStyle='#6B5A4C';x.font=`400 24px ${F}`;x.fillText((S.demo?'יישוב הדגמה · נתונים להמחשה · ':'')+(S.date||new Date().toLocaleDateString('he-IL')),PW-M,120);
+    x.fillStyle='#1C130E';x.font=`700 40px ${F}`;x.fillText((!S.demo&&window.V3A&&V3A.pdfTitle&&V3A.pdfTitle())||('תוכנית הגנה מאש – '+(S.town||'היישוב')),PW-M,82);x.fillStyle='#6B5A4C';x.font=`400 24px ${F}`;x.fillText((S.demo?'יישוב הדגמה · נתונים להמחשה · ':'')+(S.date||new Date().toLocaleDateString('he-IL')),PW-M,120);
     x.strokeStyle='#EADFD3';x.lineWidth=2;x.beginPath();x.moveTo(M,150);x.lineTo(PW-M,150);x.stroke();y=200;out.push(c)};
-  const foot=()=>{x.fillStyle='#8A7A6C';x.font=`400 19px ${F}`;x.textAlign='center';x.fillText(C.company.line+' · '+U.MAIL,PW/2,PH-60);x.fillText('עמוד '+out.length,PW/2,PH-32);x.textAlign='right'};
+  const foot=()=>{const up=(!S.demo&&window.MFV3&&MFV3.forLine())?46:0;x.fillStyle='#8A7A6C';x.font=`400 19px ${F}`;x.textAlign='center';x.fillText(C.company.line+' · '+U.MAIL,PW/2,PH-60-up);x.fillText('עמוד '+out.length,PW/2,PH-32-up);x.textAlign='right'};
   const need=h=>{if(y+h>PH-110){foot();page()}};
   const h2=t=>{y+=24;need(80);x.fillStyle='#E2531A';x.font=`700 34px ${F}`;x.fillText(t,PW-M,y);y+=50};
   const para=(t,sz=24,col='#3A2C22',w=PW-2*M,X=PW-M)=>{x.font=`400 ${sz}px ${F}`;need(linesOf(x,t,w)*sz*1.5);x.fillStyle=col;y=wrap(x,t,X,y,w,sz*1.5)};

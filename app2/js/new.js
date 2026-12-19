@@ -114,7 +114,7 @@ function order(){if(PLAY())return redeem();const V=P.V,row=(name,price,sub,bg)=>
     <p class="fine">${esc(V.big)}</p><button class="cta ghost" data-r>כבר שילמתם? הזינו את הקוד</button>`,{bg:'prices',label:'מחירים',cls:'vivid'});
   q('[data-r]',o).onclick=()=>redeem()}
 const SVBG=['a_strip2','help2','h_plan2','a_road2','h_crew','help1','fire_crew'];
-function services(){const g=C.services.g;$('#story').hidden=true;
+function services(){if(window.MFV3){$('#story').hidden=true;return MFV3.openServices()}const g=C.services.g;$('#story').hidden=true;
   story(g.map(([t,li],i)=>`<div class="slide"><div class="bg top" style="background-image:url(${img(SVBG[i]||'h_crew')});height:${li.length>7?40:50}%"></div><div class="reveal"><div class="k">Modern Forest · <bdi class="num">${i+1}</bdi>/<bdi class="num">${g.length}</bdi></div><h3 style="font-size:46px">${esc(t)}</h3>
     <div class="list svl">${li.map(x=>`<div>${esc(x)}</div>`).join('')}</div>${i===g.length-1?`<a class="cta" data-act="mf" href="${mailto('בקשה להצעת מחיר – Modern Forest')}" style="text-decoration:none">לבקשת הצעת מחיר</a>`:''}</div></div>`),{label:'השירותים'})}
 
@@ -170,7 +170,7 @@ const fileURL=f=>URL.createObjectURL(f);
 const fld=(id,label,v='',attrs='')=>`<label class="fl"><span>${esc(label)}</span><input id="${id}" value="${esc(v)}" ${attrs}></label>`;
 
 /* ---------- access code (only before a real analysis) ---------- */
-function needCode(fn){if(E.code())return fn();gate(fn)}
+function needCode(fn){if(E.code()||(window.V3A&&V3A.free()))return fn();gate(fn)}
 function gate(then){const g=C.accessGate;const o=scene(`<div class="k">קוד גישה</div><h2>${esc(g.t)}</h2><p class="txt">${esc(g.s)}</p>
   ${fld('gC','קוד גישה','','class="ltr" autocomplete="one-time-code" autocapitalize="characters" spellcheck="false" placeholder="'+esc(g.ph)+'"')}<p class="err" id="gE" role="alert"></p>
   <button class="cta" id="gOk">${esc(g.ok)}</button>${PLAY()?'':`<a class="cta ghost" href="${mailto('רכישת גישה ליערה',g.msg)}">${esc(g.buy)}</a>`}`,{bg:'h_yours',label:'קוד גישה'});
@@ -188,7 +188,7 @@ function redeem(){const V=P.V;const o=scene(`<div class="k">כבר שילמתם?
     else{toast(t==='full'?'התוכנית המלאה נפתחה':'התקציר נפתח');mineChapter()}}}
 
 /* ---------- a new plan from your own aerial photo ---------- */
-function newPlan(){const m=C.mfx;$('#story').hidden=true;
+function newPlan(){const m=C.mfx;$('#story').hidden=true;if(window.V3A&&V3A.needChoice())return V3A.choose(k=>k==='letter'?letters():newPlan());
   const o=scene(`<div class="k">שלב <bdi class="num">1</bdi> מתוך <bdi class="num">3</bdi></div><h2>תצלום אוויר<br>של היישוב</h2>
    <p class="txt">צילום מלמעלה שבו רואים את כל הבתים ואת היער שסביבם. צילום מסך מ־Google Earth או מאתר המועצה מספיק.</p>
    ${live('f1','h_plan','בחרו תצלום מהגלריה','JPG או PNG',{big:true})}
@@ -230,12 +230,12 @@ function detailsScene(){const f=S.field||(S.field={}),sp=C.treeSpeciesOptions;
   q('#fz',o).onchange=async e=>{const fs=[...e.target.files];if(fs[0])filled(q('#fzL',o),fileURL(fs[0]));for(const x of fs)await E.addZoom(x)};
   q('#fp',o).onchange=async e=>{const x=e.target.files[0];if(x){filled(q('#fpL',o),fileURL(x));await E.addPhoto(x)}};
   q('#fm',o).onchange=async e=>{const x=e.target.files[0];if(x){filled(q('#fmL',o),fileURL(x));await E.addMap(x,'יער / בעלות')}};
-  q('#go',o).onclick=()=>needCode(()=>run(o))}
+  q('#go',o).onclick=()=>{const g=()=>needCode(()=>run(o));window.V3A?V3A.pre(g):g()}}
 async function run(from){const ST=['קוראים את התצלום ואת קנה המידה','מסמנים את קו הבתים ואת צדי היער','בונים סדר עבודה לפי רמת הסיכון','מצמידים לכל המלצה את המקור הרשמי'];
   const L=document.createElement('div');L.className='busy2';L.setAttribute('role','alert');L.setAttribute('aria-busy','true');
   L.innerHTML=`<div class="sbg" style="background-image:url(${photoURL()})"></div><span class="scan"></span><div class="bx"><div class="k">Modern Forest עובדת על</div><h2>${esc(S.town||'היישוב שלכם')}</h2><div class="bst">${ST.map(t=>`<div><i></i>${t}</div>`).join('')}</div><p class="fine">זה לוקח בדרך כלל דקה עד שתיים. אפשר להשאיר את המסך פתוח.</p></div>`;
   document.body.appendChild(L);const ds=$$('.bst div',L);let k=0;const tick=()=>ds.forEach((d,j)=>{d.className=j<k?'ok':j===k?'on':''});tick();const tm=setInterval(()=>{if(k<2){k++;tick()}},9000);
-  try{const r=await E.analyze(n=>{k=Math.max(k,n);tick()});k=3;tick();await new Promise(r=>setTimeout(r,700));k=4;tick();clearInterval(tm);
+  try{const r=await E.analyze(n=>{k=Math.max(k,n);tick()});if(r==='project'||r==='multi'){clearInterval(tm);L.remove();V3A.end(r,()=>run(from));return}k=3;tick();await new Promise(r=>setTimeout(r,700));k=4;tick();clearInterval(tm);
     S.demo=false;await E.savePlan();E.LS.put('mf2_lastmeta',{town:S.town,date:S.date,score:E.score()});vib([12,60,12,60,30]);L.remove();closeScenes();mineChapter();
     if(r==='edit')editScene();else{done=new Set(E.LS.json(doneKey='mf2n_done_mine',[]));plan()}}
   catch(e){clearInterval(tm);L.remove();const er=from&&q('#gErr',from);if(er)er.textContent=E.errMsg(e);else toast(E.errMsg(e));vib([40,60,40])}}
@@ -245,17 +245,17 @@ function editScene(){S.edge=S.edge||[];const o=scene(`<div class="k">עוד צע
   q('#eOk',o).onclick=async()=>{if(S.edge.length<3)return toast('צריך לפחות שלוש נקודות');S.closed=true;S.ff=null;E.compute();await E.savePlan();o.close();done=new Set(E.LS.json(doneKey='mf2n_done_mine',[]));plan()};draw()}
 
 /* ---------- letters to the authorities + felling licence (full report only) ---------- */
-const full=()=>E.tier()==='full';
+const full=()=>E.tier()==='full'||!!(window.V3A&&V3A.letterOnly());
 const LORD=['tour','water','authority','kkl','appeal','roads','rtg'];
 const LBG={tour:'h_crew',water:'a_water',authority:'house',kkl:'a_thin',appeal:'h_letter',roads:'a_road',rtg:'h_break'};
 function letters(){const L=window.YD.L,g=L.gate,es=L.afterLetter.escort;$('#story').hidden=true;
   const o=scene(`<div class="k">מכתבים לרשויות</div><h2>המכתב לרשות,<br>מוכן לשליחה</h2><p class="txt">מכתב רשמי ומנומק לכל גורם אחראי, עם הבסיס המקצועי. אפשר לערוך לפני השליחה.</p>
    ${full()?'':`<div class="advise lockc"><b>🔒 ${esc(g.h)}</b><span>${esc(g.p.replace(/יערה כותבת/g,'Modern Forest כותבת'))}</span><div class="two"><button class="cta" data-o>${esc(g.go)}</button><button class="cta ghost" data-r>${esc(P.V.paid)}</button></div></div>`}
    <div class="ltiles">${LORD.map(k=>{const t=L.tiles[k];return `<button class="live${full()?'':' lock'}" data-l="${k}"><span class="lbg" style="background-image:url(${img(LBG[k])})"></span><span class="ltx"><b>${esc(t[1])}</b><small>${esc(t[2])}</small><em>${full()?'←':'🔒'}</em></span></button>`}).join('')}
-    <button class="live wide${full()?'':' lock'}" data-l="cut"><span class="lbg" style="background-image:url(${img('a_thin')})"></span><span class="ltx"><b>בקשה לרישיון כריתה</b><small>לפקיד היערות, עם שלוש תמונות של העץ</small><em>${full()?'←':'🔒'}</em></span></button></div>
+    <button class="live wide" data-l="cut"><span class="lbg" style="background-image:url(${img('a_thin')})"></span><span class="ltx"><b>בקשה לרישיון כריתה</b><small>טופס בקשה ל־Modern Forest</small><em>←</em></span></button></div>
    <div class="advise"><b>${esc(es.b)}</b><span>${esc(es.s)}</span><a href="${mailto('ליווי מול הרשויות – Modern Forest')}">${esc(es.btn)} ←</a></div>`,{bg:'h_letter',label:'מכתבים'});
   const o2=q('[data-o]',o),r2=q('[data-r]',o);o2&&(o2.onclick=()=>{o.close();order()});r2&&(r2.onclick=()=>redeem());
-  $$('[data-l]',o).forEach(b=>b.onclick=()=>{if(!full()){toast('נפתח אחרי הזמנה ותשלום על הדוח המלא');q('.lockc',o).scrollIntoView({behavior:'smooth',block:'center'});vib([20,30,20]);return}b.dataset.l==='cut'?cut():letterForm(b.dataset.l)})}
+  $$('[data-l]',o).forEach(b=>b.onclick=()=>{if(b.dataset.l==='cut'&&window.V3A)return V3A.fell();if(!full()){toast('נפתח אחרי הזמנה ותשלום על הדוח המלא');q('.lockc',o).scrollIntoView({behavior:'smooth',block:'center'});vib([20,30,20]);return}letterForm(b.dataset.l)})}
 function tplLetter(k,d){const L=window.YD.L,t=L.types[k],dt=new Date().toLocaleDateString('he-IL'),town=d.town||'היישוב';
  const intro={tour:`אני פונה אליכם בשם תושבי ${town}, יישוב הגובל ביער, בבקשה לקיים סיור משותף ביישוב לבחינת ההיערכות להגנה מאש לקראת עונת השריפות.`,
   water:`אני פונה אליכם בעניין רשת המים לכיבוי אש ב${town}, יישוב הגובל ביער. לצורך היערכות היישוב לעונת השריפות, אבקש את סיועכם בנושאים הבאים.`,
@@ -313,6 +313,7 @@ function mineChapter(){const m=E.LS.json('mf2_lastmeta',null),f=$('#feed');if(!f
   f.insertBefore(s,f.firstChild);f.scrollTo({top:0})}
 
 /* ================= start ================= */
+window.NEWAPP={letters,newPlan,order,services,toast,scene,closeScenes,plan};
 if(new URLSearchParams(location.search).get('src')==='play')E.LS.set('mf_play','1');
 feed();mineChapter();
 E.loadDemo().catch(()=>{});

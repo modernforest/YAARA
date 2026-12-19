@@ -16,7 +16,7 @@ U.route('home',()=>{
     <button class="tile" data-go="/demo">${i('map')}<div><b>תוכנית לדוגמה</b><span>יישוב הדגמה, כל השלבים</span></div></button>
     <button class="tile" data-go="/site">${i('folder')}<div><b>תיק היישוב</b><span>מוכנות, מים, מכפילי כוח</span></div></button>
     <button class="tile" data-go="/letters">${E.tier()==='full'?'':`<span class="lk">${i('lock')}</span>`}${i('mail')}<div><b>מכתבים לרשויות</b><span>לכב״ה, לתאגיד, לקק״ל ולרשות</span></div></button>
-    <button class="tile" data-go="/letters/cut">${E.tier()==='full'?'':`<span class="lk">${i('lock')}</span>`}${i('axe')}<div><b>רישיון כריתה</b><span>בקשה לפקיד היערות</span></div></button>
+    <button class="tile" data-go="/letters/cut">${i('axe')}<div><b>רישיון כריתה</b><span>טופס בקשה ל־Modern Forest</span></div></button>
     <button class="tile wide" data-go="/principles">${i('book')}<div><b>עקרונות ומקורות</b><span>המסמכים הרשמיים שעליהם נשענת כל המלצה</span></div></button>
    </div>
    <h2 class="sec">עונה</h2>${U.season().html}
@@ -64,9 +64,9 @@ U.expert=()=>{const x=C.expertReport;U.sheet(`<h2>${esc(x.h)}</h2><p class="msg 
 let W={step:1};
 const STEPS=['תצלום','קנה מידה','פרטים','תוכנית'];
 const head=(n)=>`<div class="wz-head"><button class="ib" data-back="/home" aria-label="חזרה">${i('back')}</button><div class="prog" role="progressbar" aria-valuemin="1" aria-valuemax="4" aria-valuenow="${n}" aria-label="שלב ${n} מתוך 4">${STEPS.map((s,k)=>`<i class="${k+1<n?'done':k+1===n?'on':''}"></i>`).join('')}</div></div>`;
-U.route('new',({parts})=>{const st=+(parts[1]||1);if(st>1&&!S.img)return U.go('/new',true);
+U.route('new',({parts})=>{const st=+(parts[1]||1);if(st>1&&!S.img)return U.go('/new',true);if(st===1&&window.V3A&&V3A.needChoice())return V3A.choiceView();
   if(st===1)return step1();if(st===2)return step2();return step3()});
-function needCode(fn){if(E.code())return fn();U.gate(fn)}
+function needCode(fn){if(E.code()||(window.V3A&&V3A.free()))return fn();U.gate(fn)}
 function step1(){const m=C.mfx;
   $('#app').innerHTML=`<section class="view nonav">${head(1)}<div class="wz-t"><small>שלב 1 מתוך 4</small><h2>תצלום אוויר של היישוב</h2><p class="lead">צילום מלמעלה שבו רואים את כל הבתים ואת היער שסביבם. צילום מסך מ־Google Earth או מאתר המועצה מספיק.</p></div>
    <div class="drop" id="drop"><div class="ico">${i('image')}</div><b>בחרו תמונה</b><p class="note">או גררו לכאן. JPG או PNG.</p>
@@ -115,14 +115,14 @@ function step3(){const f=S.field;const sp=C.treeSpeciesOptions;
   $$('[data-k]').forEach(n=>n.oninput=n.onchange=()=>{f[n.dataset.k]=n.value});$('#kT').onchange=e=>S.keepTrees=e.target.checked;
   const th=()=>{$('#th').innerHTML=[...S.det.map(d=>d.thumb),...S.maps.map(m=>m.thumb),...(S.photoThumbs||[])].map(t=>`<img src="${t}" alt="">`).join('')};th();
   $('#fz').onchange=async e=>{for(const x of e.target.files)await E.addZoom(x);th()};$('#fp').onchange=async e=>{if(e.target.files[0])await E.addPhoto(e.target.files[0]);th()};$('#fm').onchange=async e=>{if(e.target.files[0])await E.addMap(e.target.files[0],'יער / בעלות');th()};
-  $('#go').onclick=()=>needCode(run);return{nonav:true,title:'פרטים'}}
+  $('#go').onclick=()=>window.V3A?V3A.pre(()=>needCode(run)):needCode(run);return{nonav:true,title:'פרטים'}}
 
 /* ---------- analysis (busy screen) ---------- */
 async function run(){U.embers&&U.embers(false);const L=document.createElement('div');L.className='busy';L.setAttribute('role','alert');L.setAttribute('aria-busy','true');
   const ST=['קוראים את התצלום ואת קנה המידה','מסמנים את קו הבתים ואת צדי היער','בונים סדר עבודה לפי רמת הסיכון','מצמידים לכל המלצה את המקור הרשמי'];
   L.innerHTML=`<div class="radar"><img src="img/yaara.webp" alt=""></div><h2>Modern Forest עובדת על ${esc(S.town||'היישוב שלכם')}</h2><div class="bsteps">${ST.map(t=>`<div><i></i>${t}</div>`).join('')}</div><p class="note" style="margin-top:20px;color:#9C8A7C">זה לוקח בדרך כלל דקה עד שתיים. אפשר להשאיר את המסך פתוח.</p>`;
   document.body.appendChild(L);const ds=$$('.bsteps div',L);let k=0;const tick=()=>{ds.forEach((d,j)=>{d.className=j<k?'ok':j===k?'on':''})};tick();const tm=setInterval(()=>{if(k<2){k++;tick()}},9000);
-  try{const r=await E.analyze(n=>{k=Math.max(k,n);tick()});k=3;tick();await new Promise(r=>setTimeout(r,700));k=4;tick();clearInterval(tm);
+  try{const r=await E.analyze(n=>{k=Math.max(k,n);tick()});if(r==='project'||r==='multi'){clearInterval(tm);L.remove();U.embers&&U.embers(true);V3A.end(r,run);return}k=3;tick();await new Promise(r=>setTimeout(r,700));k=4;tick();clearInterval(tm);
     S.demo=false;await E.savePlan();E.LS.put('mf2_lastmeta',{town:S.town,date:S.date,score:E.score()});U.vib([12,60,12,60,30]);L.remove();U.embers&&U.embers(true);U.go(r==='edit'?'/plan/edit':'/plan',false)}
   catch(e){clearInterval(tm);L.remove();U.embers&&U.embers(true);const er=$('#gErr');if(er)er.textContent=E.errMsg(e);U.vib([40,60,40])}}
 

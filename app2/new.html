@@ -10,6 +10,7 @@
 <link rel="preload" href="fonts/Karantina-700-hebrew.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/yaara.webp" as="image" fetchpriority="high">
 <link rel="stylesheet" href="css/new.css">
+<link rel="stylesheet" href="css/mfv3.css">
 </head>
 <body>
 <div class="topbar"><img src="img/logo_dark.webp" alt="Modern Forest"><button class="glassb" id="menuB" aria-haspopup="dialog">תפריט</button></div>
@@ -19,10 +20,13 @@
 <div class="story" id="story" hidden></div>
 <div class="toast" id="toast" role="status"></div>
 <script src="js/data.js"></script>
+<script src="js/v3s.js"></script>
+<script src="js/mfv3.js"></script>
 <script src="js/engine.js"></script>
 <script>window.UI={MAIL:'modernforest.global@gmail.com',planTier:()=>{const E=window.ENG,S=E.S;return S.demo?'full':E.tier()==='full'?'full':E.tier()==='basic'?'basic':'free'},toast:m=>{const t=document.getElementById('toast');if(t){t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2600)}}};</script>
 <script src="js/pdf.js"></script>
 <script src="js/new.js"></script>
+<script src="js/v3.js"></script>
 <script src="js/life.js" defer></script>
 <noscript><p style="padding:30px;text-align:center">כדי להשתמש ביערה צריך להפעיל JavaScript.</p></noscript>
 </body>

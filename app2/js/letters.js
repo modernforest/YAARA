@@ -2,20 +2,20 @@
 (function(){
 'use strict';
 const U=window.UI,E=window.ENG,Y=window.YD,C=Y.C,L=Y.L,S=E.S,{esc,i,$,$$}=U;
-const full=()=>E.tier()==='full';
+const full=()=>E.tier()==='full'||!!(window.V3A&&V3A.letterOnly());
 const gateSheet=()=>{const g=L.gate;U.sheet(`<span class="tag y">${i('lock').replace('<svg','<svg style="width:13px;height:13px;margin-inline-end:4px"')}${esc(g.tag.replace(/^\S+\s/,''))}</span><h2 style="margin-top:12px">${esc(g.h)}</h2><p class="lead mt">${esc(g.p)}</p>
   <button class="btn fire wide mt2" id="lgGo">${esc(g.go)}</button><button class="btn ghost wide mt" id="lgR">${i('key')}${esc(C.pricingV2.V.paid)}</button>`);$('#lgGo').onclick=()=>{U.close(true);U.buy()};$('#lgR').onclick=U.redeemSheet};
 U.letterGate=gateSheet;
 const ORDER=['tour','water','authority','kkl','appeal','roads','rtg'];
 const ICON={tour:'flame',water:'drop',authority:'home',kkl:'tree',appeal:'axe',roads:'map',rtg:'shield'};
 
-U.route('letters',({parts})=>{const k=parts[1];if(k==='cut')return cut();if(k&&L.types[k])return form(k);
+U.route('letters',({parts})=>{const k=parts[1];if(k==='cut')return window.V3A?V3A.fellView():cut();if(k&&L.types[k])return form(k);
   $('#app').innerHTML=`<section class="view">${U.bar('מכתבים לרשויות','מכתב רשמי ומנומק, מוכן לשליחה, לכל גורם אחראי',{back:false})}
    ${full()?'':`<div class="card warm mt"><div class="row" style="align-items:flex-start"><span style="color:var(--amber)">${i('lock')}</span><div><b>${esc(L.gate.h)}</b><p class="note" style="margin-top:4px">${esc(L.gate.p)}</p></div></div><button class="btn fire wide mt" id="lBuy">${esc(L.gate.go)}</button></div>`}
    <div class="lgrid mt">${ORDER.map(k=>{const t=L.tiles[k];return `<button class="lt" data-k="${k}">${full()?'':`<span class="lk">${i('lock')}</span>`}<span class="ico">${i(ICON[k])}</span><b>${esc(t[1])}</b><span>${esc(t[2])}</span></button>`}).join('')}
-    <button class="lt" data-k="cut">${full()?'':`<span class="lk">${i('lock')}</span>`}<span class="ico">${i("axe")}</span><b>רישיון כריתה</b><span>בקשה לפקיד היערות, עם 3 תמונות</span></button></div>
+    <button class="lt" data-k="cut"><span class="ico">${i("axe")}</span><b>רישיון כריתה</b><span>טופס בקשה ל־Modern Forest</span></button></div>
    <div class="card mt2"><h3>${esc(L.afterLetter.escort.b)}</h3><p class="note" style="margin-top:6px">${esc(L.afterLetter.escort.s)}</p><a class="btn line wide mt" href="${U.mailto('ליווי מול הרשויות – Modern Forest')}">${i('mail')}${esc(L.afterLetter.escort.btn)}</a></div>${U.foot()}</section>`;
-  $$('.lt').forEach(b=>b.onclick=()=>{if(!full())return gateSheet();U.go('/letters/'+b.dataset.k)});$('#lBuy')&&($('#lBuy').onclick=gateSheet);return{title:'מכתבים'}});
+  $$('.lt').forEach(b=>b.onclick=()=>{if(!full()&&b.dataset.k!=='cut')return gateSheet();U.go('/letters/'+b.dataset.k)});$('#lBuy')&&($('#lBuy').onclick=gateSheet);return{title:'מכתבים'}});
 
 function tplLetter(k,d){const t=L.types[k],dt=new Date().toLocaleDateString('he-IL');const town=d.town||'היישוב';
  const intro={tour:`אני פונה אליכם בשם תושבי ${town}, יישוב הגובל ביער, בבקשה לקיים סיור משותף ביישוב לבחינת ההיערכות להגנה מאש לקראת עונת השריפות.`,
