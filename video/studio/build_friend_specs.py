@@ -7,7 +7,7 @@ y = importlib.util.module_from_spec(spec)
 import sys; sys.argv = ['x']; _w = sys.stdout; sys.stdout = open(os.devnull, 'w'); spec.loader.exec_module(y); sys.stdout = _w
 v, PRICES, END = y.v, y.PRICES, y.END
 F = 'kling/friend/'; SH = 'kling/shared/'
-S = [
+S0 = [
  v(F + '2-01_1080p_t1.mp4', 0.3, 5, 'זה קרה גם לי. וגם לחברה הכי טובה שלי.', amb='forest', accent=['הכי', 'טובה', 'שלי.']),
  v(F + '2-02_1080p_t2.mp4', 0.3, 5, 'אחרי השריפה עברנו למושב. היא גרה בבית ממול.', amb='forest', tr='dip'),
  v(F + '2-03_1080p_t2.mp4', 0.2, 6, 'כל לילה – שני הבהובים בפנס. זה היה ה"לילה טוב" שלנו.', amb='forest'),
@@ -24,8 +24,12 @@ S = [
     {'t': 'mid', 'lines': ['חוסר ההיערכות.'], 'accent': ['חוסר', 'ההיערכות.'], 'size': 64, 'y': 0.53, 'atb': 1.6}]},
  v(SH + 'S1_1080p_t3.mp4', 0.6, 4, 'ספוטים (גיצים) שנוחתים על קרקע נקייה – נכבים.', act='product', amb='embers', accent=['נכבים.']),
  v(SH + 'S2_1080p_t3.mp4', 0.4, 5, 'קו חיץ מאט את האש – וניתן להשתלט עליה.', act='product', amb='fire_far', accent=['להשתלט', 'עליה.']),
- v(F + '2-10_1080p_t1.mp4', 0.3, 8, 'היום, בכל בית שיישם את ההמלצות שלי, גם אחרי שריפה – מישהו מהבהב לי בחזרה.', act='turn', amb='forest', tr='leak', accent=['מהבהב', 'לי', 'בחזרה.']),
+ v(F + '2-10_1080p_t1.mp4', 0.3, 8, 'היום, בכל בית|בו המלצותיי יושמו,|גם לאחר שריפה – מתוך הבית,|בהבהוב לשלום, בחזרה לי ענו.', act='turn', amb='forest', tr='leak', accent=['בחזרה', 'לי', 'ענו.']),
  dict(PRICES), dict(END)]
+S = S0
+for sh in S:
+    for d in sh.get('text', []):
+        if any('ענו.' in ln for ln in d.get('lines', [])): d['size'] = 42
 sp = {'lang': 'he', 'rtl': True, 'bpm': 80, 'shots': S}
 json.dump(sp, open(os.path.join(here, 'he_friend.json'), 'w'), ensure_ascii=False, indent=1)
 print('he_friend cinema', sum(s['beats'] for s in S if s['k'] in ('v', 'black')) * 0.75, 's  total', sum(s['beats'] for s in S) * 0.75)

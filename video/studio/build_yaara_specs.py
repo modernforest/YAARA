@@ -9,7 +9,7 @@ def v(src, t0, beats, text=None, kick=None, act='story', amb=None, mv='push', am
     if snd: s['snd'] = snd
     if embers: s['embers'] = embers; s['ember_op'] = 0.5
     if text:
-        d = {'t': 'line', 'lines': [text], 'atb': 0.4}
+        d = {'t': 'line', 'lines': [x.strip() for x in text.split('|')], 'atb': 0.4}
         if kick: d['kick'] = kick
         if accent: d['accent'] = accent
         s['text'] = [d]
