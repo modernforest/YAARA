@@ -14,7 +14,12 @@ def _rep(h,a,b,v,tag,n=1):
   c=h.count(a);assert c==n,(v,tag,c);return h.replace(a,b)
 def _sub(h,pat,b,v,tag,n=1):
   h2,c=re.subn(pat,b,h,flags=re.S);assert c==n,(v,tag,c);return h2
+def footer_nfpa(h,v):
+  # bottom credit line only: NFPA 1140 stays where it is a source under a recommendation
+  def f(m):return re.sub(r'NFPA 1140\s*[,،、]\s*','',m.group(0))
+  return re.sub(r'<footer>.*?</footer>',f,h,flags=re.S)
 def apply(h,v):
+  h=footer_nfpa(h,v)
   if '/*mfOffLogo*/' in h:return h
   if v=='he':
     h=_sub(h,r'<link rel="apple-touch-icon" href="data:[^"]+">',lambda m:'<link rel="apple-touch-icon" href="'+uri('apple.png')+'">',v,'apple')
