@@ -45,7 +45,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('#story [data-act
 /* ================= the plan, told as a story ================= */
 const DIRH={N:'מצפון',NE:'מצפון־מזרח',E:'ממזרח',SE:'מדרום־מזרח',S:'מדרום',SW:'מדרום־מערב',W:'ממערב',NW:'מצפון־מערב'};
 const TTL={'קו בתים':'רצועה נקייה לאורך הבתים','פינוי עשבייה':'פינוי עשבייה יבשה','דילול':'דילול היער הצמוד','דרך היקפית':'דרך היקפית','מים':'ברזי כיבוי בהיקף'};
-const BG={'קו בתים':'a_strip2','פינוי עשבייה':'a_grass','דילול':'a_thin2','דרך היקפית':'a_road2','מים':'a_water'};
+const BG={'קו בתים':'a_strip2','פינוי עשבייה':'a_grass','דילול':'a_thin2','דרך היקפית':'a_road2','מים':'help1'};
 let doneKey='mf2n_done';let done=new Set(E.LS.json(doneKey,[]));
 const tierView=()=>S.demo?'full':E.tier()==='full'?'full':E.tier()==='basic'?'basic':'free';
 let mapURL='';function mapShot(){try{const c=document.createElement('canvas');S.reveal=1;E.render(c,false);const k=Math.min(1,1100/Math.max(c.width,c.height)),o=document.createElement('canvas');o.width=c.width*k;o.height=c.height*k;o.getContext('2d').drawImage(c,0,0,o.width,o.height);mapURL=o.toDataURL('image/jpeg',.82)}catch(_){mapURL=''}return mapURL}
@@ -94,7 +94,7 @@ function showMine(){E.loadPlan().then(ok=>{if(!ok){toast('לא נמצאה תוכ
 function srcRef(id){const SRC=window.YD.SRC,c=SRC.cites.find(q=>q.id===id);if(!c)return '';const d=SRC.docs.find(x=>x.id===c.doc)||{};return `<p class="srcb"><b>מקור: ${esc(d.short||'')}, סעיף ${esc(c.section)}</b> · ״${esc(c.quote)}״</p>`}
 function waterSlide(a,tv='full'){const w=a.water||{},wa=(a.actions||[]).find(x=>x.type==='מים')||{},ms=(a.milestones||[]).find(m=>/מים/.test(m.name))||{};
   const alt=tv==='full'?((ms.items||[]).find(t=>/רחבת כיבוי/.test(t))||''):'';
-  return `<div class="slide"><div class="bg top" style="background-image:url(${img('help1')});height:46%"></div><div class="reveal"><div class="k">רשת המים · קשב מיוחד</div>
+  return `<div class="slide"><div class="bg top" style="background-image:url(${img('sprinkler')});height:46%"></div><div class="reveal"><div class="k">רשת המים · קשב מיוחד</div>
    <h3>טבעת מים<br>על דרך הביטחון</h3>
    <p class="txt">הדרישה: טבעת מים עם ברזי כיבוי לאורך דרך הביטחון. ברוב היישובים זה החלק היקר ביותר בתוכנית, ולכן הוא נבדק לחוד.</p>
    <div class="list wl">${w.summary?`<div>מה רואים היום: ${esc(w.summary)}</div>`:''}${(w.gaps||[]).map(g=>`<div>מה חסר: ${esc(g)}</div>`).join('')}${(w.recommendations||[]).map(g=>`<div>${esc(g)}</div>`).join('')}${wa.cost?`<div>עלות משוערת: ${num(wa.cost)}</div>`:''}</div>

@@ -268,3 +268,14 @@ bdi.num{unicode-bidi:isolate;direction:ltr;white-space:nowrap}
 .slide .txt.big2{font-size:17.5px;color:var(--ink);max-width:none}.slide .txt.big2 b{color:var(--flare)}
 .slide .fine2{font-size:12.5px;color:var(--ink3);margin-top:4px}
 .list.svl div{font-size:15px;padding:7px 0}
+/* life layer */
+.lsun{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--sx) var(--sy),rgba(255,214,150,.55),rgba(255,180,90,.18) 22%,transparent 48%);mix-blend-mode:screen;opacity:.35;animation:breathe 9s ease-in-out infinite alternate;will-change:opacity}
+@keyframes breathe{0%{opacity:.18;transform:translate(0,0)}100%{opacity:.55;transform:translate(-1.2%,.8%)}}
+.lsway{position:absolute;inset:0;pointer-events:none;background:inherit;background-size:inherit;background-position:inherit;-webkit-mask-image:linear-gradient(180deg,#000 0,#000 calc(var(--m) - 12%),transparent var(--m));mask-image:linear-gradient(180deg,#000 0,#000 calc(var(--m) - 12%),transparent var(--m));transform-origin:50% var(--m);animation:sway 4.8s ease-in-out infinite alternate;will-change:transform}
+.lsway.b{-webkit-mask-image:linear-gradient(180deg,transparent var(--m),#000 calc(var(--m) + 10%));mask-image:linear-gradient(180deg,transparent var(--m),#000 calc(var(--m) + 10%));transform-origin:50% 100%;animation-duration:3.6s}
+@keyframes sway{0%{transform:skewX(-.35deg)}100%{transform:skewX(.45deg) translateX(1px)}}
+.lifecv{display:block}
+.lflick{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 60% 40% at var(--fx) var(--fy),rgba(255,120,30,.5),rgba(255,90,20,.15) 45%,transparent 70%);mix-blend-mode:screen;animation:flick 2.3s steps(1,end) infinite;will-change:opacity}
+@keyframes flick{0%{opacity:.55}11%{opacity:.8}19%{opacity:.6}33%{opacity:.9}47%{opacity:.65}58%{opacity:.85}71%{opacity:.55}84%{opacity:.75}}
+.lsmoke{position:absolute;width:46%;aspect-ratio:1;pointer-events:none;background:var(--smk) center/contain no-repeat;opacity:0;animation:smk 16s linear infinite;will-change:transform,opacity}
+@keyframes smk{0%{opacity:0;transform:translate(0,0) scale(.8)}20%{opacity:.75}80%{opacity:.5}100%{opacity:0;transform:translate(38%,-22%) scale(1.9)}}
