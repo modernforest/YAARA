@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Modern Forest – סרטים 1 ו־2</title>
+<meta name="claude:search" content="A dark video player page for two short vertical films in fifteen languages. Pick a language from a row of chips and watch both films side by side or one under the other. Like a screening room or a review reel.">
+<style>
+:root{color-scheme:dark;--bg:#0d1510;--ink:#f3ede2;--mut:#a9b3a6;--acc:#ff8a2a;--line:#2a3a2e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+header{padding:20px 16px 8px;max-width:1240px;margin:auto}
+h1{font-size:clamp(26px,6vw,40px);line-height:1.1;margin:0 0 6px}
+header p{margin:0;color:var(--mut);font-size:15px}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:12px 16px;max-width:1240px;margin:auto;position:sticky;top:0;background:var(--bg);z-index:2;border-bottom:1px solid var(--line)}
+nav button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:#16231a;color:var(--ink);cursor:pointer}
+nav button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#1a0d00;font-weight:700}
+nav button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;padding:16px;max-width:1240px;margin:auto}
+figure{margin:0}
+figcaption{font-weight:700;margin-bottom:8px;font-size:17px}
+figcaption span{color:var(--mut);font-weight:400;font-size:14px;margin-inline-start:8px}
+video{width:100%;max-height:82vh;aspect-ratio:9/16;background:#000;border-radius:12px;display:block;margin-inline:auto}
+footer{max-width:1240px;margin:auto;padding:8px 16px 28px;color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<h1>סרטים 1 ו־2 – כל השפות</h1>
+<p>בוחרים שפה ומקבלים את שני הסרטים. עברית: גרסת יערה, גרסת החברה והגרסה הקצרה לאפליקציה.</p>
+</header>
+<nav id="langs"></nav>
+<main id="films"></main>
+<footer>מחירים: ₪ בעברית, € בגרסאות האירופיות, $ בשאר. שורת "מבצעת גם את העבודות" – רק בעברית וברוסית.</footer>
+<script>
+{
+const L=[['he','עברית'],['en','English'],['es','Español'],['pt','Português'],['fr','Français'],['it','Italiano'],['de','Deutsch'],['el','Ελληνικά'],['hr','Hrvatski'],['tr','Türkçe'],['ru','Русский'],['ar','العربية'],['ka','ქართული'],['ja','日本語'],['ko','한국어']];
+const files=l=>l==='he'?[['סרט 1 – יערה','he_f1.mp4'],['סרט 2 – החברה','he_f2.mp4'],['סרט 1 – קצר לאפליקציה','he_f1_app.mp4']]:[['סרט 1 – יערה',`f1_${l}.mp4`],['סרט 2 – החברה',`f2_${l}.mp4`]];
+const nav=document.getElementById('langs'),main=document.getElementById('films');
+nav.innerHTML=L.map(([c,n])=>`<button data-l="${c}" lang="${c}">${n}</button>`).join('');
+const show=l=>{
+  if(!L.some(x=>x[0]===l))l='he';
+  for(const b of nav.children)b.setAttribute('aria-pressed',b.dataset.l===l);
+  main.innerHTML=files(l).map(([t,f])=>`<figure><figcaption>${t}<span>${L.find(x=>x[0]===l)[1]}</span></figcaption><video controls playsinline preload="metadata" src="films/${f}"></video></figure>`).join('');
+};
+nav.addEventListener('click',e=>{const b=e.target.closest('button');if(b){location.hash=b.dataset.l}});
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+show(location.hash.slice(1));
+}
+</script>
+</body>
+</html>
