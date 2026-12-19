@@ -123,7 +123,7 @@ async function run(){U.embers&&U.embers(false);const L=document.createElement('d
   L.innerHTML=`<div class="radar"><img src="img/yaara.webp" alt=""></div><h2>Modern Forest עובדת על ${esc(S.town||'היישוב שלכם')}</h2><div class="bsteps">${ST.map(t=>`<div><i></i>${t}</div>`).join('')}</div><p class="note" style="margin-top:20px;color:#9C8A7C">זה לוקח בדרך כלל דקה עד שתיים. אפשר להשאיר את המסך פתוח.</p>`;
   document.body.appendChild(L);const ds=$$('.bsteps div',L);let k=0;const tick=()=>{ds.forEach((d,j)=>{d.className=j<k?'ok':j===k?'on':''})};tick();const tm=setInterval(()=>{if(k<2){k++;tick()}},9000);
   try{const r=await E.analyze(n=>{k=Math.max(k,n);tick()});if(r==='project'||r==='multi'){clearInterval(tm);L.remove();U.embers&&U.embers(true);V3A.end(r,run);return}k=3;tick();await new Promise(r=>setTimeout(r,700));k=4;tick();clearInterval(tm);
-    S.demo=false;await E.savePlan();E.LS.put('mf2_lastmeta',{town:S.town,date:S.date,score:E.score()});U.vib([12,60,12,60,30]);L.remove();U.embers&&U.embers(true);U.go(r==='edit'?'/plan/edit':'/plan',false)}
+    S.demo=false;await E.savePlan();E.LS.put('mf2_lastmeta',{town:S.town,date:S.date,score:E.score()});U.vib([12,60,12,60,30]);L.remove();U.embers&&U.embers(true);const gp=()=>{U.go(r==='edit'?'/plan/edit':'/plan',false);if(r!=='edit'&&window.V3A&&E.tier()!=='full'&&(V3A.kind()==='one'||V3A.kind()==='two'))setTimeout(()=>U.buy&&U.buy(),400)};(r!=='edit'&&window.V3A&&V3A.ready&&(V3A.kind()==='one'||V3A.kind()==='two'))?V3A.ready(gp):gp()}
   catch(e){clearInterval(tm);L.remove();U.embers&&U.embers(true);const er=$('#gErr');if(er)er.textContent=E.errMsg(e);U.vib([40,60,40])}}
 
 /* ---------- demo ---------- */

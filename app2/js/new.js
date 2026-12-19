@@ -237,7 +237,7 @@ async function run(from){const ST=['קוראים את התצלום ואת קנה
   document.body.appendChild(L);const ds=$$('.bst div',L);let k=0;const tick=()=>ds.forEach((d,j)=>{d.className=j<k?'ok':j===k?'on':''});tick();const tm=setInterval(()=>{if(k<2){k++;tick()}},9000);
   try{const r=await E.analyze(n=>{k=Math.max(k,n);tick()});if(r==='project'||r==='multi'){clearInterval(tm);L.remove();V3A.end(r,()=>run(from));return}k=3;tick();await new Promise(r=>setTimeout(r,700));k=4;tick();clearInterval(tm);
     S.demo=false;await E.savePlan();E.LS.put('mf2_lastmeta',{town:S.town,date:S.date,score:E.score()});vib([12,60,12,60,30]);L.remove();closeScenes();mineChapter();
-    if(r==='edit')editScene();else{done=new Set(E.LS.json(doneKey='mf2n_done_mine',[]));plan()}}
+    if(r==='edit')editScene();else{done=new Set(E.LS.json(doneKey='mf2n_done_mine',[]));const go=()=>{plan();if(window.V3A&&E.tier()!=='full'&&(V3A.kind()==='one'||V3A.kind()==='two'))setTimeout(order,350)};(window.V3A&&V3A.ready&&(V3A.kind()==='one'||V3A.kind()==='two'))?V3A.ready(go):go()}}
   catch(e){clearInterval(tm);L.remove();const er=from&&q('#gErr',from);if(er)er.textContent=E.errMsg(e);else toast(E.errMsg(e));vib([40,60,40])}}
 function editScene(){S.edge=S.edge||[];const o=scene(`<div class="k">עוד צעד קטן</div><h2 style="font-size:44px">סמנו את<br>קו הבתים</h2><p class="txt">געו לאורך הבתים החיצוניים, מסביב ליישוב. לפחות שלוש נקודות.</p>
    <div class="stage2"><canvas id="cv" aria-label="התצלום. געו לאורך קו הבתים"></canvas></div><div class="two"><button class="cta ghost" id="eU">ביטול נקודה</button><button class="cta" id="eOk">סיימתי</button></div>`,{bgURL:photoURL(),label:'קו הבתים',cls:'mine'});

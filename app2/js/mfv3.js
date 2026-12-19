@@ -10,7 +10,7 @@ const EUR=['es','pt','el','it','de','fr','hr'].includes(VAR);
 const SYL=VAR!=='he';
 const RTL=T.dir==='rtl';
 const PR=SYL?{one:15,two:21,big:30,lx:2,l1:4,l2:3}:{one:49,two:69,big:99,lx:8,l1:15,l2:10};
-const LIM=SYL?{one:1000,big:3000,two:2000}:{one:1000,big:3000,two:2000};
+const LIM={one:250,two:600,dist:400,tol:1.1};/* over the limit: the report goes to the founder first */
 const fp=n=>VAR==='he'?'₪'+n:EUR?(String(n).replace('.',',')+' €'):('$'+n);
 const MAIL='modernforest.global@gmail.com';
 const LEAD=String(window.MF_LEAD||'https://mf-lead.modanyshay.workers.dev').replace(/\/+$/,'');
@@ -57,13 +57,13 @@ function choiceEl(onDone,inGate){const w=mk('div','v3 v3-ch'+(inGate?' ingate':'
   const s0=()=>{w.innerHTML='';w.appendChild(mk('h2','',esc(t('ch_h'))));w.appendChild(mk('p','v3-s',esc(t('ch_s'))));const g=mk('div','v3-opts');w.appendChild(g);
     [['one','🏠',t('o_one_s')],['two','🏡',t('o_two_s')],['project','🌲',t('o_proj_s')],['letter','✉️',t('o_let_s')]].forEach(([k,ic,sub])=>{
       const b=mk('button','v3-opt'+(k==='project'?' proj':''));b.type='button';b.dataset.k=k;
-      b.innerHTML=`<span class="v3-ic">${ic}</span><span class="v3-on">${esc(kname(k))}</span><span class="v3-os">${esc(sub)}</span>${PLAY()&&k!=='project'?'':`<span class="v3-op">${esc(kprice(k))}</span>`}`;
+      b.innerHTML=`<span class="v3-ic">${ic}</span><span class="v3-on">${esc(kname(k))}</span><span class="v3-os">${esc(sub)}</span>/* no prices before 'download the report' */`;
       b.onclick=()=>{save({kind:k,at:Date.now(),big:false,qd:0,sent:0});onDone&&onDone(k)};g.appendChild(b)})};
   s0();w.restart=s0;return w}
 /* contact details: asked only at the end, right before the report is prepared and payment is requested */
 function contactOk(k){const c=st().c||{};if(!c.name||!okTel(c.tel)||!okMail(c.mail))return false;if((k==='one'||k==='two')&&!c.addr)return false;if(k==='two'&&(!c.n2||!c.a2))return false;return true}
 function contactEl(k,onDone,onBack){const w=mk('div','v3 v3-ch v3-con');w.dir=RTL?'rtl':'ltr';const c=st().c||{};
-  w.appendChild(mk('div','v3-pick',`<b>${esc(kname(k))}</b>${PLAY()&&k!=='project'?'':' · '+esc(kprice(k,st().big))}`));
+  w.appendChild(mk('div','v3-pick',`<b>${esc(kname(k))}</b>`));
   w.appendChild(mk('h2','',esc(t('c_h'))));w.appendChild(mk('p','v3-s',esc(t('c_s'))));
   const fs=[['name','c_name','text','name',1],['tel','c_tel','tel','tel',1],['mail','c_mail','email','email',1],['addr','c_addr','text','street-address',k==='one'||k==='two']];
   if(k==='two')fs.push(['n2','c_n2','text','off',1],['a2','c_a2','text','off',1]);
@@ -77,7 +77,7 @@ function contactEl(k,onDone,onBack){const w=mk('div','v3 v3-ch v3-con');w.dir=RT
     onDone&&onDone()};
   return w}
 /* ask for details if missing, tell Modern Forest once per choice, then continue */
-function askContact(k,then){const done=()=>{const s=st();if(s.sent!==k){save({sent:k});const fields=Object.assign({[t('ch_h')]:kname(k)+(PLAY()?'':' · '+kprice(k,s.big))},contactFields());send({kind:'choice',subject:kname(k)+' – '+((s.c||{}).name||''),fields})}then&&then()};
+function askContact(k,then){const done=()=>{const s=st();if(s.sent!==k){save({sent:k});const fields=Object.assign({[t('ch_h')]:kname(k)},contactFields());send({kind:'choice',subject:kname(k)+' – '+((s.c||{}).name||''),fields})}then&&then()};
   if(contactOk(k))return done();const o=sheet('v3-cons');xbtn(o);o.body.appendChild(contactEl(k,()=>{o.close();done()},()=>o.close()))}
 function prefill(){const c=st().c||{};const set=(id,v)=>{const e=$(id);if(e&&!e.value&&v)e.value=v};
   set('pwMail',c.mail);set('lName',c.name);set('lTel',c.tel);set('lMail',c.mail);set('lAddr',c.addr);set('cName',c.name);set('cTel',c.tel)}
@@ -125,8 +125,8 @@ function buildZone(Z,W,H,mpp){const cm=document.createElement('canvas');cm.width
   Z.mask=cm;Z.grey=gr;Z.mdata=x.getImageData(0,0,W,H).data;return Z}
 function inZone(Z,nx,ny,W,H){if(!Z||!Z.mdata)return true;const px=Math.max(0,Math.min(W-1,Math.round(nx*W))),py=Math.max(0,Math.min(H-1,Math.round(ny*H)));return Z.mdata[(py*W+px)*4+3]>40}
 function evalZone(kind,Z){const A=Z.A;let tier='ok',msg='';
-  if(kind==='two'){const far=Z.houses.length>1&&Z.hd>400;if(far){tier='proj';msg=t('r_far')}else if(A>LIM.two*1.1){tier='proj';msg=t('r_two_big')}}
-  else{if(A<=LIM.one*1.1)tier='ok';else if(A<=LIM.big)tier='big';else{tier='proj';msg=t('r_proj')}}
+  if(kind==='two'){if((Z.houses.length>1&&Z.hd>LIM.dist)||A>LIM.two*LIM.tol)tier='over'}
+  else if(A>LIM.one*LIM.tol)tier='over'
   Z.tier=tier;Z.msg=msg;return Z}
 /* interactive marking; img = canvas or image, W,H image px, mpp metres per px; resolves with zone or null */
 function markPlot(img,W,H,mpp,kind){return new Promise(done=>{const o=sheet('v3-plot');const B=o.body;
@@ -152,13 +152,11 @@ function markPlot(img,W,H,mpp,kind){return new Promise(done=>{const o=sheet('v3-
     const c=cen();const Z={poly:P.slice(),houses:Hs.slice(),danger:dn,cen:c,A,margin:Math.max(5,Math.min(25,Math.round(Math.sqrt(A)*.2))),stripW:Math.max(5,Math.min(80,Math.round(minE))),hd:Hs.length>1?dst(Hs[0],Hs[1])*mpp:0};
     if(dn){const L=dst(c,dn)*mpp;Z.stripLen=Math.min(250,L+15);Z.dangerM=Math.round(L)}
     evalZone(kind,Z);buildZone(Z,W,H,mpp);result(Z)};
-  const result=Z=>{row.innerHTML='';ttl.textContent=Z.tier==='proj'?'⚠️':(Z.tier==='big'?t('r_big'):t('r_ok',{k:kname(kind)}));sub.textContent='';
+  const result=Z=>{row.innerHTML='';ttl.textContent=Z.tier==='over'?kname(kind):t('r_ok',{k:kname(kind)});sub.textContent='';
     x.drawImage(img,0,0,cv.width,cv.height);x.drawImage(Z.grey,0,0,cv.width,cv.height);
     info.innerHTML='';info.appendChild(mk('b','',esc(t('ar_t')+': '+areaText(Z.A))));
-    if(Z.tier==='proj'){info.appendChild(mk('p','v3-warn',esc(Z.msg)))}
-    else{info.appendChild(mk('p','',esc(t('ar_zone',{m:Z.margin,r:250}))));const price=Z.tier==='big'?fp(PR.big):kprice(kind);
-      if(!PLAY()){info.appendChild(mk('div','v3-price',`${esc(Z.tier==='big'?t('r_big_s'):kname(kind))} · <b>${esc(price)}</b>`));const vl=valueLine(price);vl&&info.appendChild(vl)}}
-    if(Z.tier==='proj'){bt(t('r_toproj'),'fire',()=>{save({kind:'project'});o.close();done({toProject:1})})}else bt(t('r_go'),'fire',()=>{save({big:Z.tier==='big',plot:{A:Math.round(Z.A),m:Z.margin,hd:Math.round(Z.hd)}});o.close();done(Z)});
+    info.appendChild(mk('p','',esc(t('ar_zone',{m:Z.margin,r:250}))));/* no price here: it comes only after 'download the report' */
+    bt(t('r_go'),'fire',()=>{save({big:false,over:Z.tier==='over',plot:{A:Math.round(Z.A),m:Z.margin,hd:Math.round(Z.hd)}});o.close();done(Z)});
     bt(t('pl_redo'),'sec',()=>{P.length=0;Hs.length=0;D=null;step=1;draw();ui()})};
   draw();ui()})}
 window.MFV3_markPlot=markPlot;

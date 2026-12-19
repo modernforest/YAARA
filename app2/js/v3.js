@@ -10,7 +10,8 @@ const kind=()=>st().kind||'';
 const zoneOk=()=>!!(S.v3&&S.v3.img===S.img&&S.v3.grey);
 const toast=m=>{try{(U.toast||(window.NEWAPP&&NEWAPP.toast)||(()=>{}))(m)}catch(_){}};
 const A=window.V3A={};
-A.kind=kind;A.free=()=>kind()==='project';A.letterOnly=()=>kind()==='letter';A.needChoice=()=>!kind()||kind()==='letter';
+const over=()=>(kind()==='one'||kind()==='two')&&!!st().over&&zoneOk();A.over=over;
+A.kind=kind;A.free=()=>kind()==='project'||over();A.letterOnly=()=>kind()==='letter';A.needChoice=()=>!kind()||kind()==='letter';
 
 /* ---------- 1. first choice ---------- */
 function toLetters(){if(OLD)U.go('/letters');else if(window.NEWAPP)NEWAPP.letters()}
@@ -21,9 +22,10 @@ A.choiceView=()=>{const app=$('#app');app.innerHTML='<section class="view nonav 
 
 /* chip: the chosen type, price, value line, change */
 function chip(noVal){const s=st();if(!s.kind)return null;const c=mk('div','v3 v3-chip');c.dir='rtl';
-  c.innerHTML=`<span><b>${esc(kname(s.kind))}</b>${PLAY()&&s.kind!=='project'?'':' · '+esc(kprice(s.kind,s.big))}</span>`;
+  /* the price shows only on the price screen (after 'download the report') */
+  c.innerHTML=`<span><b>${esc(kname(s.kind))}</b>${PLAY()||!noVal||s.kind==='project'?'':' · '+esc(kprice(s.kind,s.big))}</span>`;
   const b=mk('button','v3-lnk',esc(t('chg')));b.type='button';b.onclick=()=>{save({kind:null});refresh();A.choose(k=>{if(OLD)U.go('/new');else NEWAPP.newPlan()})};c.appendChild(b);
-  if(!noVal&&(s.kind==='one'||s.kind==='two')){const vl=valueLine(kprice(s.kind,s.big));vl&&c.appendChild(vl)}return c}
+  return c}
 function pickCard(){const c=mk('button','v3 v3-pickc');c.type='button';c.dir='rtl';c.innerHTML=`<b>${esc(t('ch_h'))}</b><span>${esc([t('o_one'),t('o_two'),t('o_proj'),t('o_let')].join(' · '))}</span>`;
   c.onclick=()=>A.choose(k=>{if(OLD)U.go('/new');else NEWAPP.newPlan()});return c}
 
@@ -40,11 +42,17 @@ A.result=j=>{const k=kind(),Z=S.v3;if(!(k==='one'||k==='two')||!zoneOk())return 
   if(Array.isArray(j.actions))j.actions=j.actions.filter(a=>a==null||a.x==null||a.y==null||M.inZone(Z,+a.x,+a.y,S.W,S.H));return ''};
 
 /* ---------- 3. project: the analysis goes only to Modern Forest ---------- */
-A.project=async(P,imgs)=>{if(kind()!=='project')return false;const s=st(),list=[];for(const b of (imgs||[]).slice(0,6)){const x=await blobB64(b);if(x)list.push(x)}
-  const subj=t('o_proj')+' – '+((s.c||{}).name||'')+' – '+(S.town||'');const fields=Object.assign({[t('ch_h')]:t('o_proj'),'יישוב':S.town||''},contactFields());
-  const ok=await send({kind:'project',subject:subj,fields,prompt:String(P),images:list});A._pj={ok,subj,fields};return true};
+A.project=async(P,imgs)=>{const rv=over();if(kind()!=='project'&&!rv)return false;const s=st(),list=[];for(const b of (imgs||[]).slice(0,6)){const x=await blobB64(b);if(x)list.push(x)}
+  const nm=rv?t('rv_subj'):t('o_proj');const subj=nm+' – '+((s.c||{}).name||'')+' – '+(S.town||'');const fields=Object.assign({[t('ch_h')]:rv?kname(kind()):t('o_proj'),'יישוב':S.town||''},rv?{[t('ar_t')]:(s.plot&&s.plot.A||'')+' '+t('u_m2')}:{},contactFields());
+  const ok=await send({kind:rv?'review':'project',subject:subj,fields,prompt:String(P),images:list});A._pj={ok,subj,fields,rv};return true};
 const goHome=()=>{if(OLD)U.go('/home');else if(window.NEWAPP)NEWAPP.closeScenes()};
-A.end=(r,retry)=>{if(r==='project'){const p=A._pj||{};const o=M.projectScreen(p.ok,p.subj,p.fields);const hb=o&&o.body.querySelector(':scope > .v3-btn:last-child');if(hb)hb.addEventListener('click',goHome);return}
+/* report ready: nothing (no price, no message) until 'download the report' */
+A.ready=(onDl)=>{const o=sheet('v3-prj v3-rdy');const B=o.body;B.appendChild(mk('div','v3-done',`<div class="v3-ok">✓</div><h2>${esc(t('rdy_h'))}</h2>`));
+  const b=mk('button','v3-btn fire','📄 '+esc(t('rdy_b')));b.type='button';b.id='v3Dl';b.onclick=()=>{o.close();onDl&&onDl()};B.appendChild(b);return o};
+function reviewScreen(p){const o=sheet('v3-prj');const B=o.body;B.appendChild(mk('div','v3-done',`<div class="v3-ok">✓</div><h2>${esc(t('rv_h'))}</h2><p class="v3-big">${esc(t('rv_msg'))}</p>`));
+  if(!p.ok)B.appendChild(failBox(p.subj,p.fields));const b=mk('button','v3-btn',esc(t('home')));b.type='button';b.onclick=()=>{o.close();goHome()};B.appendChild(b);return o}
+A.end=(r,retry)=>{if(r==='project'&&(A._pj||{}).rv){const p=A._pj;A.ready(()=>reviewScreen(p));return}
+  if(r==='project'){const p=A._pj||{};const o=M.projectScreen(p.ok,p.subj,p.fields);const hb=o&&o.body.querySelector(':scope > .v3-btn:last-child');if(hb)hb.addEventListener('click',goHome);return}
   const o=sheet('v3-prj');const B=o.body;B.appendChild(mk('div','v3-done',`<div class="v3-ok warn">!</div><h2>${esc(t('r_multi'))}</h2>`));const row=mk('div','v3-row');
   const a=mk('button','v3-btn fire',esc(t('r_toproj')));a.type='button';a.onclick=()=>{save({kind:'project'});o.close();refresh();retry&&retry()};
   const b=mk('button','v3-btn sec',esc(t('pl_redo')));b.type='button';b.onclick=()=>{S.v3=null;o.close();A.pre(()=>retry&&retry())};row.appendChild(a);row.appendChild(b);B.appendChild(row)};
@@ -78,7 +86,8 @@ function payLetter(full,paid,btn){const price=fp(full?PR.lx:(paid===0?PR.l1:PR.l
     const want=(await E.codeFor(mail,'L'+(paid+1))).replace('-','');if(c!==want){msg.textContent=t('l_bad');return}LS.set('mfv3_lp',paid+1);o.close();setTimeout(()=>{const g=document.getElementById('lGo');g&&g.click()},60)}}
 function letUI(){const host=$('.lgrid')||$('.scene .ltiles');if(!host)return;const want=kind()==='letter'?'only':hasFull()?'inc':'';const old=$('#v3Let');if(old&&old.dataset.m===want)return;old&&old.remove();if(!want)return;
   const box=mk('div','v3 v3-letinfo');box.id='v3Let';box.dataset.m=want;box.dir='rtl';
-  box.innerHTML=want==='only'?`<b>✉️ ${esc(t('l_only_h'))}</b><span>${esc(PLAY()?'':t('l_only_p',{p1:fp(PR.l1),p2:fp(PR.l2)}))}</span>`:`<span>${esc(PLAY()?'':t('l_inc',{p:fp(PR.lx)}))}</span>`;
+  /* no prices here: the letter price shows only when the letter is ordered */
+  box.innerHTML=want==='only'?`<b>✉️ ${esc(t('l_only_h'))}</b><span>${esc(t('l_only_np'))}</span>`:`<span>${esc(t('l_inc_np'))}</span>`;
   host.insertAdjacentElement('beforebegin',box)}
 function letFormUI(){const m=document.getElementById('lMore');if(!m||m.__v3||kind()!=='letter')return;m.__v3=1;m.placeholder=t('l_desc');const l=m.closest('label');if(!l)return;
   const sp=l.querySelector('span');if(sp)sp.textContent=t('l_desc')+' *';else if(l.firstChild&&l.firstChild.nodeType===3)l.firstChild.textContent=t('l_desc')+' *'}
