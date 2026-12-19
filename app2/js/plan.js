@@ -8,7 +8,7 @@ const PLAY=()=>E.LS.get('mf_play')==='1';
 U.route('home',()=>{
   $('#app').innerHTML=`<section class="view"><header class="bar"><div class="grow">${U.logo(48)}</div><button class="ib" id="hTheme" aria-label="${U.theme()==='day'?'מצב לילה':'מצב יום'}">${i(U.theme()==='day'?'moon':'sun')}</button><button class="ib" id="hAbout" aria-label="על המייסד">${i('user')}</button></header>
    <div class="hero"><img src="img/yaara.webp" alt="" fetchpriority="high" decoding="async"><div class="cap"><span class="kick"><i></i>יערה · נציגת <bdi>Modern Forest</bdi></span><h1 class="disp grad">מכינה אתכם<br>לפני שהאש מגיעה</h1><p>תצלום אוויר של היישוב, ותוך דקות: איפה חיץ, איפה דרך, איפה ברז – לפי סדר עדיפות, עם המקור הרשמי מתחת לכל המלצה.</p></div></div>
-   <div class="cta"><a class="btn fire" href="#/new">${i('plus')}תוכנית ליישוב שלי</a><button class="btn ghost" id="hPlay" aria-label="צפייה בסרט הפתיחה">${i('play')}</button></div>
+   <div class="cta"><a class="btn fire" href="#/new">${i('plus')}תוכנית ליישוב שלי</a><button class="btn ghost" id="hPlay" aria-label="צפייה באיך הכל התחיל">${i('play')}</button></div>
    <div id="hLast"></div>
    <h2 class="sec">היום</h2>${U.todayCard()}
    <h2 class="sec">הכלים <a href="#/more">הכול</a></h2>
@@ -166,7 +166,7 @@ U.route('plan',({parts})=>{
   return{tab:'new',title:'תוכנית'}});
 
 function lockedPart(){return `<div class="lockwrap"><div class="ghost" aria-hidden="true"><div class="steps">${[1,2,3].map(n=>`<div class="st"><span class="n">${n}</span><div class="act"><div class="sk" style="height:16px;width:70%"></div><div class="sk" style="height:12px;margin-top:10px"></div><div class="sk" style="height:12px;margin-top:6px;width:85%"></div></div></div>`).join('')}</div></div></div>
-  <div class="paywall"><h3>מה עושים, איפה, ובאיזה סדר</h3><p>תקציר <bdi>${esc(PR.basic)}</bdi> · דוח מלא <bdi>${esc(PR.full)}</bdi>. תשלום חד־פעמי.</p><ul><li>כל פעולה על המפה, עם רוחב, אורך ועלות</li><li>מתחת לכל המלצה: המסמך, הסעיף והשורה הרשמית</li><li>אבני דרך לפי סיכון ותקציב: קודם חיץ, אחר כך מים</li><li>מכתבים מוכנים לרשויות ודוח PDF</li></ul><button class="btn fire wide mt" data-buy>${i('star')}לבחירת רמה</button></div>`}
+  <div class="paywall"><h3>מה עושים, איפה, ובאיזה סדר</h3><p>תקציר <bdi>${esc(PR.basic)}</bdi> · דוח מלא <bdi>${esc(PR.full)}</bdi>. תשלום חד־פעמי לדו״ח.</p><ul><li>כל פעולה על המפה, עם רוחב, אורך ועלות</li><li>מתחת לכל המלצה: המסמך, הסעיף והשורה הרשמית</li><li>אבני דרך לפי סיכון ותקציב: קודם חיץ, אחר כך מים</li><li>מכתבים מוכנים לרשויות ודוח PDF</li></ul><button class="btn fire wide mt" data-buy>${i('star')}לבחירת רמה</button></div>`}
 
 function fullPart(a,acts,T){const PR={'חובה':'','חשוב':'y','משלים':'g'};const ms=(a.milestones||[]);const cons=E.cons(),rf=E.riskFactors(),wi=E.waterIssues();
   const msF=T==='full'?ms:ms.map(m=>({...m,items:(m.items||[]).filter(x=>!isPad(x))}));

@@ -12,7 +12,7 @@ const img=n=>`img/sc/${n}.webp`;
 const PLAY=()=>E.LS.get('mf_play')==='1';
 let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2600)};
 
-const FILMS=[['media/intro_he.mp4','img/poster_intro_he.webp','סרט הפתיחה','1:40'],['media/film_yaara_he.mp4','img/poster_film_yaara_he.webp','הסרט של יערה','1:11'],['media/film_friend_he.mp4','img/poster_film_friend_he.webp','סרט החברה','1:12']];
+const FILMS=[['media/intro_he_v2.mp4','img/poster_intro_he.webp','איך הכל התחיל','1:40'],['media/film_yaara_he.mp4','img/poster_film_yaara_he.webp','הסרט של יערה','1:11'],['media/film_friend_he.mp4','img/poster_film_friend_he.webp','סרט החברה','1:12']];
 
 /* ================= generic full-screen story ================= */
 function story(slides,{auto=[],onClose,label='סיפור'}={}){const st=$('#story');st.hidden=false;st.setAttribute('role','dialog');st.setAttribute('aria-label',label);
@@ -37,7 +37,7 @@ function opening(){const sp=C.splash;
     `<div class="slide"><div class="bg" style="background-image:url(img/poster_film_yaara_he.webp);filter:blur(6px) brightness(.45)"></div><div class="reveal"><div class="k">איך זה עובד</div><h2>מתצלום אוויר<br>לתוכנית עבודה</h2>
       <div class="steps3"><div><i>1</i><span><b>מעלים תצלום של היישוב</b>מסמנים קנה מידה ישירות על התצלום</span></div><div><i>2</i><span><b>יערה סורקת את השטח</b>רצועות החיץ, הברזים והפעולות</span></div><div><i>3</i><span><b>עובדים לפי סדר</b>מה קודם, כמה עולה, ומה המקור הרשמי לכל המלצה</span></div></div></div></div>`,
     `<div class="slide"><div class="bg" style="background-image:url(img/poster_intro_he.webp)"></div><div class="reveal"><h2>בואו נראה<br>איך זה נראה</h2><p>תוכנית לדוגמה של יישוב גובל יער. בלי הרשמה.</p>
-      <button class="cta" data-act="plan">לתוכנית לדוגמה</button><button class="cta ghost" data-act="film">▶ סרט הפתיחה · <bdi class="num">1:40</bdi></button></div></div>`
+      <button class="cta" data-act="plan">לתוכנית לדוגמה</button><button class="cta ghost" data-act="film">▶ איך הכל התחיל · <bdi class="num">1:40</bdi></button></div></div>`
   ],{auto:[5500,6500,8000,0],label:'פתיחה',onClose:()=>E.LS.set('mf2n_seen','1')})}
 document.addEventListener('click',e=>{const b=e.target.closest('#story [data-act]');if(!b)return;const a=b.dataset.act;
   if(a==='plan'){$('#story').hidden=true;showDemo()}else if(a==='film')film(0);else if(a==='order')order();else if(a==='close'){$('#skip').click()}else if(a==='pdf')UI.pdf(b);else if(a==='letters'){$('#skip').click();letters()}else if(a==='new'){$('#skip').click();newPlan()}else if(a==='redeem'){$('#skip').click();redeem()}});
@@ -45,7 +45,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('#story [data-act
 /* ================= the plan, told as a story ================= */
 const DIRH={N:'מצפון',NE:'מצפון־מזרח',E:'ממזרח',SE:'מדרום־מזרח',S:'מדרום',SW:'מדרום־מערב',W:'ממערב',NW:'מצפון־מערב'};
 const TTL={'קו בתים':'רצועה נקייה לאורך הבתים','פינוי עשבייה':'פינוי עשבייה יבשה','דילול':'דילול היער הצמוד','דרך היקפית':'דרך היקפית','מים':'ברזי כיבוי בהיקף'};
-const BG={'קו בתים':'a_strip','פינוי עשבייה':'a_grass','דילול':'a_thin','דרך היקפית':'a_road','מים':'a_water'};
+const BG={'קו בתים':'a_strip2','פינוי עשבייה':'a_grass','דילול':'a_thin2','דרך היקפית':'a_road2','מים':'a_water'};
 let doneKey='mf2n_done';let done=new Set(E.LS.json(doneKey,[]));
 const tierView=()=>S.demo?'full':E.tier()==='full'?'full':E.tier()==='basic'?'basic':'free';
 let mapURL='';function mapShot(){try{const c=document.createElement('canvas');S.reveal=1;E.render(c,false);const k=Math.min(1,1100/Math.max(c.width,c.height)),o=document.createElement('canvas');o.width=c.width*k;o.height=c.height*k;o.getContext('2d').drawImage(c,0,0,o.width,o.height);mapURL=o.toDataURL('image/jpeg',.82)}catch(_){mapURL=''}return mapURL}
@@ -72,11 +72,11 @@ function plan(startAt=0){const a=S.ai;if(!a){toast('רגע, טוען…');return
      <button class="cta" data-act="order">לבחירת הדוח · מ־<bdi class="num">${esc(P.P.basic)}</bdi></button><button class="cta ghost" data-act="redeem">כבר שילמתם? הזינו את הקוד</button></div></div>`]:[
    waterSlide(a,tv),
    `<div class="slide bare"><div class="reveal"><div class="k">הדמיה להמחשה</div><h3>החיץ לא עוצר את האש.<br>הוא מאט אותה.</h3>
-     <div class="ba"><div class="no" style="background-image:url(${img('p_danger')})"><span>בלי חיץ: האש מגיעה רציפה עד הבתים</span></div><div class="yes" style="background-image:url(${img('h_break')})"><span>עם חיץ: האש מאטה, ויש זמן להשתלט עליה</span></div></div>
+     <div class="ba"><div class="no" style="background-image:url(${img('sim_no')})"><span>בלי חיץ: האש מגיעה רציפה עד הבתים</span></div><div class="yes" style="background-image:url(${img('sim_yes')})"><span>עם חיץ: האש מאטה, ויש זמן להשתלט עליה</span></div></div>
      <p class="txt">ספוטים (גיצים) שנוחתים על קרקע נקייה – נכבים. ככה כוחות הכיבוי מגיעים לאש קטנה יותר.</p></div></div>`,
-   `<div class="slide"><div class="bg top" style="background-image:url(${img('h_plan')});height:44%"></div><div class="reveal"><div class="k">סדר הביצוע</div><h3>מהדחוף<br>לחשוב.</h3>
+   `<div class="slide"><div class="bg top" style="background-image:url(${img('h_plan2')});height:52%"></div><div class="reveal"><div class="k">סדר הביצוע</div><h3>מהדחוף<br>לחשוב.</h3>
      <div class="ms">${ms.map((m,i)=>`<div><i>${i+1}</i><b>${esc(String(m.name).replace(/^שלב \d+\s*–\s*/,''))}</b><small>${esc((m.items||[]).filter(t=>!/רחבת כיבוי/.test(t)).join(' · ').replace(/^(.{110}).+$/,'$1…'))}${/מים/.test(m.name)?' · טבעת על דרך הביטחון':''} · ${num(m.cost)} · ${esc(m.time)}</small></div>`).join('')}</div></div></div>`]),
-   `<div class="slide"><div class="bg top" style="background-image:url(${img('p_next')})"></div><div class="reveal"><div class="k">הצעד הבא</div><h3>עלות כוללת משוערת</h3>
+   `<div class="slide"><div class="bg top" style="background-image:url(${img('p_next2')})"></div><div class="reveal"><div class="k">הצעד הבא</div><h3>עלות כוללת משוערת</h3>
      <div class="anum" style="font-size:64px;margin-top:6px">${tv==='free'?'<span style="filter:blur(9px)">000,000–000,000 ₪</span>':num(a.totalCost)}</div><p class="prog2" id="prog2"></p>
      ${real?(tv==='full'?`<div class="two"><button class="cta" data-act="pdf">דוח PDF</button><button class="cta ghost" data-act="letters">מכתבים לרשויות</button></div>`:`<button class="cta" data-act="order">לתוכנית המלאה · <bdi class="num">${esc(P.P.full)}</bdi></button>`)
        :`<button class="cta" data-act="new">לתוכנית ליישוב שלכם</button><button class="cta ghost" data-act="pdf">דוח PDF לדוגמה</button>`}
@@ -94,29 +94,38 @@ function showMine(){E.loadPlan().then(ok=>{if(!ok){toast('לא נמצאה תוכ
 function srcRef(id){const SRC=window.YD.SRC,c=SRC.cites.find(q=>q.id===id);if(!c)return '';const d=SRC.docs.find(x=>x.id===c.doc)||{};return `<p class="srcb"><b>מקור: ${esc(d.short||'')}, סעיף ${esc(c.section)}</b> · ״${esc(c.quote)}״</p>`}
 function waterSlide(a,tv='full'){const w=a.water||{},wa=(a.actions||[]).find(x=>x.type==='מים')||{},ms=(a.milestones||[]).find(m=>/מים/.test(m.name))||{};
   const alt=tv==='full'?((ms.items||[]).find(t=>/רחבת כיבוי/.test(t))||''):'';
-  return `<div class="slide"><div class="bg top" style="background-image:url(${img('a_road')});height:40%"></div><div class="reveal"><div class="k">רשת המים · קשב מיוחד</div>
+  return `<div class="slide"><div class="bg top" style="background-image:url(${img('help1')});height:46%"></div><div class="reveal"><div class="k">רשת המים · קשב מיוחד</div>
    <h3>טבעת מים<br>על דרך הביטחון</h3>
    <p class="txt">הדרישה: טבעת מים עם ברזי כיבוי לאורך דרך הביטחון. ברוב היישובים זה החלק היקר ביותר בתוכנית, ולכן הוא נבדק לחוד.</p>
    <div class="list wl">${w.summary?`<div>מה רואים היום: ${esc(w.summary)}</div>`:''}${(w.gaps||[]).map(g=>`<div>מה חסר: ${esc(g)}</div>`).join('')}${(w.recommendations||[]).map(g=>`<div>${esc(g)}</div>`).join('')}${wa.cost?`<div>עלות משוערת: ${num(wa.cost)}</div>`:''}</div>
-   ${!alt&&tv!=='full'?`<div class="altbox"><b>אין תקציב לטבעת מלאה?</b><span>יש פתרון חלופי מקובל, בכפוף לאישור הרשות המוסמכת.</span><small>🔒 נפתח בדוח המלא</small></div>`:''}${alt?`<div class="altbox"><b>אין תקציב לטבעת מלאה?</b><span>${esc(alt.replace(/^אם אין תקציב לרשת מים\s*–\s*/,''))}</span><small>פתרון חלופי, בכפוף לאישור הרשות המוסמכת. בתוכנית ליישוב שלכם הוא נפתח בדוח המלא.</small></div>`:''}
-   <a class="advise" data-act="mf" href="${mailto('ייעוץ למיקום רחבת כיבוי / רשת מים – יערה','שם היישוב:\nמה צריך:\n')}"><b>צריכים עזרה בבחירת המקום?</b><span>נמצא איתכם מיקום שחוסך בעלויות ההקמה ועומד בדרישות כבאות והצלה. אם צריך, נפנה ונתאם בשבילכם גם מול ספק המים. המחיר נקבע לפי ההיקף.</span><em>כתבו לנו במייל ←</em></a>
-   ${srcRef('il-principles-10c')}</div></div>`}
+   ${srcRef('il-principles-10c')}</div></div>`+
+  `<div class="slide"><div class="bg top" style="background-image:url(${img('help2')});height:58%"></div><div class="reveal"><div class="k">רשת המים · פתרונות</div>
+   <h3>אין תקציב<br>לטבעת מלאה?</h3>
+   <p class="txt big2">${alt?esc(alt.replace(/^אם אין תקציב לרשת מים\s*–\s*/,'')):'יש פתרון חלופי מקובל: רחבת כיבוי. בתוכנית ליישוב שלכם הוא נפתח בדוח המלא.'}</p>
+   <p class="fine2">פתרון חלופי, בכפוף לאישור הרשות המוסמכת.</p>
+   <p class="txt big2"><b>צריכים עזרה בבחירת המקום?</b> נמצא איתכם מיקום שחוסך בעלויות ההקמה ועומד בדרישות כבאות והצלה. אם צריך, נפנה ונתאם בשבילכם גם מול ספק המים. המחיר נקבע לפי ההיקף.</p>
+   <a class="cta" data-act="mf" href="${mailto('ייעוץ למיקום רחבת כיבוי / רשת מים – יערה','שם היישוב:\nמה צריך:\n')}" style="text-decoration:none">כתבו לנו במייל</a></div></div>`}
 
 /* ================= order (fixed prices) ================= */
-function order(){if(PLAY())return redeem();const V=P.V,row=(name,price,sub)=>`<a class="orow" href="${mailto('הזמנת '+name+' – יערה','שם היישוב או הכתובת:\n')}" data-act="o"><span><b>${esc(name)}</b><small>${esc(sub)}</small></span><em>${price}</em></a>`;
-  story([`<div class="slide"><div class="bg top" style="background-image:url(${img('end')});height:46%"></div><div class="reveal"><div class="k">תוכנית ליישוב שלכם</div><h3>תשלום חד־פעמי.<br>בלי מנוי.</h3><p class="txt">${esc(V.intro)}</p>
-    <div class="olist">${row('תקציר','<bdi class="num">'+esc(P.P.basic)+'</bdi>','רק מה שדחוף, לפי סדר עדיפות')}${row('דוח מלא','<bdi class="num">'+esc(P.P.full)+'</bdi>','כל התוכנית, מכתבים לרשויות ורישיון כריתה')}${row('דוח מומחה','<bdi class="num">'+esc(P.P.expert)+'</bdi>',V.vid)}${row('סיור שטח','הצעת מחיר','המייסד מגיע אליכם לשטח')}</div>
-    <p class="src">${esc(V.big)}</p><button class="cta ghost" data-act="code">כבר שילמתם? הזינו את הקוד</button></div></div>`],{label:'הזמנה'})}
-document.addEventListener('click',e=>{if(e.target.closest('#story [data-act=code]')){$('#skip').click();redeem()}});
+function order(){if(PLAY())return redeem();const V=P.V,row=(name,price,sub,bg)=>`<a class="live orow2" href="${mailto('הזמנת '+name+' – יערה','שם היישוב או הכתובת:\n')}"><span class="lbg" style="background-image:url(${img(bg)})"></span><span class="ltx"><b>${esc(name)}</b><small>${esc(sub)}</small></span><i class="pr">${price}</i></a>`;
+  $('#story').hidden=true;
+  const o=scene(`<div class="k">דוח ליישוב שלכם</div><h2>תשלום חד־פעמי<br>לדו״ח.</h2><p class="txt">${esc(V.intro)}</p>
+    ${row('תקציר','<bdi class="num">'+esc(P.P.basic)+'</bdi>','רק מה שדחוף, לפי סדר עדיפות','a_strip2')}${row('דוח מלא','<bdi class="num">'+esc(P.P.full)+'</bdi>','כל התוכנית, מכתבים לרשויות ורישיון כריתה','h_plan2')}${row('דוח מומחה','<bdi class="num">'+esc(P.P.expert)+'</bdi>',V.vid,'help2')}${row('סיור שטח','הצעת מחיר','המייסד מגיע אליכם לשטח','h_crew')}
+    <p class="fine">${esc(V.big)}</p><button class="cta ghost" data-r>כבר שילמתם? הזינו את הקוד</button>`,{bg:'prices',label:'מחירים',cls:'vivid'});
+  q('[data-r]',o).onclick=()=>redeem()}
+const SVBG=['a_strip2','help2','h_plan2','a_road2','h_crew','help1','fire_crew'];
+function services(){const g=C.services.g;$('#story').hidden=true;
+  story(g.map(([t,li],i)=>`<div class="slide"><div class="bg top" style="background-image:url(${img(SVBG[i]||'h_crew')});height:${li.length>7?40:50}%"></div><div class="reveal"><div class="k">Modern Forest · <bdi class="num">${i+1}</bdi>/<bdi class="num">${g.length}</bdi></div><h3 style="font-size:46px">${esc(t)}</h3>
+    <div class="list svl">${li.map(x=>`<div>${esc(x)}</div>`).join('')}</div>${i===g.length-1?`<a class="cta" data-act="mf" href="${mailto('בקשה להצעת מחיר – Modern Forest')}" style="text-decoration:none">לבקשת הצעת מחיר</a>`:''}</div></div>`),{label:'השירותים'})}
 
 /* ================= film player (never autoplays) ================= */
 function film(k){const f=FILMS[k],o=document.createElement('div');o.className='player';o.setAttribute('role','dialog');o.setAttribute('aria-label',f[2]);
   const subj=`פנייה מהסרט "${f[2]}" – Modern Forest`;
   o.innerHTML=`<div class="ptop"><b>${esc(f[2])}</b><button class="x" aria-label="סגירה">✕</button></div><video src="${f[0]}" poster="${f[1]}" controls playsinline preload="none"></video>
-   <div class="endc" hidden><h3>רוצים שזה לא יקרה אצלכם?</h3><a class="cta" href="${mailto(subj)}">צור קשר</a><button class="cta ghost" data-r>צפייה חוזרת</button></div>
+   <div class="endc" hidden><h3>רוצים שזה לא יקרה אצלכם?</h3><a class="cta" href="${mailto(subj)}">צור קשר</a><button class="cta ghost" data-r>צפייה חוזרת</button><button class="cta ghost" data-back>חזרה לאפליקציה</button></div>
    <a class="cta" href="${mailto(subj)}" style="margin-top:12px">צור קשר</a>`;document.body.appendChild(o);
   const v=$('video',o),end=$('.endc',o);v.addEventListener('ended',()=>end.hidden=false);$('[data-r]',o).onclick=()=>{end.hidden=true;v.currentTime=0;v.play()};
-  const close=()=>{v.pause();o.remove()};$('.x',o).onclick=close;o.onkeydown=e=>{if(e.key==='Escape')close()};setTimeout(()=>$('.x',o).focus(),30)}
+  const close=()=>{v.pause();o.remove()};$('.x',o).onclick=close;$('[data-back]',o).onclick=close;o.onkeydown=e=>{if(e.key==='Escape')close()};setTimeout(()=>$('.x',o).focus(),30)}
 
 /* ================= home feed ================= */
 function feed(){const sv=C.services.g[0][1];
@@ -125,7 +134,7 @@ function feed(){const sv=C.services.g[0][1];
    ['h_yours','היישוב שלכם','מתצלום אוויר<br>לתוכנית עבודה','מעלים תצלום של היישוב או של הבית, ומקבלים סדר עדיפויות, עלויות ומקורות.',`<button class="cta" data-f="new">להתחיל · תצלום אוויר</button><button class="cta ghost" data-f="order">מחירים · מ־<bdi class="num">${esc(P.P.basic)}</bdi></button>`],
    ['h_break','קווי חיץ','החיץ לא עוצר<br>את האש','הוא מאט אותה, ונותן לכוחות הכיבוי זמן להשתלט עליה.',`<button class="cta ghost" data-f="fire">איך זה נראה</button>`],
    ['run','הסרטים','שלושה<br>סיפורים','',`<div class="films">${FILMS.map((f,i)=>`<button data-film="${i}" style="background-image:url(${f[1]})" aria-label="${esc(f[2])}, ${f[3]}"><i>▶</i><span>${esc(f[2])}<br><bdi class="num">${f[3]}</bdi></span></button>`).join('')}</div>`],
-   ['h_crew','Modern Forest מבצעת','לא רק דוחות.<br>גם הביצוע.','',`<div class="list">${sv.slice(0,4).map(t=>`<div>${esc(t)}</div>`).join('')}</div><a class="cta" href="${mailto('בקשה להצעת מחיר לביצוע – יערה')}" style="text-decoration:none">לבקשת הצעת מחיר</a>`],
+   ['h_crew','Modern Forest מבצעת','לא רק דוחות.<br>גם הביצוע.','',`<div class="list">${[sv[0],sv[3],C.services.g[1][1][0],C.services.g[1][1][1].replace(/:.*/,'')].map(t=>`<div>${esc(t)}</div>`).join('')}</div><button class="cta" data-f="services">כל השירותים</button><a class="cta ghost" href="${mailto('בקשה להצעת מחיר לביצוע – יערה')}" style="text-decoration:none">לבקשת הצעת מחיר</a>`],
    ['h_letter','מכתבים לרשויות','המכתב לרשות,<br>מוכן לשליחה','מכתבים לרשויות ובקשה לרישיון כריתה נפתחים אחרי הזמנה ותשלום על הדוח המלא.',`<button class="cta ghost" data-f="letters">לרשימת המכתבים</button>`]];
   $('#feed').innerHTML=CH.map(([bg,k,h,p,x],i)=>`<section class="ch" id="ch${i}" aria-label="${esc(k)}"><div class="bg" style="background-image:url(${img(bg)})"></div><div class="reveal"><div class="k">${esc(k)}</div><h2>${h}</h2>${p?`<p>${esc(p)}</p>`:''}${x}</div></section>`).join('')+
    `<section class="ch end" id="ch${CH.length}" aria-label="Modern Forest"><div class="bg" style="background-image:url(${img('end')});height:62%"></div><div class="reveal"><img src="img/logo_dark.webp" alt="Modern Forest"><h2 style="font-size:52px">${esc(C.splash.motto)}</h2><p><a href="mailto:${MAIL}">${esc(MAIL)}</a></p><p class="co2">${esc(C.company.line)}<br><a href="${C.company.privacy}">פרטיות</a> · <a href="${C.company.terms}">תנאי שימוש</a></p></div></section>`;
@@ -133,10 +142,10 @@ function feed(){const sv=C.services.g[0][1];
   const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');const j=secs.indexOf(en.target);rail.forEach((r,k)=>r.classList.toggle('on',k===j))}else en.target.classList.remove('in')}),{root:$('#feed'),threshold:.55});
   secs.forEach(s=>io.observe(s));
   $('#feed').addEventListener('click',e=>{const f=e.target.closest('[data-f]'),fm=e.target.closest('[data-film]');
-    if(fm)film(+fm.dataset.film);if(!f)return;const a=f.dataset.f;if(a==='plan')showDemo();else if(a==='order')order();else if(a==='new')newPlan();else if(a==='letters')letters();else if(a==='mine')E.hasPlan().then(h=>h?showMine():toast('לא נמצאה תוכנית שמורה'));else if(a==='fire')plan(3+((S.ai&&S.ai.actions)||[]).length)})}
+    if(fm)film(+fm.dataset.film);if(!f)return;const a=f.dataset.f;if(a==='plan')showDemo();else if(a==='order')order();else if(a==='new')newPlan();else if(a==='services')services();else if(a==='letters')letters();else if(a==='mine')E.hasPlan().then(h=>h?showMine():toast('לא נמצאה תוכנית שמורה'));else if(a==='fire')showDemo(4+((S.ai&&S.ai.actions)||[]).length)})}
 
 /* ================= menu (photo tiles) ================= */
-const TILES=[['h_plan','התוכנית לדוגמה','מוכנות, פעולות, עלויות',()=>showDemo(),1],['h_yours','תוכנית ליישוב שלכם','מתצלום אוויר',()=>newPlan()],['p_next','מחירים','מ־'+P.P.basic,()=>order()],['run','הסרטים','שלושה סיפורים',()=>go(3)],['h_crew','Modern Forest מבצעת','הצעת מחיר במייל',()=>go(4)],['h_letter','מכתבים לרשויות','ורישיון כריתה',()=>letters(),0,1],['p_danger','כבר שילמתם?','הזנת הקוד מהמייל',()=>redeem()],['house','הסיפור של יערה','הפתיחה מההתחלה',()=>opening(),1],['end','צור קשר',MAIL,()=>{location.href=mailto('פנייה – יערה')},1]];
+const TILES=[['h_plan2','התוכנית לדוגמה','מוכנות, פעולות, עלויות',()=>showDemo(),1],['h_yours','תוכנית ליישוב שלכם','מתצלום אוויר',()=>newPlan()],['prices','מחירים','מ־'+P.P.basic,()=>order()],['run','הסרטים','שלושה סיפורים',()=>go(3)],['h_crew','Modern Forest מבצעת','כל השירותים',()=>services()],['h_letter','מכתבים לרשויות','ורישיון כריתה',()=>letters(),0,1],['p_danger','כבר שילמתם?','הזנת הקוד מהמייל',()=>redeem()],['house','הסיפור של יערה','הפתיחה מההתחלה',()=>opening(),1],['end','צור קשר',MAIL,()=>{location.href=mailto('פנייה – יערה')},1]];
 const go=i=>{const el=$('#ch'+i);el&&el.scrollIntoView({behavior:reduce?'auto':'smooth'})};
 function menu(open){const m=$('#menu');if(!open){m.classList.remove('on');$('#menuB').focus();return}
   m.innerHTML=`<div class="mt"><img src="img/logo_dark.webp" alt="Modern Forest"><button class="x" id="mx" aria-label="סגירה">✕</button></div>
@@ -183,10 +192,10 @@ function newPlan(){const m=C.mfx;$('#story').hidden=true;
   const o=scene(`<div class="k">שלב <bdi class="num">1</bdi> מתוך <bdi class="num">3</bdi></div><h2>תצלום אוויר<br>של היישוב</h2>
    <p class="txt">צילום מלמעלה שבו רואים את כל הבתים ואת היער שסביבם. צילום מסך מ־Google Earth או מאתר המועצה מספיק.</p>
    ${live('f1','h_plan','בחרו תצלום מהגלריה','JPG או PNG',{big:true})}
-   <div class="two">${live('f2','house','צילום עכשיו','',{cap:true})}<button class="live" data-demo><span class="lbg" style="background-image:url(${img('p_cover')})"></span><span class="ltx"><b>קודם לראות דוגמה</b><em>▶</em></span></button></div>
+   <div class="two tall">${live('f2','phone','צילום עכשיו','מהמצלמה',{cap:true})}<button class="live" data-demo><span class="lbg" style="background-image:url(${img('demo_air')})"></span><span class="ltx"><b>קודם לראות דוגמה</b><small>תוכנית ליישוב הדגמה</small><em>▶</em></span></button></div>
    ${fld('wTown',m.town,S.town&&!S.demo?S.town:'','autocomplete="address-level2"')}
    <label class="fl"><span>${esc(m.src_lbl)}</span><select id="wSrc">${m.opts.map((x,k)=>`<option value="${k===4?'ge':k}">${esc(x)}</option>`).join('')}</select></label>
-   <p class="fine">${esc(m.rights.replace(/[«»\u2066\u2069]/g,''))}</p><p class="err" id="wErr" role="alert"></p>`,{bg:'h_yours',label:'תוכנית חדשה'});
+   <p class="fine">${esc(m.rights.replace(/[«»\u2066\u2069]/g,''))}</p><p class="err" id="wErr" role="alert"></p>`,{bg:'h_yours',label:'תוכנית חדשה',cls:'vivid'});
   q('[data-demo]',o).onclick=()=>{o.close();showDemo()};
   const take=f=>{if(!f)return;if(!/^image\//.test(f.type)){q('#wErr',o).textContent='צריך קובץ תמונה';return}filled(q('#f1L',o),fileURL(f));needCode(async()=>{
     try{await E.loadImage(f);S.town=q('#wTown',o).value.trim();S.src=q('#wSrc',o).value;o.close();scaleScene()}catch(_){q('#wErr',o).textContent='לא הצלחתי לפתוח את התמונה. נסו קובץ אחר.'}})};

@@ -5,7 +5,7 @@ const U=window.UI,E=window.ENG,C=window.YD.C,{esc,i,$,$$}=U;
 
 /* ---------- films (same films as app/, never autoplay) ---------- */
 const FILMS=[
- {id:'intro',src:'media/intro_he.mp4',poster:'img/poster_intro_he.webp',t:'סרט הפתיחה',s:'מה יערה עושה בשביל היישוב שלכם, מתצלום אוויר ועד תוכנית.',d:'1:40'},
+ {id:'intro',src:'media/intro_he.mp4',poster:'img/poster_intro_he.webp',t:'איך הכל התחיל',s:'מה יערה עושה בשביל היישוב שלכם, מתצלום אוויר ועד תוכנית.',d:'1:40'},
  {id:'yaara',src:'media/film_yaara_he.mp4',poster:'img/poster_film_yaara_he.webp',t:'הסרט של יערה',s:'ילדה שהבית שלה נשרף, וגדלה ללמד איך מצילים בית.',d:'1:11'},
  {id:'friend',src:'media/film_friend_he.mp4',poster:'img/poster_film_friend_he.webp',t:'סרט החברה',s:'שתי חברות, אותה אש. בית אחד נשאר.',d:'1:12'}];
 U.FILMS=FILMS;
@@ -40,7 +40,7 @@ U.route('welcome',()=>{const s=C.splash;
    <div class="body"><span class="kick"><i></i>יערה · נציגת <bdi>Modern Forest</bdi></span><h1 class="disp grad">${esc(s.motto)}</h1>
    <p class="lead" style="color:#D6C6B6">תצלום אוויר של היישוב, מרחק אחד ולחיצה: רצועות חיץ, דרכים, ברזי כיבוי וסדר עבודה לפי סיכון ותקציב, עם המקור הרשמי מתחת לכל המלצה.</p>
    <div class="stats">${s.stats.map(([n,t])=>`<div><b>${n}</b><span>${esc(t)}</span></div>`).join('')}</div><p class="src">${esc(s.src)}</p>
-   <div class="row mt"><button class="btn fire" id="wGo" style="min-height:60px">${esc(s.go)}</button><button class="btn ghost" id="wPlay" style="flex:0 0 60px;min-height:60px;padding:0" aria-label="צפייה בסרט הפתיחה">${i('play')}</button></div></div></section>`;
+   <div class="row mt"><button class="btn fire" id="wGo" style="min-height:60px">${esc(s.go)}</button><button class="btn ghost" id="wPlay" style="flex:0 0 60px;min-height:60px;padding:0" aria-label="צפייה בסרט "איך הכל התחיל"">${i('play')}</button></div></div></section>`;
   $('#wGo').onclick=()=>{E.LS.set('mf2_seen','1');U.go('/home',true)};$('#wPlay').onclick=()=>U.play('intro');return{nonav:true}});
 
 /* ---------- today at home: fire weather (open-meteo, Fosberg FFWI 08–20, same levels as app/) ---------- */
