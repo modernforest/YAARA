@@ -38,8 +38,8 @@ mfxPdfBlob=(function(OLD){return async function(c){if(!MFC)return OLD(c);const W
     try{const d=cx.getImageData(0,t0,W,band).data;for(let r=band-1;r>=0;r--){const o=r*W*4;let ok=true;const R0=d[o+Math.round(W*.02)*4],G0=d[o+Math.round(W*.02)*4+1],B0=d[o+Math.round(W*.02)*4+2];
       for(let px=Math.round(W*.02);px<W*.98;px+=3){const k=o+px*4;if(Math.abs(d[k]-R0)+Math.abs(d[k+1]-G0)+Math.abs(d[k+2]-B0)>24){ok=false;break}}if(ok){cut=t0+r;break}}}catch(_){}
     B.push(cut);y=cut}}
-  const N=B.length;
-  const big=document.createElement('canvas');big.width=W;big.height=ph*N;const x=big.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,W,big.height);
-  for(let i=0;i<N;i++){const y=B[i],h=Math.min((i+1<N?B[i+1]:c.height)-y,sh),oy=i*ph;x.drawImage(c,0,y,W,h,m,oy+m,W*s,h*s);x.save();x.translate(0,oy);mfcNeat(x,m-8,m-8,W-2*m+16,innerH+16);
-    x.fillStyle='#0f2a3a';x.font=MFCF(700,Math.round(W*.016));x.direction='ltr';x.textAlign='left';x.fillText('MODERN FOREST · '+MFC.ft,m-8,m+innerH+fh*.95);x.textAlign='right';x.fillText((i+1)+' / '+N+'  ·  '+mfcDate(),W-m+8,m+innerH+fh*.95);x.restore()}
+  const N0=B.length,FR=(window.__mfPdfFront&&window.__mfPdfFront(c,W,ph,B,{acts:(typeof S!=='undefined'&&S.ai&&S.ai.actions)||[],p1:typeof P1!=='undefined'?P1:null,p2:typeof P2!=='undefined'?P2:null}))||[],NF=FR.length,N=N0;
+  const big=document.createElement('canvas');big.width=W;big.height=ph*(N+NF);const x=big.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,W,big.height);FR.forEach((f,k)=>x.drawImage(f,0,k*ph));
+  for(let i=0;i<N;i++){const y=B[i],h=Math.min((i+1<N?B[i+1]:c.height)-y,sh),oy=(i+NF)*ph;x.drawImage(c,0,y,W,h,m,oy+m,W*s,h*s);x.save();x.translate(0,oy);mfcNeat(x,m-8,m-8,W-2*m+16,innerH+16);
+    x.fillStyle='#0f2a3a';x.font=MFCF(700,Math.round(W*.016));x.direction='ltr';x.textAlign='left';x.fillText('MODERN FOREST · '+MFC.ft,m-8,m+innerH+fh*.95);x.textAlign='right';x.fillText((i+1+NF)+' / '+(N+NF)+'  ·  '+mfcDate(),W-m+8,m+innerH+fh*.95);x.restore()}
   return OLD(big)}})(mfxPdfBlob);

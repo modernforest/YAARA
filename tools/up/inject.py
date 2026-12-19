@@ -11,7 +11,10 @@ SIMJS=open('/home/claude/innov/sim/mfsim.js',encoding='utf8').read()
 FILMJS=open('/home/claude/innov/house/mffilm.js',encoding='utf8').read()
 VILLJS=open('/home/claude/innov/village/mfvill.js',encoding='utf8').read()
 import base64 as _b64m
-HOOK2=_b64m.b64encode(open('/home/claude/up/hook2.html','rb').read()).decode()
+import re as _re,logo_fix as _LF
+_h2=open('/home/claude/up/hook2.html',encoding='utf8').read()
+_h2,_n=_re.subn(r'(<div class="mf"><img alt="" src=")data:image/png;base64,[A-Za-z0-9+/=]+',lambda m:m.group(1)+_LF.uri('apple.png'),_h2);assert _n==1
+HOOK2=_b64m.b64encode(_h2.encode('utf8')).decode()
 PH2=open('/home/claude/up/patch_hook2.js',encoding='utf8').read()
 PUI=open('/home/claude/up/patch_ui.js',encoding='utf8').read()
 PTD='\n'+open('/home/claude/up/patch_today.js',encoding='utf8').read()
@@ -26,6 +29,8 @@ HTS=json.load(open('/home/claude/up/hook_t.json',encoding='utf8'))
 SKEY={'en':'en','il':'ar','ma':'ar','sa':'ar','es':'es','pt':'pt','ka':'ka','ru':'ru','he':'he','ja':'ja','hr':'hr','ko':'ko','fr':'fr','tr':'tr','de':'de','it':'it','el':'el'}
 import sys as _s;_s.path.insert(0,'/home/claude/up/prem');from gen import prem as PREM
 import os
+import videos as VIDS
+import logo_fix as LOGO
 _UPD=os.path.dirname(os.path.abspath(__file__))
 def inject(h,v):
   if 'Modern Forest upgrade pack' in h: h=re.sub(r'/\* ===== Modern Forest upgrade pack v1 =====.*?/\* ===== end upgrade pack ===== \*/\n','',h,flags=re.S)
@@ -86,16 +91,17 @@ def inject(h,v):
     h=h[:k]+seg+h[k+20000:]
   # PDF: section headings get an ember accent bar and more air (luxury report)
   _o="const h=t=>{x.font='800 30px Heebo,sans-serif';x.fillStyle='#0b3d2a';y=wrapText(x,t,R,y,w,40)+6;"
-  _n="const h=t=>{/*mfxH2*/y+=12;const _r=x.textAlign==='right'||x.direction==='rtl';x.fillStyle='#e4571b';x.fillRect(_r?R-5:R,y-27,5,32);x.font='800 30px Heebo,sans-serif';x.fillStyle='#0b3d2a';y=wrapText(x,t,_r?R-18:R+18,y,w-18,40)+10;"
+  _n="const h=t=>{/*mfxH2*/y+=12;if(window.__mfHC!==x.canvas){window.__mfHC=x.canvas;window.__mfHeads=[]}window.__mfHeads.push([t,y]);const _r=x.textAlign==='right'||x.direction==='rtl';x.fillStyle='#e4571b';x.fillRect(_r?R-5:R,y-27,5,32);x.font='800 30px Heebo,sans-serif';x.fillStyle='#0b3d2a';y=wrapText(x,t,_r?R-18:R+18,y,w-18,40)+10;"
   if '/*mfxH2*/' not in h: h=h.replace(_o,_n)
   h=prompt_q.apply(h,v)
   h=water_fix.apply(h,v)
   h=cite.apply(h,v)
   # design system v2 (last layer)
   h=re.sub(r'<style id="mfds">.*?</style>','',h,flags=re.S);h=re.sub(r'<script id="mfdsjs">.*?</script>','',h,flags=re.S)
-  _c=open(os.path.join(_UPD,'patch_ds.css'),encoding='utf8').read();_j=open(os.path.join(_UPD,'patch_ds.js'),encoding='utf8').read()
+  _c=open(os.path.join(_UPD,'patch_ds.css'),encoding='utf8').read();_j=open(os.path.join(_UPD,'patch_ds.js'),encoding='utf8').read()+'\n'+open(os.path.join(_UPD,'patch_pdfx.js'),encoding='utf8').read()+'\n'+VIDS.js(v)
   h=h.replace('</head>','<style id="mfds">'+_c+'</style></head>',1)
   _k=h.rindex('</body>')
   if h[:_k].endswith('<!--/mfx3d-src-->'):_k-=len('<!--/mfx3d-src-->')
   h=h[:_k]+'<script id="mfdsjs">'+_j+'</script>'+h[_k:]
+  h=LOGO.apply(h,v)
   return h
