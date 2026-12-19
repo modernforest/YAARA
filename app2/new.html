@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>יערה · Modern Forest</title>
+<meta name="theme-color" content="#0A0807">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/icon-192.png" type="image/png">
+<link rel="preload" href="fonts/Karantina-700-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/yaara.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="css/new.css">
+</head>
+<body>
+<div id="stage" aria-label="מפת היישוב">
+  <div class="world" id="world"><canvas id="map"></canvas><canvas id="fire"></canvas><div class="scan" id="scan"></div><div id="pins"></div></div>
+</div>
+<div class="hud">
+  <button class="logoB" id="menuB" aria-label="תפריט Modern Forest"><span class="bur"><i></i><i></i><i></i></span><img src="img/logo_dark.webp" alt="Modern Forest"></button>
+  <span class="sp"></span>
+  <span class="chip" id="chip"><span class="dot"></span><span>תוכנית לדוגמה</span></span>
+</div>
+<div class="tools" id="tools">
+  <button class="tool" id="tFire" aria-label="הדמיית אש" aria-pressed="false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2s5 4.5 5 10a5 5 0 0 1-10 0c0-2.3 1.3-3.8 2.2-4.6.2 1.6 1 2.6 2 3C11 8 12 2 12 2zm0 13.5a2 2 0 0 0 2-2c0-1-.6-1.8-1.4-2.4-.1.9-.7 1.6-1.6 2a2 2 0 0 0 1 2.4z"/></svg></button>
+  <button class="tool on" id="tBands" aria-label="רצועות החיץ" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></button>
+  <button class="tool" id="tFit" aria-label="חזרה לכל היישוב"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+</div>
+<div class="firebar" id="firebar" role="region" aria-label="הדמיית אש">
+  <div class="seg"><button id="fNo" class="on">בלי חיץ</button><button id="fYes">עם חיץ</button></div>
+  <div class="t"><span id="fState">האש מתקדמת מכיוון היער</span><b id="fStep"></b></div>
+  <p>החיץ מאט את האש ונותן לכוחות הכיבוי זמן להשתלט עליה. הוא לא עוצר אותה. הדמיה להמחשה בלבד.</p>
+</div>
+<section class="sheet" id="sheet" aria-label="התוכנית">
+  <div class="grab" id="grab"><i></i></div>
+  <div class="sh-head" id="shHead"></div>
+  <div class="sh-body" id="shBody"></div>
+</section>
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="תפריט"></div>
+<div class="story" id="story" hidden></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/new.js"></script>
+</body>
+</html>
