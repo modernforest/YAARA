@@ -124,7 +124,12 @@ def split_words(s):
         elif RTL and re.match(r'^[A-Za-z][A-Za-z0-9]*[,.:;!?]$', w):
             out += [w[:-1], w[-1]]
         else: out.append(w)
-    return out
+    # the brand never breaks across lines
+    res = []
+    for w in out:
+        if res and res[-1] == 'Modern' and w.startswith('Forest'): res[-1] += ' ' + w
+        else: res.append(w)
+    return res
 
 def glued(txt): return txt.endswith('־')   # a prefix token: no space between it and the next word
 def ismark(txt): return txt in (',', '.', ':', ';', '!', '?')
@@ -223,7 +228,10 @@ class Text:
             bx = kx + self.kwd.w + 8 if RTL else kx
             if bar > 0:
                 x0 = int(bx + (22 - bar if RTL else 0)); y0 = int(ky + self.kwd.h * 0.18); y1 = int(ky + self.kwd.h * 0.82)
-                cv2.rectangle(frame, (x0, y0), (x0 + max(2, bar // 5), y1), (60, 150, 255), -1, cv2.LINE_AA)
+                if re.search('[\u0600-\u06ff]', self.kwd.txt):   # in Arabic a thin bar reads as an alef: use a dot
+                    cv2.circle(frame, (int(bx + 11), int((y0 + y1) / 2)), max(1, int(4 * u)), (60, 150, 255), -1, cv2.LINE_AA)
+                else:
+                    cv2.rectangle(frame, (x0, y0), (x0 + max(2, bar // 5), y1), (60, 150, 255), -1, cv2.LINE_AA)
             tx = kx if RTL else kx + 14
             blit(frame, self.kwd, tx + (1 - u) * (12 if RTL else -12), ky, ease_out(lt / 0.45) * fo, sh=0.9)
             lt -= 0.12
