@@ -57,16 +57,17 @@ function plan(startAt=0){const a=S.ai;if(!a){toast('רגע, טוען…');return
      <p class="txt">${esc(a.summary)}</p></div></div>`,
    `<div class="slide"><div class="bg top" style="background-image:url(${img('p_danger')})"></div><div class="reveal"><div class="k">מאיפה תגיע האש</div><h3 style="font-size:64px">${esc(DIRH[ds.dir]||'מכיוון היער')}</h3><p class="txt">${esc(ds.why||'')}</p><p class="txt">${esc(a.riskWhy)}</p></div></div>`,
    ...acts.map((x,i)=>{const c=E.cite(x);return `<div class="slide"><div class="bg top" style="background-image:url(${img(BG[x.type]||'a_thin')})"></div><div class="reveal">
-     <div class="k">פעולה <bdi class="num">${i+1}</bdi> מתוך <bdi class="num">${n}</bdi> · ${esc(x.priority)}</div>
+     <div class="k">פעולה <bdi class="num">${i+1}</bdi> מתוך <bdi class="num">${n}</bdi>${x.type==='מים'?' · רשת המים':' · '+esc(x.priority)}</div>
      <div class="anum">${i+1}</div><h3>${esc(TTL[x.type]||x.type)}</h3><p class="txt">${num(x.text)}</p>
-     <div class="pills"><span class="hot">${esc(x.urgency||x.priority)}</span>${x.when&&!/לא ידוע/.test(x.when)?`<span>${esc(x.when)}</span>`:''}${x.owner&&!/לא ידוע/.test(x.owner)?`<span>${esc(x.owner)}</span>`:''}</div>
+     <div class="pills">${x.type==='מים'?'<span class="hot">קשב מיוחד</span>':`<span class="hot">${esc(x.urgency||x.priority)}</span>`}${x.when&&!/לא ידוע/.test(x.when)?`<span>${esc(x.when)}</span>`:''}${x.owner&&!/לא ידוע/.test(x.owner)?`<span>${esc(x.owner)}</span>`:''}</div>
      ${c?`<p class="srcb"><b>מקור: ${esc(c.ref)}</b> · ״${esc(c.c.quote)}״</p>`:''}
      <div class="costrow"><div><small>עלות משוערת</small><b>${num(x.cost)}</b></div><button class="done2" data-done="${i}" aria-pressed="${done.has(i)}">${done.has(i)?'✓ בוצע':'סימון: בוצע'}</button></div></div></div>`}),
+   waterSlide(a),
    `<div class="slide bare"><div class="reveal"><div class="k">הדמיה להמחשה</div><h3>החיץ לא עוצר את האש.<br>הוא מאט אותה.</h3>
      <div class="ba"><div class="no" style="background-image:url(${img('p_danger')})"><span>בלי חיץ: האש מגיעה רציפה עד הבתים</span></div><div class="yes" style="background-image:url(${img('h_break')})"><span>עם חיץ: האש מאטה, ויש זמן להשתלט עליה</span></div></div>
      <p class="txt">ספוטים (גיצים) שנוחתים על קרקע נקייה – נכבים. ככה כוחות הכיבוי מגיעים לאש קטנה יותר.</p></div></div>`,
-   `<div class="slide"><div class="bg top" style="background-image:url(${img('a_road')});height:44%"></div><div class="reveal"><div class="k">סדר הביצוע</div><h3>מהדחוף לאחרון.<br>המים בסוף.</h3>
-     <div class="ms">${ms.map((m,i)=>`<div><i>${i+1}</i><b>${esc(String(m.name).replace(/^שלב \d+\s*–\s*/,''))}</b><small>${esc((m.items||[]).join(' · ').replace(/^(.{110}).+$/,'$1…'))} · ${num(m.cost)} · ${esc(m.time)}</small></div>`).join('')}</div></div></div>`,
+   `<div class="slide"><div class="bg top" style="background-image:url(${img('h_plan')});height:44%"></div><div class="reveal"><div class="k">סדר הביצוע</div><h3>מהדחוף<br>לחשוב.</h3>
+     <div class="ms">${ms.map((m,i)=>`<div><i>${i+1}</i><b>${esc(String(m.name).replace(/^שלב \d+\s*–\s*/,''))}</b><small>${esc((m.items||[]).filter(t=>!/רחבת כיבוי/.test(t)).join(' · ').replace(/^(.{110}).+$/,'$1…'))}${/מים/.test(m.name)?' · טבעת על דרך הביטחון':''} · ${num(m.cost)} · ${esc(m.time)}</small></div>`).join('')}</div></div></div>`,
    `<div class="slide"><div class="bg top" style="background-image:url(${img('p_next')})"></div><div class="reveal"><div class="k">הצעד הבא</div><h3>עלות כוללת משוערת</h3>
      <div class="anum" style="font-size:64px;margin-top:6px">${num(a.totalCost)}</div><p class="prog2" id="prog2"></p>
      <button class="cta" data-act="order">לתוכנית ליישוב שלכם · <bdi class="num">${esc(P.P.full)}</bdi></button>
@@ -78,6 +79,16 @@ function plan(startAt=0){const a=S.ai;if(!a){toast('רגע, טוען…');return
   $$('[data-done]',s.st).forEach(b=>b.onclick=e=>{e.stopPropagation();const i=+b.dataset.done;done.has(i)?done.delete(i):done.add(i);E.LS.put(doneKey,[...done]);
     b.setAttribute('aria-pressed',done.has(i));b.textContent=done.has(i)?'✓ בוצע':'סימון: בוצע';vib(done.has(i)?[10,40,20]:8);prog()});
   if(startAt)s.go(startAt)}
+
+function srcRef(id){const SRC=window.YD.SRC,c=SRC.cites.find(q=>q.id===id);if(!c)return '';const d=SRC.docs.find(x=>x.id===c.doc)||{};return `<p class="srcb"><b>מקור: ${esc(d.short||'')}, סעיף ${esc(c.section)}</b> · ״${esc(c.quote)}״</p>`}
+function waterSlide(a){const w=a.water||{},wa=(a.actions||[]).find(x=>x.type==='מים')||{},ms=(a.milestones||[]).find(m=>/מים/.test(m.name))||{};
+  const alt=(ms.items||[]).find(t=>/רחבת כיבוי/.test(t))||'';
+  return `<div class="slide"><div class="bg top" style="background-image:url(${img('a_road')});height:40%"></div><div class="reveal"><div class="k">רשת המים · קשב מיוחד</div>
+   <h3>טבעת מים<br>על דרך הביטחון</h3>
+   <p class="txt">הדרישה היא רשת מים בטבעת סביב היישוב, לאורך דרך הביטחון, עם ברזי כיבוי לאורכה. ברוב היישובים זה החלק היקר ביותר בתוכנית, ולכן הוא נבדק לחוד, ומוצע פתרון כשצריך.</p>
+   <div class="list wl">${w.summary?`<div>מה רואים היום: ${esc(w.summary)}</div>`:''}${(w.gaps||[]).map(g=>`<div>מה חסר: ${esc(g)}</div>`).join('')}${(w.recommendations||[]).map(g=>`<div>${esc(g)}</div>`).join('')}${wa.cost?`<div>עלות משוערת: ${num(wa.cost)}</div>`:''}</div>
+   ${alt?`<div class="altbox"><b>אין תקציב לטבעת מלאה?</b><span>${esc(alt.replace(/^אם אין תקציב לרשת מים\s*–\s*/,''))}</span><small>פתרון חלופי, בכפוף לאישור הרשות המוסמכת. בתוכנית ליישוב שלכם הוא נפתח בדוח המלא.</small></div>`:''}
+   ${srcRef('il-principles-10c')}</div></div>`}
 
 /* ================= order (fixed prices) ================= */
 function order(){const V=P.V,row=(name,price,sub)=>`<a class="orow" href="${mailto('הזמנת '+name+' – יערה','שם היישוב או הכתובת:\n')}" data-act="o"><span><b>${esc(name)}</b><small>${esc(sub)}</small></span><em>${price}</em></a>`;
@@ -110,7 +121,7 @@ function feed(){const sv=C.services.g[0][1];
   const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');const j=secs.indexOf(en.target);rail.forEach((r,k)=>r.classList.toggle('on',k===j))}else en.target.classList.remove('in')}),{root:$('#feed'),threshold:.55});
   secs.forEach(s=>io.observe(s));
   $('#feed').addEventListener('click',e=>{const f=e.target.closest('[data-f]'),fm=e.target.closest('[data-film]');
-    if(fm)film(+fm.dataset.film);if(!f)return;const a=f.dataset.f;if(a==='plan')plan();else if(a==='order')order();else if(a==='fire')plan(2+((S.ai&&S.ai.actions)||[]).length)})}
+    if(fm)film(+fm.dataset.film);if(!f)return;const a=f.dataset.f;if(a==='plan')plan();else if(a==='order')order();else if(a==='fire')plan(3+((S.ai&&S.ai.actions)||[]).length)})}
 
 /* ================= menu (photo tiles) ================= */
 const TILES=[['h_plan','התוכנית לדוגמה','מוכנות, פעולות, עלויות',()=>plan(),1],['h_yours','היישוב שלכם','מ־'+P.P.basic,()=>order()],['run','הסרטים','שלושה סיפורים',()=>go(3)],['h_crew','Modern Forest מבצעת','הצעת מחיר במייל',()=>go(4)],['h_letter','מכתבים לרשויות','אחרי הזמנת הדוח המלא',()=>go(5),0,1],['house','הסיפור של יערה','הפתיחה מההתחלה',()=>opening()],['end','צור קשר',MAIL,()=>{location.href=mailto('פנייה – יערה')},1]];

@@ -177,3 +177,7 @@ bdi.num{unicode-bidi:isolate;direction:ltr;white-space:nowrap}
 .giant small{line-height:1.35}
 .giant small{letter-spacing:0}.slide .bg.top{height:76%}
 .ch.end{justify-content:flex-end}.ch.end img{height:84px;margin-bottom:14px}
+.wl div{font-size:14.5px;font-weight:500;color:var(--ink2);align-items:flex-start}
+.wl div::before{margin-top:8px;background:var(--sky)}
+.altbox{margin-top:12px;padding:12px 14px;border-radius:16px;background:rgba(85,168,255,.1);border:1px solid rgba(85,168,255,.35);display:grid;gap:4px}
+.altbox b{font-size:15px;color:#9cc9ff}.altbox span{font-size:13.5px;color:var(--ink2);line-height:1.45}.altbox small{font-size:12px;color:var(--ink3)}
