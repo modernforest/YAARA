@@ -1,0 +1,36 @@
+/* Modern Forest · יערה app2 · v3 in the app2 look: ember night, glass, display type, living photos */
+.v3{color:#F6EEE6;font-family:'Plex',system-ui,sans-serif}
+.v3-ch,.v3-sh,.v3-card{background:linear-gradient(170deg,rgba(34,22,16,.96),rgba(14,10,8,.97));border:1px solid rgba(255,190,140,.18);box-shadow:0 30px 80px -20px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,214,170,.06)}
+.v3-ov{background:rgba(8,5,4,.84);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.v3-ch h2,.v3-sh h2,.v3-card h2{font-family:'Disp','Plex',sans-serif;font-weight:700;font-size:38px;line-height:.95;letter-spacing:-.01em;color:#F6EEE6}
+.v3-s,.v3-plinfo,.v3-big{color:#CDBCAC}
+.v3-pick{background:linear-gradient(135deg,#FF6B2C,#ff9a4d);color:#1b0b03;font-weight:700}
+.v3-form label{color:#CDBCAC}
+.v3-form input,.v3-form textarea,.v3-code input{background:rgba(255,255,255,.05);border:1.5px solid rgba(255,190,140,.2);color:#F6EEE6;border-radius:14px}
+.v3-form input:focus,.v3-form textarea:focus,.v3-code input:focus{border-color:#FFB347;box-shadow:0 0 0 3px rgba(255,179,71,.18)}
+:is(#mfGate,html) .v3-btn{background:linear-gradient(135deg,#FF6B2C,#ff8a3d);color:#1b0b03;border-radius:18px;min-height:54px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px -10px rgba(255,107,44,.7)}
+:is(#mfGate,html) .v3-btn.sec{background:rgba(255,255,255,.04);color:#F6EEE6;border:1.5px solid rgba(255,190,140,.25);box-shadow:none}
+:is(#mfGate,html) .v3-x{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16)}
+:is(#mfGate,html) .v3-lnk{color:#FFB347}
+.v3-chip,.v3-letinfo{background:rgba(30,21,16,.72);border:1px solid rgba(255,190,140,.2);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.v3-chip b,.v3-letinfo b{color:#FFB347}
+.v3-val{border-inline-start-color:#FF6B2C;background:rgba(255,107,44,.09);color:#FFE6C9}
+.v3-ok{background:#3FCB82;color:#0a1a10}.v3-ok.warn{background:#FFB347}
+/* living photo options in the first choice */
+:is(#mfGate,html) .v3-opt{position:relative;overflow:hidden;isolation:isolate;min-height:150px;justify-content:flex-end;background:#111;border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:12px 14px}
+.v3-opt::before{content:"";position:absolute;inset:-6%;background:center/cover no-repeat;z-index:-2;animation:v3kb 18s ease-in-out infinite alternate}
+.v3-opt::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 15%,rgba(0,0,0,.86));z-index:-1}
+.v3-opt[data-k=one]::before{background-image:url(../img/sc/house.webp)}
+.v3-opt[data-k=two]::before{background-image:url(../img/sc/h_yours.webp);animation-delay:-5s}
+.v3-opt[data-k=project]::before{background-image:url(../img/sc/h_plan2.webp);animation-delay:-9s}
+.v3-opt[data-k=letter]::before{background-image:url(../img/sc/h_letter.webp);animation-delay:-13s}
+:is(#mfGate,html) .v3-opt.proj{min-height:130px;background:#111;border-color:rgba(255,179,71,.45)}
+.v3-opt:hover,.v3-opt:focus-visible{border-color:#FFB347}
+.v3-ic{filter:drop-shadow(0 2px 6px rgba(0,0,0,.7))}.v3-on{font-size:18px;text-shadow:0 2px 10px rgba(0,0,0,.8)}.v3-os{color:#E6D6C6;flex:0;text-shadow:0 1px 6px rgba(0,0,0,.8)}.v3-op{color:#FFB347;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+@keyframes v3kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate(-2%,-2%)}}
+.v3-pickc{background:linear-gradient(120deg,rgba(255,107,44,.16),rgba(30,21,16,.8));border-color:rgba(255,179,71,.5);color:#F6EEE6}.v3-pickc b{color:#FFB347}
+.v3-card{border-radius:22px}
+.v3-fbox{border-color:#FFB347;background:linear-gradient(110deg,rgba(255,179,71,.05) 20%,rgba(255,179,71,.2) 40%,rgba(255,179,71,.05) 60%) 0 0/250% 100%,rgba(30,21,16,.8)}
+.v3-plot .v3-sh{background:linear-gradient(170deg,rgba(24,17,13,.98),rgba(10,8,7,.98))}
+@media (prefers-reduced-motion:reduce){.v3-opt::before{animation:none;inset:0}}
+.v3-price{background:rgba(255,107,44,.12);border:1px solid rgba(255,179,71,.35)}
