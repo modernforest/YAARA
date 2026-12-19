@@ -30,6 +30,8 @@ SKEY={'en':'en','il':'ar','ma':'ar','sa':'ar','es':'es','pt':'pt','ka':'ka','ru'
 import sys as _s;_s.path.insert(0,'/home/claude/up/prem');from gen import prem as PREM
 import os
 import videos as VIDS
+import services as SVCS
+import flow as FLOW
 import logo_fix as LOGO
 _UPD=os.path.dirname(os.path.abspath(__file__))
 def inject(h,v):
@@ -42,7 +44,7 @@ def inject(h,v):
   _c=open(os.path.join(_UPD,'patch_mfup.css'),encoding='utf8').read();_j=open(os.path.join(_UPD,'patch_mfup.js'),encoding='utf8').read()
   assert h.count('</head>')>=1;h=h.replace('</head>','<style id="mfup">'+_c+'</style></head>',1)
   _k=h.rindex('</body>');h=h[:_k]+'<script id="mfupjs">'+_j+'</script>'+h[_k:]
-  pk=PATCH.replace('/* ===== end upgrade pack ===== */',P3D+PTH+PH2+PUI+PVAL+PVIS+PTD+(PYA+PREM(v) if v=='he' else PBR.replace('@V@',v)+PREM(v))+PLV2+PKEEP+'\n/* ===== end upgrade pack ===== */')
+  pk=PATCH.replace('/* ===== end upgrade pack ===== */',P3D+PTH+PH2+PUI+PVAL+PVIS+PTD+(PYA+PREM(v) if v=='he' else PBR.replace('@V@',v)+PREM(v))+'\n'+FLOW.js(v)+'\n'+PLV2+PKEEP+'\n/* ===== end upgrade pack ===== */')
   code=pk.replace('__STR__',json.dumps(STR[SKEY[v]],ensure_ascii=False)).replace("'__V__'",json.dumps(v))
   i=h.index('const S={');j=h.index('\n}\n</script>',i)
   code+=HOOK.replace('__HT__',json.dumps(HTS[SKEY[v]],ensure_ascii=False))
@@ -98,7 +100,7 @@ def inject(h,v):
   h=cite.apply(h,v)
   # design system v2 (last layer)
   h=re.sub(r'<style id="mfds">.*?</style>','',h,flags=re.S);h=re.sub(r'<script id="mfdsjs">.*?</script>','',h,flags=re.S)
-  _c=open(os.path.join(_UPD,'patch_ds.css'),encoding='utf8').read();_j=open(os.path.join(_UPD,'patch_ds.js'),encoding='utf8').read()+'\n'+open(os.path.join(_UPD,'patch_pdfx.js'),encoding='utf8').read()+'\n'+VIDS.js(v)
+  _c=open(os.path.join(_UPD,'patch_ds.css'),encoding='utf8').read();_j=open(os.path.join(_UPD,'patch_ds.js'),encoding='utf8').read()+'\n'+open(os.path.join(_UPD,'patch_pdfx.js'),encoding='utf8').read()+'\n'+VIDS.js(v)+'\n'+SVCS.js(v)
   h=h.replace('</head>','<style id="mfds">'+_c+'</style></head>',1)
   _k=h.rindex('</body>')
   if h[:_k].endswith('<!--/mfx3d-src-->'):_k-=len('<!--/mfx3d-src-->')

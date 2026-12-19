@@ -20,7 +20,7 @@ ko:{tag:'🔒 공문은 완전한 보고서를 결제한 뒤에만 작성됩니�
 hr:{tag:'🔒 Dopisi se pišu tek nakon plaćanja cjelovitog izvješća',h:'Dopisi su dio cjelovitog izvješća',p:'Silvija piše dopise nadležnim tijelima samo onima koji su naručili i platili cjelovito izvješće. Najprije analizirajte naselje, zatim naručite i platite izvješće – i Silvija će napisati vaše dopise.',go:'Naruči izvješće',x:'Zatvori'},
 fr:{tag:'🔒 Les courriers ne sont rédigés qu’après le paiement du rapport complet',h:'Les courriers font partie du rapport complet',p:'Sylvia ne rédige des courriers aux autorités que pour ceux qui ont commandé et payé le rapport complet. Analysez d’abord votre commune, puis commandez et payez le rapport – et Sylvia rédigera vos courriers.',go:'Commander le rapport',x:'Fermer'}};
 const T=D[LG]||D.en;const RTL=LG==='he'||LG==='ar';
-const paid=()=>{try{return typeof pwTier!=='function'||pwTier()==='full'}catch(_){return false}};
+const paid=()=>{try{if(window.mfLetOK)return window.mfLetOK()}catch(_){}try{return typeof pwTier!=='function'||pwTier()==='full'}catch(_){return false}};
 const SEL='#lGo,#cGo,[data-letter],#lts .lt,.lt[data-lt]';
 function modal(){if(document.getElementById('mfLetGate'))return;const o=document.createElement('div');o.id='mfLetGate';o.dir=RTL?'rtl':'ltr';
  o.style.cssText='position:fixed;inset:0;z-index:99999;background:rgba(4,12,8,.78);display:flex;align-items:center;justify-content:center;padding:20px';

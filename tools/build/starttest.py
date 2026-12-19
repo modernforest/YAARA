@@ -4,6 +4,7 @@ with sync_playwright() as p:
   b=p.chromium.launch(executable_path='/usr/bin/google-chrome')
   for V in sys.argv[1:]:
     pg=b.new_page(viewport={'width':412,'height':860});errs=[];pg.on('pageerror',lambda e:errs.append(str(e)[:150]))
+    pg.add_init_script(script="try{if(!localStorage.getItem('mf_lead'))localStorage.setItem('mf_lead','{\"k\":\"x\",\"n\":\"Test\"}')}catch(e){}")  # old start offers (the report-type screen is in flowtest.py)
     pg.route('**/*',lambda r: r.continue_() if r.request.url.split(':')[0] in('file','data','blob') else r.abort())
     pg.goto('file:///home/claude/sylall/index.html');pg.wait_for_timeout(900)
     pg.evaluate(f"localStorage.setItem('mfIntro7','1');localStorage.setItem('mfx_hook6','1');window.__mfBoot('{V}')");pg.wait_for_timeout(1800)

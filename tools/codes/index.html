@@ -43,6 +43,7 @@ textarea{width:100%;min-height:190px;padding:12px;border-radius:12px;border:1px 
 <section class="card">
 <label for="mail">המייל של הלקוח<input id="mail" type="email" autocomplete="off" placeholder="name@example.com"></label>
 <div class="tiers" id="tiers"></div>
+<label id="lnW" hidden>מספר המכתב בתשלום (1 = הראשון)<input id="ln" type="number" min="1" value="1" inputmode="numeric"></label>
 </section>
 <section class="card">
 <div class="code" id="code" aria-live="polite">––––-––––</div>
@@ -61,15 +62,18 @@ const TIERS=[
  {k:'basic',n:'תקציר',p:'₪29 · $10 · 10 €'},
  {k:'full',n:'דוח מלא',p:'₪49 · $15 · 15 €'},
  {k:'expert',n:'דוח מומחה',p:'₪99 · $99 · 99 €'},
- {k:'visit',n:'סיור שטח',p:'הצעת מחיר'}];
+ {k:'visit',n:'סיור שטח',p:'הצעת מחיר'},
+ {k:'let',n:'מכתב בתשלום',p:'₪15 / ₪10 / ₪8 · $4 / $3 / $2'}];
 const MSG={
  he:{basic:'תודה! קוד הפתיחה שלכם לתקציר: {C}\nפתחו את האפליקציה, הגיעו למסך התוצאות, לחצו "כבר שילמתי – יש לי קוד פתיחה", והזינו את המייל {M} ואת הקוד.',
   full:'תודה! קוד הפתיחה שלכם לדוח המלא: {C}\nפתחו את האפליקציה, הגיעו למסך התוצאות, לחצו "כבר שילמתי – יש לי קוד פתיחה", והזינו את המייל {M} ואת הקוד. הקוד פותח גם את המכתבים לרשויות.',
   expert:'תודה! קיבלנו את המקדמה לדוח המומחה.\nקוד הפתיחה שלכם: {C}\nבאפליקציה לחצו על "דוח מומחה" ← "כבר שילמתם? הזינו את הקוד", והזינו את המייל {M} ואת הקוד. תראו מה להכין, ואת הכפתור לכתוב למייסד בוואטסאפ.\nהיתרה (50%) תשולם כשהדוח מוכן, לפני שליחתו.',
+  let:'תודה! קוד הפתיחה למכתב: {C}\nבאפליקציה, במסך המכתבים, לחצו "כבר שילמתי – יש לי קוד", והזינו את המייל {M} ואת הקוד.',
   visit:'תודה! קיבלנו את המקדמה לסיור השטח.\nקוד הפתיחה שלכם: {C}\nבאפליקציה לחצו על "סיור שטח" ← "כבר שילמתם? הזינו את הקוד", והזינו את המייל {M} ואת הקוד. תראו מה להכין לקראת הסיור, ואת הכפתור לכתוב למייסד בוואטסאפ.\nהיתרה (50%) תשולם כשהדוח מוכן, לפני שליחתו.'},
  en:{basic:'Thank you! Your unlock code for the Summary: {C}\nOpen the app, go to the results screen, tap "I already paid – I have an unlock code", and enter the email {M} and the code.',
   full:'Thank you! Your unlock code for the Full report: {C}\nOpen the app, go to the results screen, tap "I already paid – I have an unlock code", and enter the email {M} and the code. It also unlocks the letters to the authorities.',
   expert:'Thank you! We received the first payment for your Expert report.\nYour unlock code: {C}\nIn the app tap "Expert report" → "Already paid? Enter your code", then enter the email {M} and the code. You will see what to prepare and the button to message the founder on WhatsApp.\nThe balance (50%) is paid when the report is ready, before it is sent.',
+  let:'Thank you! Your unlock code for the letter: {C}\nIn the app, on the letters screen, tap "I already paid – I have a code", and enter the email {M} and the code.',
   visit:'Thank you! We received the first payment for the on-site visit.\nYour unlock code: {C}\nIn the app tap "On-site visit" → "Already paid? Enter your code", then enter the email {M} and the code. You will see what to prepare for the visit and the button to message the founder on WhatsApp.\nThe balance (50%) is paid when the report is ready, before it is sent.'}};
 const $=i=>document.getElementById(i);
 let tier='full',lang='he',code='';
@@ -79,15 +83,15 @@ $('tiers').innerHTML=TIERS.map(t=>`<button type="button" data-k="${t.k}">${t.n}<
 $('lang').innerHTML=[['he','מייל בעברית'],['en','English email']].map(([k,n])=>`<button type="button" data-l="${k}">${n}</button>`).join('');
 async function make(m,t){const d=new TextEncoder().encode(SALT+'|'+t+'|'+m.trim().toLowerCase());const h=await crypto.subtle.digest('SHA-256',d);const x=[...new Uint8Array(h)].map(b=>b.toString(16).padStart(2,'0')).join('').toUpperCase();return x.slice(0,4)+'-'+x.slice(4,8)}
 const okMail=v=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v.trim());
-async function draw(){document.querySelectorAll('#tiers button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===tier));document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
+async function draw(){$('lnW').hidden=tier!=='let';document.querySelectorAll('#tiers button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===tier));document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
  try{localStorage.setItem('mfcodes',JSON.stringify({tier,lang}))}catch(_){}
  const m=$('mail').value.trim();$('ok').textContent='';
  if(!okMail(m)){code='';$('code').textContent='––––-––––';$('msg').value='';return}
- code=await make(m,tier);$('code').textContent=code;$('msg').value=MSG[lang][tier].replace('{C}',code).replace('{M}',m.toLowerCase())}
+ $('lnW').hidden=tier!=='let';code=await make(m,tier==='let'?'let'+Math.max(1,parseInt($('ln').value)||1):tier);$('code').textContent=code;$('msg').value=MSG[lang][tier].replace('{C}',code).replace('{M}',m.toLowerCase())}
 async function copy(t,label){try{await navigator.clipboard.writeText(t);$('ok').textContent='✓ '+label}catch(_){$('ok').textContent='סמנו את הטקסט והעתיקו ידנית'}}
 $('tiers').onclick=e=>{const b=e.target.closest('button');if(b){tier=b.dataset.k;draw()}};
 $('lang').onclick=e=>{const b=e.target.closest('button');if(b){lang=b.dataset.l;draw()}};
-$('mail').oninput=draw;
+$('mail').oninput=draw;$('ln').oninput=draw;
 $('cpCode').onclick=()=>code&&copy(code,'הקוד הועתק');
 $('cpMsg').onclick=()=>$('msg').value&&copy($('msg').value,'הנוסח הועתק');
 draw();
