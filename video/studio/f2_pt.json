@@ -330,7 +330,7 @@
    "vert": true,
    "src": "kling/friend/2-10_1080p_t1.mp4",
    "t0": 0.3,
-   "beats": 7,
+   "beats": 8,
    "mv": "push",
    "amt": 0.05,
    "act": "turn",
@@ -340,12 +340,64 @@
     {
      "t": "line",
      "lines": [
-      "Hoje, na Modern Forest, vou de casa em casa. E em cada casa preparada – alguém responde."
+      "Hoje, em cada casa onde os meus conselhos foram seguidos, mesmo depois de um incêndio, um sinal de luz devolve-me o olá."
      ],
      "atb": 0.4,
      "accent": [
-      "responde."
-     ]
+      "devolve-me",
+      "o",
+      "olá."
+     ],
+     "size": 42
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 6,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "O meu desejo: que o meu chamado seja ouvido."
+     ],
+     "size": 40,
+     "y": 0.41,
+     "atb": 0.2,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "E quando o fogo chegar e o meu conselho for posto à prova –"
+     ],
+     "size": 40,
+     "y": 0.47,
+     "atb": 1.4,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "a casa que se salvou é o meu presente."
+     ],
+     "accent": [
+      "a",
+      "casa",
+      "que",
+      "se",
+      "salvou",
+      "é",
+      "o",
+      "meu",
+      "presente."
+     ],
+     "size": 50,
+     "y": 0.545,
+     "atb": 2.8
     }
    ]
   },

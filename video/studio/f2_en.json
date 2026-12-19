@@ -331,7 +331,7 @@
    "vert": true,
    "src": "kling/friend/2-10_1080p_t1.mp4",
    "t0": 0.3,
-   "beats": 7,
+   "beats": 8,
    "mv": "push",
    "amt": 0.05,
    "act": "turn",
@@ -341,12 +341,63 @@
     {
      "t": "line",
      "lines": [
-      "Today, at Modern Forest, I go from house to house. And in every house that's ready – someone answers."
+      "Today, in every house where my advice was followed, even after a fire – from inside, someone flashes hello back."
      ],
      "atb": 0.4,
      "accent": [
-      "answers."
-     ]
+      "flashes",
+      "hello",
+      "back."
+     ],
+     "size": 42
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 6,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "My wish – that my call be heard."
+     ],
+     "size": 40,
+     "y": 0.41,
+     "atb": 0.2,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "And when the fire comes and my advice is tested –"
+     ],
+     "size": 40,
+     "y": 0.47,
+     "atb": 1.4,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "the house that was saved is my gift."
+     ],
+     "accent": [
+      "the",
+      "house",
+      "that",
+      "was",
+      "saved",
+      "is",
+      "my",
+      "gift."
+     ],
+     "size": 50,
+     "y": 0.545,
+     "atb": 2.8
     }
    ]
   },

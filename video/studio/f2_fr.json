@@ -330,7 +330,7 @@
    "vert": true,
    "src": "kling/friend/2-10_1080p_t1.mp4",
    "t0": 0.3,
-   "beats": 7,
+   "beats": 8,
    "mv": "push",
    "amt": 0.05,
    "act": "turn",
@@ -340,12 +340,61 @@
     {
      "t": "line",
      "lines": [
-      "Aujourd’hui, chez Modern Forest, je vais de maison en maison. Et dans chaque maison prête – quelqu’un répond."
+      "Aujourd’hui, dans chaque maison où mes conseils ont été suivis, même après un incendie, une lueur me rend mon bonsoir."
      ],
      "atb": 0.4,
      "accent": [
-      "répond."
-     ]
+      "rend",
+      "mon",
+      "bonsoir."
+     ],
+     "size": 42
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 6,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Mon souhait : que mon appel soit entendu."
+     ],
+     "size": 40,
+     "y": 0.41,
+     "atb": 0.2,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "Et quand le feu viendra mettre mes conseils à l’épreuve –"
+     ],
+     "size": 40,
+     "y": 0.47,
+     "atb": 1.4,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "la maison sauvée sera mon cadeau."
+     ],
+     "accent": [
+      "la",
+      "maison",
+      "sauvée",
+      "sera",
+      "mon",
+      "cadeau."
+     ],
+     "size": 50,
+     "y": 0.545,
+     "atb": 2.8
     }
    ]
   },

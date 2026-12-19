@@ -330,7 +330,7 @@
    "vert": true,
    "src": "kling/friend/2-10_1080p_t1.mp4",
    "t0": 0.3,
-   "beats": 7,
+   "beats": 8,
    "mv": "push",
    "amt": 0.05,
    "act": "turn",
@@ -340,12 +340,61 @@
     {
      "t": "line",
      "lines": [
-      "Hoy, en Modern Forest, voy de casa en casa. Y en cada casa preparada – alguien responde."
+      "Hoy, en cada casa donde se siguieron mis consejos, incluso después de un incendio, un destello me devuelve el saludo."
      ],
      "atb": 0.4,
      "accent": [
-      "responde."
-     ]
+      "devuelve",
+      "el",
+      "saludo."
+     ],
+     "size": 42
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 6,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Mi deseo: que se escuche mi llamada."
+     ],
+     "size": 40,
+     "y": 0.41,
+     "atb": 0.2,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "Y cuando llegue el fuego y se pruebe mi consejo –"
+     ],
+     "size": 40,
+     "y": 0.47,
+     "atb": 1.4,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "la casa salvada será mi regalo."
+     ],
+     "accent": [
+      "la",
+      "casa",
+      "salvada",
+      "será",
+      "mi",
+      "regalo."
+     ],
+     "size": 50,
+     "y": 0.545,
+     "atb": 2.8
     }
    ]
   },

@@ -34,10 +34,13 @@ HE = {
  'F9': 'אותה אש. אותה רוח. הבית עם החצר הנקייה – נשאר.',
  'F10': 'היא עברה לעיר רחוקה. כל לילה הבהבתי. אף אחד לא ענה.',
  'C2a': 'לא האש שרפה לה את הבית.',
- 'F11': 'היום, ב־Modern Forest, אני עוברת מבית לבית. ובכל בית מוכן – מישהו עונה.',
+ 'F11': 'היום, בכל בית|בו המלצותיי יושמו,|גם לאחר שריפה – מתוך הבית,|בהבהוב לשלום, בחזרה לי ענו.',
+ 'P1': 'משאלתי – שתישמע קריאתי.',
+ 'P2': 'וכשתגיע האש ותיבחן המלצתי –',
+ 'P3': 'הבית שניצל, זו מתנתי.',
 }
 # how many words at the end of the line are accented (amber), as in the Hebrew films
-ACCENT = {'Y8': 1, 'C1b': 99, 'Y11': 1, 'Y12': 2, 'Y13': 1, 'F1': 2, 'F8': 1, 'F9': 1, 'F11': 1}
+ACCENT = {'Y8': 1, 'C1b': 99, 'Y11': 1, 'Y12': 2, 'Y13': 1, 'F1': 2, 'F8': 1, 'F9': 1, 'F11': 3, 'P3': 99}
 
 T = {}
 T['en'] = [
@@ -478,3 +481,37 @@ T['ko'] = [
 for l, v in T.items():
     assert len(v) == len(KEYS), (l, len(v))
 TX = {l: dict(zip(KEYS, v)) for l, v in T.items()}
+
+# 19.12.2026: new ending of film 2 (owner's line + closing poem card). '|' = line break.
+NEW = {
+ 'en': ["Today, in every house|where my advice was followed,|even after a fire – from inside,|someone flashes hello back.",
+        "My wish – that my call be heard.", "And when the fire comes and my advice is tested –", "the house that was saved is my gift."],
+ 'es': ["Hoy, en cada casa|donde se siguieron mis consejos,|incluso después de un incendio,|un destello me devuelve el saludo.",
+        "Mi deseo: que se escuche mi llamada.", "Y cuando llegue el fuego y se pruebe mi consejo –", "la casa salvada será mi regalo."],
+ 'pt': ["Hoje, em cada casa|onde os meus conselhos foram seguidos,|mesmo depois de um incêndio,|um sinal de luz devolve-me o olá.",
+        "O meu desejo: que o meu chamado seja ouvido.", "E quando o fogo chegar e o meu conselho for posto à prova –", "a casa que se salvou é o meu presente."],
+ 'fr': ["Aujourd’hui, dans chaque maison|où mes conseils ont été suivis,|même après un incendie,|une lueur me rend mon bonsoir.",
+        "Mon souhait : que mon appel soit entendu.", "Et quand le feu viendra mettre mes conseils à l’épreuve –", "la maison sauvée sera mon cadeau."],
+ 'it': ["Oggi, in ogni casa|dove i miei consigli sono stati seguiti,|anche dopo un incendio,|una luce mi risponde con un saluto.",
+        "Il mio desiderio: che il mio richiamo sia ascoltato.", "E quando arriverà il fuoco e il mio consiglio sarà messo alla prova –", "la casa salvata sarà il mio dono."],
+ 'de': ["Heute, in jedem Haus,|in dem mein Rat umgesetzt wurde,|auch nach einem Brand –|blinkt mir jemand einen Gruß zurück.",
+        "Mein Wunsch: dass mein Ruf gehört wird.", "Und wenn das Feuer kommt und mein Rat sich bewähren muss –", "das gerettete Haus ist mein Geschenk."],
+ 'el': ["Σήμερα, σε κάθε σπίτι|όπου εφαρμόστηκαν οι συμβουλές μου,|ακόμη και μετά από φωτιά –|μου απαντούν με ένα φωτεινό χαιρετισμό.",
+        "Η ευχή μου: να ακουστεί το κάλεσμά μου.", "Κι όταν έρθει η φωτιά και δοκιμαστεί η συμβουλή μου –", "το σπίτι που σώθηκε είναι το δώρο μου."],
+ 'hr': ["Danas, u svakoj kući|gdje su moji savjeti provedeni,|čak i nakon požara –|netko mi svjetlom uzvrati pozdrav.",
+        "Moja želja: da se moj poziv čuje.", "A kad dođe vatra i moj savjet bude na kušnji –", "spašena kuća bit će moj dar."],
+ 'tr': ["Bugün, önerilerimin uygulandığı|her evde, yangından sonra bile –|içeriden bir ışık|selamıma karşılık veriyor.",
+        "Dileğim: sesimin duyulması.", "Ve ateş gelip önerilerim sınandığında –", "kurtulan ev, benim hediyem olacak."],
+ 'ru': ["Сегодня в каждом доме,|где выполнили мои советы,|даже после пожара –|изнутри мне отвечают вспышкой.",
+        "Моё желание – чтобы мой зов услышали.", "А когда придёт огонь и мой совет пройдёт проверку –", "спасённый дом станет моим подарком."],
+ 'ar': ["اليوم، في كل بيت|طُبّقت فيه توصياتي،|حتى بعد الحريق –|ومضةٌ من الداخل تردّ عليّ السلام.",
+        "أمنيتي: أن يُسمع ندائي.", "وحين تأتي النار وتُختبر توصيتي –", "البيت الذي نجا هو هديتي."],
+ 'ka': ["დღეს, ყველა სახლში,|სადაც ჩემი რჩევები შესრულდა,|ხანძრის შემდეგაც კი –|შიგნიდან ციმციმით მპასუხობენ სალამს.",
+        "ჩემი სურვილია – ჩემი ძახილი გაიგონ.", "და როცა ცეცხლი მოვა და ჩემი რჩევა გამოიცდება –", "გადარჩენილი სახლი ჩემი საჩუქარი იქნება."],
+ 'ja': ["今、私の助言が|実行されたどの家でも、|火事のあとでさえ—|中から光が挨拶を返してくれる。",
+        "私の願い――この声が届くこと。", "そして火が来て、私の助言が試されるとき――", "救われた家こそ、私への贈り物。"],
+ 'ko': ["지금, 내 조언대로|준비한 모든 집에서는|화재 뒤에도 –|안에서 불빛이 인사를 돌려준다.",
+        "나의 소망 – 내 외침이 들리기를.", "그리고 불이 와서 내 조언이 시험받을 때 –", "살아남은 집, 그것이 나의 선물이다."],
+}
+for l, v in NEW.items():
+    TX[l].update(dict(zip(['F11', 'P1', 'P2', 'P3'], v)))

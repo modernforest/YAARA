@@ -30,10 +30,10 @@ def build(l, src, out_name):
     shots = copy.deepcopy(he['shots'])
     for s in shots:
         for d in s.get('text', []):
-            ln = d['lines'][0]
+            ln = '|'.join(d['lines'])
             key = INV[ln]                       # every Hebrew line must have a translation
-            d['lines'] = [tx[key]]
-            d['accent'] = acc(l, key, tx[key])
+            d['lines'] = [' '.join(tx[key].replace('|', ' ').split())]   # the renderer wraps to the frame
+            d['accent'] = acc(l, key, tx[key].replace('|', ' '))
             if d.get('kick'): d['kick'] = tx[INV[d['kick']]]
         if s['k'] == 'prices':
             s_, f_, e_, v_, q_, per = ml.X[l]

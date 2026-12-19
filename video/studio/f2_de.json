@@ -330,7 +330,7 @@
    "vert": true,
    "src": "kling/friend/2-10_1080p_t1.mp4",
    "t0": 0.3,
-   "beats": 7,
+   "beats": 8,
    "mv": "push",
    "amt": 0.05,
    "act": "turn",
@@ -340,12 +340,61 @@
     {
      "t": "line",
      "lines": [
-      "Heute gehe ich für Modern Forest von Haus zu Haus. Und in jedem vorbereiteten Haus – antwortet jemand."
+      "Heute, in jedem Haus, in dem mein Rat umgesetzt wurde, auch nach einem Brand – blinkt mir jemand einen Gruß zurück."
      ],
      "atb": 0.4,
      "accent": [
-      "jemand."
-     ]
+      "einen",
+      "Gruß",
+      "zurück."
+     ],
+     "size": 42
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 6,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Mein Wunsch: dass mein Ruf gehört wird."
+     ],
+     "size": 40,
+     "y": 0.41,
+     "atb": 0.2,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "Und wenn das Feuer kommt und mein Rat sich bewähren muss –"
+     ],
+     "size": 40,
+     "y": 0.47,
+     "atb": 1.4,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "das gerettete Haus ist mein Geschenk."
+     ],
+     "accent": [
+      "das",
+      "gerettete",
+      "Haus",
+      "ist",
+      "mein",
+      "Geschenk."
+     ],
+     "size": 50,
+     "y": 0.545,
+     "atb": 2.8
     }
    ]
   },

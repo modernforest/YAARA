@@ -326,7 +326,7 @@
    "vert": true,
    "src": "kling/friend/2-10_1080p_t1.mp4",
    "t0": 0.3,
-   "beats": 7,
+   "beats": 8,
    "mv": "push",
    "amt": 0.05,
    "act": "turn",
@@ -336,12 +336,60 @@
     {
      "t": "line",
      "lines": [
-      "Bugün Modern Forest’ta evden eve gidiyorum. Ve hazır olan her evde – biri cevap veriyor."
+      "Bugün, önerilerimin uygulandığı her evde, yangından sonra bile – içeriden bir ışık selamıma karşılık veriyor."
      ],
      "atb": 0.4,
      "accent": [
+      "selamıma",
+      "karşılık",
       "veriyor."
-     ]
+     ],
+     "size": 42
+    }
+   ]
+  },
+  {
+   "k": "black",
+   "beats": 6,
+   "tr": "dip",
+   "act": "close",
+   "snd": "hit",
+   "text": [
+    {
+     "t": "mid",
+     "lines": [
+      "Dileğim: sesimin duyulması."
+     ],
+     "size": 40,
+     "y": 0.41,
+     "atb": 0.2,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "Ve ateş gelip önerilerim sınandığında –"
+     ],
+     "size": 40,
+     "y": 0.47,
+     "atb": 1.4,
+     "accent": []
+    },
+    {
+     "t": "mid",
+     "lines": [
+      "kurtulan ev, benim hediyem olacak."
+     ],
+     "accent": [
+      "kurtulan",
+      "ev,",
+      "benim",
+      "hediyem",
+      "olacak."
+     ],
+     "size": 50,
+     "y": 0.545,
+     "atb": 2.8
     }
    ]
   },
